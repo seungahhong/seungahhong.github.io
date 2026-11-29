@@ -1,0 +1,413 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/1kp1oeb8_fly1.js"
+5:I[20884,["$4"],"default"]
+6:I[92766,["$4"],"default"]
+e:"/_next/static/chunks/2dd595mbgv4py.js"
+f:"/_next/static/chunks/43zhedf-8k_d8.js"
+10:I[53403,["$4","$e","$f"],"default"]
+11:I[89861,["$4","$e","$f"],""]
+19:"ViewportBoundary"
+1a:I[21876,["$4"],"$19"]
+1b:"MetadataBoundary"
+1c:I[21876,["$4"],"$1b"]
+1d:"$Sreact.suspense"
+1e:I[54903,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+d:T609,{"@context":"https://schema.org","@type":"BlogPosting","headline":"Weekly Package Releases — 2026-11-29","description":"✍️ TL;DR Grafana shipped CVE fixes on all five of its maintained lines, Argo CD fixed seven security advisories and LogTape fixed two, while on the feature…","datePublished":"2026-11-29","dateModified":"2026-11-29","inLanguage":"en","url":"https://seungahhong.github.io/en/posts/2026-11-29-package-release-weekly/","mainEntityOfPage":{"@type":"WebPage","@id":"https://seungahhong.github.io/en/posts/2026-11-29-package-release-weekly/"},"image":"https://seungahhong.github.io/blog-assets/2026/11/assets/29/thumbnail.en.png","keywords":[],"articleSection":"Weekly Releases","wordCount":5142,"timeRequired":"PT26M","isPartOf":{"@id":"https://seungahhong.github.io/en/#blog"},"author":{"@type":"Person","@id":"https://seungahhong.github.io/#person","name":"SeungAh Hong","url":"https://seungah-portfolio.vercel.app","jobTitle":"Frontend Engineer","sameAs":["https://github.com/seungahhong","https://www.linkedin.com/in/seungahhong/","https://seungah-portfolio.vercel.app","https://material-debt-c1c.notion.site/39b2a3cc75bb80b1a4c0cacbf6af8cd1"]},"publisher":{"@type":"Person","@id":"https://seungahhong.github.io/#person","name":"SeungAh Hong","url":"https://seungah-portfolio.vercel.app","jobTitle":"Frontend Engineer","sameAs":["https://github.com/seungahhong","https://www.linkedin.com/in/seungahhong/","https://seungah-portfolio.vercel.app","https://material-debt-c1c.notion.site/39b2a3cc75bb80b1a4c0cacbf6af8cd1"]}}c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$d"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://seungahhong.github.io/en/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Posts\",\"item\":\"https://seungahhong.github.io/en/posts/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Weekly Package Releases — 2026-11-29\",\"item\":\"https://seungahhong.github.io/en/posts/2026-11-29-package-release-weekly/\"}]}"}}],["$","$L10",null,{}],["$","div",null,{"className":"max-w-deck mx-auto px-[18px] pb-10 md:px-[34px]","children":["$","div",null,{"className":"grid grid-cols-1 gap-12 lg:grid-cols-[minmax(0,1fr)_236px]","children":[["$","article",null,{"className":"max-w-article min-w-0","children":[["$","header",null,{"className":"border-line border-b pt-10 pb-7","children":[["$","nav",null,{"aria-label":"breadcrumb","className":"text-faint font-mono text-[12px]","children":["$","ol",null,{"className":"flex flex-wrap items-center gap-1.5","children":[["$","li",null,{"children":["$","$L11",null,{"href":"/en","className":"text-muted hover:text-accent","children":"Home"}]}],["$","li",null,{"aria-hidden":"true","children":"/"}],["$","li",null,{"children":["$","$L11",null,{"href":"/en/posts","className":"text-muted hover:text-accent","children":"Posts"}]}],["$","li",null,{"aria-hidden":"true","children":"/"}],["$","li",null,{"children":["$","span",null,{"className":"text-accent","children":"Weekly Releases"}]}],["$","li",null,{"aria-hidden":"true","children":"/"}],["$","li",null,{"aria-current":"page","className":"text-muted max-w-[40ch] truncate","children":"Weekly Package Releases — 2026-11-29"}]]}]}],["$","h1",null,{"className":"text-ink my-4 text-[clamp(24px,3vw,34px)] leading-[1.22] font-extrabold tracking-tight","children":"Weekly Package Releases — 2026-11-29"}],"$L12",false,false]}],"$L13","$L14"]}],"$L15"]}]}]],["$L16"],"$L17"]}],"p":"$@18","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"2026-11-29-package-release-weekly","s":[]},"h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"posts","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":{"n":"lang","t":"d","k":"en","s":["about","blog"]},"h":32,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Weekly Package Releases — 2026-11-29 · SeungAh Hong · Tech Blog"}],["$","meta","1",{"name":"description","content":"✍️ TL;DR Grafana shipped CVE fixes on all five of its maintained lines, Argo CD fixed seven security advisories and LogTape fixed two, while on the feature…"}],["$","link","2",{"rel":"author","href":"https://seungah-portfolio.vercel.app"}],["$","meta","3",{"name":"author","content":"SeungAh Hong"}],["$","meta","4",{"name":"creator","content":"홍승아"}],["$","meta","5",{"name":"publisher","content":"홍승아"}],["$","meta","6",{"name":"googlebot","content":"max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","link","7",{"rel":"canonical","href":"https://seungahhong.github.io/en/posts/2026-11-29-package-release-weekly/"}],["$","link","8",{"rel":"alternate","hrefLang":"ko","href":"https://seungahhong.github.io/ko/posts/2026-11-29-package-release-weekly/"}],["$","link","9",{"rel":"alternate","hrefLang":"en","href":"https://seungahhong.github.io/en/posts/2026-11-29-package-release-weekly/"}],["$","link","10",{"rel":"alternate","hrefLang":"x-default","href":"https://seungahhong.github.io/ko/posts/2026-11-29-package-release-weekly/"}],["$","meta","11",{"name":"google-site-verification","content":"DafIPWtLpIjdEIuERhMFfutDl2IoaF8b6CQTBYF6qsQ"}],["$","meta","12",{"name":"naver-site-verification","content":"ab246841529a97bcf76ac7ed42d5a5c457a381bc"}],["$","meta","13",{"property":"og:title","content":"Weekly Package Releases — 2026-11-29"}],["$","meta","14",{"property":"og:description","content":"✍️ TL;DR Grafana shipped CVE fixes on all five of its maintained lines, Argo CD fixed seven security advisories and LogTape fixed two, while on the feature…"}],["$","meta","15",{"property":"og:url","content":"https://seungahhong.github.io/en/posts/2026-11-29-package-release-weekly/"}],["$","meta","16",{"property":"og:locale","content":"en"}],["$","meta","17",{"property":"og:image","content":"https://seungahhong.github.io/blog-assets/2026/11/assets/29/thumbnail.en.png"}],["$","meta","18",{"property":"og:image:alt","content":"Weekly Package Releases — 2026-11-29"}],["$","meta","19",{"property":"og:type","content":"article"}],["$","meta","20",{"property":"article:published_time","content":"2026-11-29"}],["$","meta","21",{"property":"article:modified_time","content":"2026-11-29"}],["$","meta","22",{"property":"article:author","content":"https://seungah-portfolio.vercel.app"}],["$","meta","23",{"property":"article:section","content":"Weekly Releases"}],["$","meta","24",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","25",{"name":"twitter:title","content":"Weekly Package Releases — 2026-11-29"}],["$","meta","26",{"name":"twitter:description","content":"✍️ TL;DR Grafana shipped CVE fixes on all five of its maintained lines, Argo CD fixed seven security advisories and LogTape fixed two, while on the feature…"}],["$","meta","27",{"name":"twitter:image","content":"https://seungahhong.github.io/blog-assets/2026/11/assets/29/thumbnail.en.png"}],["$","link","28",{"rel":"icon","href":"/favicon.svg","type":"image/svg+xml"}],["$","$L1e","29",{}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$9"}},"a":"$@20","u":"$@21","b":"_R4X97VmxK9hpUcISSxKX"}
+23:I[25682,["$4","$e","$f"],"default"]
+24:I[27722,["$4","$e","$f"],"default"]
+25:I[21876,["$4"],"OutletBoundary"]
+12:["$","div",null,{"className":"flex flex-wrap items-center gap-2.5","children":[["$","span",null,{"className":"grid h-[26px] w-[26px] place-items-center rounded-full text-[11px] font-bold text-white","style":{"background":"linear-gradient(135deg, var(--signal), var(--accent))"},"aria-hidden":"true","children":"S"}],["$","span",null,{"className":"text-ink text-[13.5px] font-semibold","children":"SeungAh Hong"}],["$","span",null,{"className":"text-line","aria-hidden":"true","children":"·"}],["$","time",null,{"dateTime":"2026-11-29","className":"meta-mono","children":"11/29/2026"}],["$","span",null,{"className":"text-line","aria-hidden":"true","children":"·"}],["$","span",null,{"className":"meta-mono","children":[26,"min read"]}]]}]
+22:Tad3b,<h3 id="️-tldr">✍️ TL;DR<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#️-tldr"><span class="icon icon-link"></span></a></h3>
+<p>Grafana shipped CVE fixes on all five of its maintained lines, Argo CD fixed seven security advisories and LogTape fixed two, while on the feature side Vite 8.4.0, Nuxt 4.7.0 and pnpm 12.24.0 each shipped a large minor release.</p>
+<h3 id="this-week-at-a-glance">This Week at a Glance<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#this-week-at-a-glance"><span class="icon icon-link"></span></a></h3>
+<p>The period is 2026-11-22 to 2026-11-29 (KST). Versions already covered in the previous post (2026-11-23), such as pnpm 12.23.0 and 11.29.0, Hono 4.13.20, and ClickHouse v26.8.44.3-lts and v26.3.69.4-lts, are not repeated. We confirmed new changes in 32 of the 87 tracked packages. As in the previous post, only the LTS lines of ClickHouse are covered.</p>
+<p>This week again we could not read GitHub release pages, so for packages that have a CHANGELOG or release notes inside the repository we read that file. Zed, Electron, Nuxt UI, Nx, Homebrew, Hono, Nuxt, Rspack, Vitest, Argo CD, Crossplane, ollama and React Native Skia have no readable release notes, so we read the change history (commit titles) up to the new tag. These packages are marked <code>None</code> under <code>Release notice</code>, and because only the change history was read, we could not confirm whether there are breaking changes (changes that require you to modify existing code).</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Package</th><th>Version</th><th>Release notice</th><th>Changes</th></tr></thead><tbody><tr><td>ClickHouse (columnar database)</td><td>v26.8.50.9-lts (6 patches) · v26.3.74.3-lts (5 patches)</td><td><a href="https://github.com/ClickHouse/ClickHouse/tree/master/docs/changelogs">Yes</a></td><td>Fixes for missing rows with projections, <code>SET DEFAULT ROLE</code> readonly bypass, missing <code>REVOKE GRANT OPTION</code></td></tr><tr><td>Zed (code editor)</td><td>v1.30.2</td><td>None</td><td>First 1.30 stable: commit message model picker, setting to hide the title bar</td></tr><tr><td>pnpm (Node.js package manager)</td><td>12.24.0</td><td><a href="https://github.com/pnpm/pnpm/blob/v12.24.0/.changeset/changelogs/pnpm%4012.24.0.md">Yes</a></td><td><code>pnpm audit deprecations</code> and <code>audit engines</code>, install checks footer, stricter tarball reading</td></tr><tr><td>🔺 Major Electron (desktop app platform)</td><td>45.5.0 · 44.11.6 · 43.8.13</td><td>None</td><td>Spellcheck crash and <code>prefers-contrast</code> fixes, Chromium fixes</td></tr><tr><td>Oxfmt (JS/TS formatter)</td><td>0.80.0</td><td><a href="https://github.com/oxc-project/oxc/blob/main/npm/oxfmt/CHANGELOG.md">Yes</a></td><td>Import sorting breaks ties for the same source by subgroup</td></tr><tr><td>Oxlint (JS/TS linter)</td><td>1.95.0</td><td><a href="https://github.com/oxc-project/oxc/blob/main/npm/oxlint/CHANGELOG.md">Yes</a></td><td>New <code>no-unsafe-class-instance-assignment</code> rule</td></tr><tr><td>Nuxt UI (UI library)</td><td>4.13.1</td><td>None</td><td>Accessibility attributes, <code>useToast().promise</code> loading reset and other bug fixes</td></tr><tr><td>🔺 Major Nx (monorepo build system)</td><td>24.1.0 · 24.0.7</td><td>None</td><td>ESLint v10 by default with migration, <code>bun.lock</code> for Bun, <code>classproperties</code> option removed</td></tr><tr><td>Grafana (metrics dashboard)</td><td>13.3.2 · 13.2.7 · 13.1.11 · 13.0.14 · 12.4.16</td><td><a href="https://github.com/grafana/grafana/blob/main/CHANGELOG.md">Yes</a></td><td>CVE fixes on every line (CVE-2026-107561 and others)</td></tr><tr><td>Homebrew (macOS package manager)</td><td>7.0.17 (2 patches)</td><td>None</td><td>Download credentials scoped to origin, download domains that look like options rejected</td></tr><tr><td>LogTape (JavaScript logging library)</td><td>2.4.3 · 2.3.14 · 2.2.17 · 2.1.21 · 2.0.30</td><td><a href="https://github.com/dahlia/logtape/blob/main/CHANGES.md">Yes</a></td><td>Two security advisories in redaction and syslog, rotating file sink fix</td></tr><tr><td>Vite (frontend build tool)</td><td>8.4.0</td><td><a href="https://github.com/vitejs/vite/blob/main/packages/vite/CHANGELOG.md">Yes</a></td><td><code>server.fs.strict: 'extended'</code>, bundled dev mode for SSR, <code>--configLoader=runner</code> deprecated</td></tr><tr><td>ESLint (JavaScript code analysis tool)</td><td>10.16.0</td><td><a href="https://github.com/eslint/eslint/blob/main/CHANGELOG.md">Yes</a></td><td>Suggestions for <code>eqeqeq</code>, <code>no-eq-null</code> and more, TypeScript false positive fixes</td></tr><tr><td>Hono (web framework for the edge)</td><td>4.13.23 (3 patches)</td><td>None</td><td>Stricter input checks in <code>parseBody()</code>, JWT signatures, SSE <code>retry</code> and more</td></tr><tr><td>Kubernetes (container orchestration)</td><td>v1.37.3 · v1.36.7</td><td><a href="https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.37.md">Yes</a></td><td>Built with Go 1.26.11, scheduler crash and kubeadm etcd rollback fixes</td></tr><tr><td>Nuxt (server-rendered Vue.js framework)</td><td>4.7.0</td><td>None</td><td>Experimental <code>webmcp</code>, Nitro v3 server builder, concurrent client and server builds</td></tr><tr><td>OpenSearch (distributed search engine)</td><td>3.10.1 · 2.19.8</td><td><a href="https://github.com/opensearch-project/OpenSearch/blob/3.10.1/release-notes/opensearch.release-notes-3.10.1.md">Yes</a></td><td>Bundled JDK updates, 2.19.8 blocks ptrace and addresses dependency CVEs</td></tr><tr><td>React Router (React routing library)</td><td>8.5.3 · 7.18.7</td><td><a href="https://github.com/remix-run/react-router/blob/main/packages/react-router/CHANGELOG.md">Yes</a></td><td>Fixes for navigation options, <code>useBlocker</code>, <code>session.unset()</code>, limit on optional path combinations</td></tr><tr><td>Rspack (web bundler)</td><td>2.3.4</td><td>None</td><td>New Lightning CSS options, cache, RSC and tree-shaking fixes</td></tr><tr><td>Vitest (Vite unit test framework)</td><td>5.1.2</td><td>None</td><td>Fixes for browser mode mocking, retry snapshots, global setup error reporting</td></tr><tr><td>Argo CD (Kubernetes deployment tool)</td><td>v3.6.3 · v3.5.9</td><td>None</td><td>Fixes for seven security advisories, better GitHub App installation lookup</td></tr><tr><td>Biome (frontend toolchain)</td><td>2.6.9</td><td><a href="https://github.com/biomejs/biome/blob/main/packages/@biomejs/biome/CHANGELOG.md">Yes</a></td><td>Many new nursery rules (tests, Tailwind, TanStack Query), better Astro analysis</td></tr><tr><td>Crossplane (Kubernetes add-on for infrastructure)</td><td>v2.5.0 · v2.4.4 · v2.3.8 · v1.20.15</td><td>None</td><td>Composition deletion policy and revision cleanup, stricter RBAC checks on patch lines</td></tr><tr><td>Gradle (Java build tool)</td><td>9.9.3</td><td><a href="https://github.com/gradle/gradle/blob/v9.9.3/platforms/documentation/docs/src/docs/release/notes.md">Yes</a></td><td>Fixes 9.9.2 failing to start with <code>GRADLE_USER_HOME</code> on a RAM disk</td></tr><tr><td>ollama (run open models locally)</td><td>v0.40.19 (2 patches)</td><td>None</td><td>MLX runner and Metal decode performance improvements</td></tr><tr><td>podman (container engine)</td><td>v6.2.1 · v5.8.11</td><td><a href="https://github.com/podman-container-tools/podman/blob/v6.2.1/RELEASE_NOTES.md">Yes</a></td><td>Fixes for <code>kube play</code>, secrets in read-only containers, rootless <code>exec</code></td></tr><tr><td>React Native Skia (Skia for RN)</td><td>v3.13.1 · v3.12.0 · v3.11.1 · v2.15.7 (2 patches)</td><td>None</td><td>New <code>Surface.flushAsync()</code> and <code>Skia.purgeGpuResources()</code>, App Store ITMS-91063 fix</td></tr><tr><td>Rolldown (JS/TS bundler)</td><td>1.3.4</td><td><a href="https://github.com/rolldown/rolldown/blob/main/CHANGELOG.md">Yes</a></td><td>Built-in <code>injectPlugin</code>, <code>maxDuplicatedSize</code>, many code splitting and CJS fixes</td></tr><tr><td>Rust (programming language)</td><td>1.100.1</td><td><a href="https://github.com/rust-lang/rust/blob/1.100.1/RELEASES.md">Yes</a></td><td>Fixes the 1.100.0 regression in recognizing <code>Iterator</code> impls</td></tr><tr><td>Storybook (UI component development tool)</td><td>10.6.9</td><td><a href="https://github.com/storybookjs/storybook/blob/next/CHANGELOG.md">Yes</a></td><td>Telemetry detects React Native and Astro renderers</td></tr><tr><td>Valkey (key/value store)</td><td>9.2.1</td><td><a href="https://github.com/valkey-io/valkey/blob/9.2.1/00-RELEASENOTES">Yes</a></td><td>Fixes the 9.2 regression where an expired certificate stopped TLS, plus crash fixes</td></tr><tr><td>Vue Router (Vue.js routing library)</td><td>5.5.3 · 5.5.2</td><td><a href="https://github.com/vuejs/router/blob/main/packages/router/CHANGELOG.md">Yes</a></td><td><code>__VUE_OPTIONS_API__</code> default fixed for Node ESM, experimental API cleanup</td></tr></tbody></table>
+<h3 id="changes-by-package">Changes by Package<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#changes-by-package"><span class="icon icon-link"></span></a></h3>
+<h4 id="clickhouse-v268509-lts--v263743-lts">ClickHouse v26.8.50.9-lts · v26.3.74.3-lts<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#clickhouse-v268509-lts--v263743-lts"><span class="icon icon-link"></span></a></h4>
+<p>A columnar database.</p>
+<p><strong>What changed</strong> — Backport patches came out on the two LTS (long-term support) lines every day. On the 26.8 line, three issues were fixed: rows silently going missing when a <code>MergeTree</code> table with a projection is read with conditions such as an <code>AND</code> under a <code>NOT</code>; <code>REVOKE GRANT OPTION FOR</code> being accepted but then omitted from <code>SHOW GRANTS</code> and the persisted access metadata; and index analysis missing matching rows for a primary key condition wrapped in a widening integer cast. On both lines, fixes landed for a readonly session being able to change its default roles with <code>SET DEFAULT ROLE</code> when <code>readonly_restricts_set_role</code> is enabled, the secret key of keyed SipHash functions appearing unmasked in <code>system.query_log</code>, and a table using another <code>S3Queue</code>/<code>AzureQueue</code>'s <code>keeper_path</code> deleting or moving that queue's source files. Alpine-based images now run <code>apk upgrade</code> at build time to pick up security fixes for base packages such as OpenSSL.</p>
+<p><strong>What to check when upgrading</strong> — If you rely on access control and projections, we recommend moving to the latest patch of your LTS line. Deleting or moving source files in <code>S3Queue</code>/<code>AzureQueue</code> now requires a matching source and the <code>WRITE</code> grant, so check your grants if you use that setup.</p>
+<p>Release notice: <a href="https://github.com/ClickHouse/ClickHouse/tree/master/docs/changelogs">docs/changelogs</a></p>
+<h4 id="zed-v1302">Zed v1.30.2<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#zed-v1302"><span class="icon icon-link"></span></a></h4>
+<p>A code editor.</p>
+<p><strong>What changed</strong> — This is the first stable release of the 1.30 series. You can now choose the model that writes commit messages in the Git panel, and there is a new action to fold the document at the current line's indentation and a setting to hide the title bar. The agent now asks for confirmation on in-project file edits that match <code>always_confirm</code> patterns, and streams thread saves into zstd. 1.30.2 fixes two clients fighting over one remote server. This summary picks a subset of the 114 commits on the 1.30 branch.</p>
+<p><strong>What to check when upgrading</strong> — Only the commit history was read, so we could not confirm whether there are breaking changes. If you have set <code>always_confirm</code> patterns for the agent, you may now see confirmation prompts for edits inside the project too.</p>
+<p>Release notice: None</p>
+<h4 id="pnpm-12240">pnpm 12.24.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#pnpm-12240"><span class="icon icon-link"></span></a></h4>
+<p>A Node.js package manager.</p>
+<p><strong>What changed</strong> — Two commands were added: <code>pnpm audit deprecations</code>, which lists installed packages that the registry marks as deprecated, and <code>pnpm audit engines</code>, which lists packages that don't support the current Node.js version or platform. Both exit with code 1 when such packages exist, so they can be used directly as CI checks. When an install finishes it now shows a checks footer covering deprecated packages, peer dependency issues, the lifecycle scripts that ran and the lockfile's supply-chain verdict, and an updated dependency is printed on one line such as <code>↑ lodash 4.17.20 → 4.18.1</code>. On the security side, pnpm now refuses tarballs whose headers npm could read differently (such as a malformed PAX header), and <code>pnpm approve</code> no longer grants build scripts to a package with no pending request.</p>
+<p><strong>What to check when upgrading</strong> — If you relied on <code>pnpm approve &#x3C;pkg></code> in CI or another environment without an interactive terminal, switch to granting permissions in advance via <code>permissions</code> or <code>pnpm approve-builds</code>. The install output format changed noticeably, so check any scripts that parse it.</p>
+<p>Release notice: <a href="https://github.com/pnpm/pnpm/blob/v12.24.0/.changeset/changelogs/pnpm%4012.24.0.md">pnpm@12.24.0 changelog</a></p>
+<h4 id="-major-electron-4550--44116--43813">🔺 Major Electron 45.5.0 · 44.11.6 · 43.8.13<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#-major-electron-4550--44116--43813"><span class="icon icon-link"></span></a></h4>
+<p>A platform for building desktop apps with web technologies.</p>
+<p><strong>What changed</strong> — 45.5.0 adds <code>prefersAnimatedImagesStartPaused</code> to the values returned by <code>getAnimationSettings()</code>. Both 45.5.0 and 44.11.6 fix a crash when a spellcheck provider answers a superseded request, the system contrast preference not being reflected in the <code>prefers-contrast</code> media query, and the response when <code>showMessageBox</code> is called with an already aborted signal, and they pick up Chromium fixes. 44.11.6 also fixes <code>webContents.centerSelection()</code> not working on Windows and Linux, and 43.8.13 updates the bundled Node.js to v24.22.3.</p>
+<p><strong>What to check when upgrading</strong> — Only the commit history was read, so we could not confirm whether there are breaking changes. To use the 45 series, which is a major version above the baseline (44), check the changes in 45.0.0 separately.</p>
+<p>Release notice: None</p>
+<h4 id="oxfmt-0800">Oxfmt 0.80.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#oxfmt-0800"><span class="icon icon-link"></span></a></h4>
+<p>A JavaScript/TypeScript formatter.</p>
+<p><strong>What changed</strong> — When several imports come from the same source, import sorting now breaks the tie by subgroup. If the order of imports from the same source used to shift between runs, it is now stable.</p>
+<p><strong>What to check when upgrading</strong> — Re-running the formatter right after upgrading may produce diffs that reorder imports from the same source.</p>
+<p>Release notice: <a href="https://github.com/oxc-project/oxc/blob/main/npm/oxfmt/CHANGELOG.md">npm/oxfmt/CHANGELOG.md</a></p>
+<h4 id="oxlint-1950">Oxlint 1.95.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#oxlint-1950"><span class="icon icon-link"></span></a></h4>
+<p>A JavaScript/TypeScript linter.</p>
+<p><strong>What changed</strong> — The TypeScript rule <code>no-unsafe-class-instance-assignment</code> was added. It is the only entry in this version's changelog.</p>
+<p><strong>What to check when upgrading</strong> — This release is safe to upgrade to as is.</p>
+<p>Release notice: <a href="https://github.com/oxc-project/oxc/blob/main/npm/oxlint/CHANGELOG.md">npm/oxlint/CHANGELOG.md</a></p>
+<h4 id="nuxt-ui-4131">Nuxt UI 4.13.1<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#nuxt-ui-4131"><span class="icon icon-link"></span></a></h4>
+<p>A UI library for Nuxt.</p>
+<p><strong>What changed</strong> — Many of the fixes are about accessibility. Menu and sidebar toggles now set <code>aria-expanded</code>, formatting buttons in <code>EditorToolbar</code> expose their pressed state, and the dot hit area in <code>Carousel</code> grows to 24px. The promise in <code>useToast()</code> now resets the loading fields when it settles, <code>ChatPrompt</code> queues instead of stopping while the prompt has text, and loading the ESLint config on Windows was fixed.</p>
+<p><strong>What to check when upgrading</strong> — Only the commit history was read, so we could not confirm whether there are breaking changes. The repository's CHANGELOG moved releases after 4.12.2 to the GitHub releases page, so it has no entry for this version.</p>
+<p>Release notice: None</p>
+<h4 id="-major-nx-2410--2407">🔺 Major Nx 24.1.0 · 24.0.7<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#-major-nx-2410--2407"><span class="icon icon-link"></span></a></h4>
+<p>A monorepo build system.</p>
+<p><strong>What changed</strong> — 24.1.0 makes ESLint v10 the default and adds a migration for existing workspaces. Inferred ESLint and Vitest targets can now run from the workspace root, a pruned <code>bun.lock</code> is generated for Bun deploy outputs, and the agentic <code>nx migrate</code> supports GitHub Copilot CLI. Preset generators no longer scaffold <code>apps</code> and <code>libs</code> folders, and the deprecated <code>classproperties</code> babel preset option was removed. 24.0.7 is a patch that warns when a <code>dependsOn</code> <code>project:target</code> matches nothing and avoids rebuilding the project graph twice for the same edit, among other fixes.</p>
+<p><strong>What to check when upgrading</strong> — Only the commit history was read, so we could not fully confirm whether there are breaking changes. 24.1.0 includes the ESLint v10 migration and the removal of the <code>classproperties</code> option, so upgrade with <code>nx migrate</code> and review the lint configuration changes.</p>
+<p>Release notice: None</p>
+<h4 id="grafana-1332--1327--13111--13014--12416">Grafana 13.3.2 · 13.2.7 · 13.1.11 · 13.0.14 · 12.4.16<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#grafana-1332--1327--13111--13014--12416"><span class="icon icon-link"></span></a></h4>
+<p>A metrics dashboard.</p>
+<p><strong>What changed</strong> — Security releases came out on all five maintained lines at once. 13.3.2 fixes CVE-2026-107561 and CVE-2026-88960, and the other lines also fix CVE-2026-88943, for three fixes in total. The CHANGELOG lists only the CVE numbers and does not describe what was at risk. 13.3.2 also preserves existing folder identities when provisioning creates child folders.</p>
+<p><strong>What to check when upgrading</strong> — We recommend moving to the latest patch of the line you use. These are security patches within the same line, so no configuration changes are needed.</p>
+<p>Release notice: <a href="https://github.com/grafana/grafana/blob/main/CHANGELOG.md">CHANGELOG.md</a></p>
+<h4 id="homebrew-7017-2-patches">Homebrew 7.0.17 (2 patches)<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#homebrew-7017-2-patches"><span class="icon icon-link"></span></a></h4>
+<p>A macOS package manager.</p>
+<p><strong>What changed</strong> — 7.0.16 and 7.0.17 include several security-related fixes. Download credentials are now scoped to the source origin, download domains that look like command options are rejected, and update revisions are validated. For users, self-updating casks are no longer upgraded redundantly, failed cask upgrades stay retryable, and verbose <code>brew fetch</code> shows download locations.</p>
+<p><strong>What to check when upgrading</strong> — Only the commit history was read, so we could not confirm whether there are breaking changes. It arrives automatically with <code>brew update</code>.</p>
+<p>Release notice: None</p>
+<h4 id="logtape-243--2314--2217--2121--2030">LogTape 2.4.3 · 2.3.14 · 2.2.17 · 2.1.21 · 2.0.30<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#logtape-243--2314--2217--2121--2030"><span class="icon icon-link"></span></a></h4>
+<p>A JavaScript logging library.</p>
+<p><strong>What changed</strong> — The same fixes shipped on five maintenance lines. Two security advisories were fixed: <code>@logtape/redaction</code> failing to redact sensitive values inside <code>Error</code>, <code>Map</code> and <code>Set</code> (GHSA-f9j8-mv7v-85gr), and <code>@logtape/syslog</code> emitting invalid header fields and structured data IDs as is (GHSA-2qxc-5xj9-7342). <code>getRotatingFileSink()</code> in <code>@logtape/file</code> no longer stops logging after the active log file is deleted, and <code>@logtape/otel</code> no longer pulls in OpenTelemetry dependency versions affected by GHSA-8988-4f7v-96qf. We could not confirm CVE numbers.</p>
+<p><strong>What to check when upgrading</strong> — If you use <code>@logtape/redaction</code> to mask sensitive data in logs, we recommend upgrading right away. Move to the latest patch of your line; there are no API changes.</p>
+<p>Release notice: <a href="https://github.com/dahlia/logtape/blob/main/CHANGES.md">CHANGES.md</a></p>
+<h4 id="vite-840">Vite 8.4.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#vite-840"><span class="icon icon-link"></span></a></h4>
+<p>A frontend build tool.</p>
+<p><strong>What changed</strong> — <code>server.fs.strict: 'extended'</code>, which narrows which files the dev server allows access to, and <code>environment.addSafeModule</code> were added. Bundled dev mode now works for SSR, worker chunks are included in the build manifest, failed CSS preloads can be retried, and errors thrown in plugin hooks carry the plugin name. The <code>--configLoader</code> option was stabilized and <code>--configLoader=runner</code> is now deprecated (scheduled for removal), and <code>css.devSourcemap</code> moved to <code>dev.sourcemap.css</code>. There are also bug fixes such as escaping import specifiers and skipping empty CSS files, plus build performance improvements.</p>
+<p><strong>What to check when upgrading</strong> — If you use <code>--configLoader=runner</code> or <code>css.devSourcemap</code>, prepare to move to the new options. Empty CSS files are no longer emitted, so check any scripts that depend on the list of output files.</p>
+<p>Release notice: <a href="https://github.com/vitejs/vite/blob/main/packages/vite/CHANGELOG.md">packages/vite/CHANGELOG.md</a></p>
+<h4 id="eslint-10160">ESLint 10.16.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#eslint-10160"><span class="icon icon-link"></span></a></h4>
+<p>A JavaScript code analysis tool.</p>
+<p><strong>What changed</strong> — <code>eqeqeq</code> gained a suggestion (a fix you can pick and apply in the editor) to compare with both <code>null</code> and <code>undefined</code>, and <code>no-eq-null</code> and <code>no-new-native-nonconstructor</code> gained suggestions too. <code>no-shadow</code> handles TypeScript <code>import =</code> type imports, TypeScript-related false positives in <code>no-use-before-define</code> and <code>no-invalid-this</code> were fixed, and <code>ESLint.CalculatedConfig</code> was added as the return type of <code>calculateConfigForFile()</code>.</p>
+<p><strong>What to check when upgrading</strong> — This release is safe to upgrade to as is.</p>
+<p>Release notice: <a href="https://github.com/eslint/eslint/blob/main/CHANGELOG.md">CHANGELOG.md</a></p>
+<h4 id="hono-41323-3-patches">Hono 4.13.23 (3 patches)<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#hono-41323-3-patches"><span class="icon icon-link"></span></a></h4>
+<p>A web framework for edge environments.</p>
+<p><strong>What changed</strong> — 4.13.21 through 4.13.23 brought a series of stricter input checks. <code>parseBody()</code> skips keys containing <code>constructor.prototype</code>, JWT accepts only the canonical encoding of a signature, SSE rejects line breaks in <code>retry</code>, and basic auth throws an error if the username or password is not a string. On the client, a path param could change the host, and that was fixed.</p>
+<p><strong>What to check when upgrading</strong> — Only the commit history was read, so we could not confirm whether there are breaking changes. If you were receiving JWT signatures in a non-canonical encoding, they may now be rejected.</p>
+<p>Release notice: None</p>
+<h4 id="kubernetes-v1373--v1367">Kubernetes v1.37.3 · v1.36.7<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#kubernetes-v1373--v1367"><span class="icon icon-link"></span></a></h4>
+<p>A container orchestration platform.</p>
+<p><strong>What changed</strong> — Both lines are now built with Go 1.26.11. Fixes include a scheduler crash when a Pod is rapidly deleted and recreated with the same name and namespace, kubelet failing to register CSINode objects when a node is quickly recreated with the same name (which kept CSI volumes from attaching), and kubeadm's automatic rollback after a failed etcd upgrade restoring into the wrong directory. v1.37.3 fixes a regression where default histogram buckets went missing with <code>NativeHistograms</code> enabled, and v1.36.7 fixes a 1.35+ regression where exec readiness probes stopped running once a pod began terminating.</p>
+<p><strong>What to check when upgrading</strong> — These are bug fixes within the same minor, so you can upgrade as is. If you upgrade etcd with kubeadm, it is safer to move to this version first.</p>
+<p>Release notice: <a href="https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.37.md">CHANGELOG-1.37.md</a></p>
+<h4 id="nuxt-470">Nuxt 4.7.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#nuxt-470"><span class="icon icon-link"></span></a></h4>
+<p>A server-rendered framework built on Vue.js.</p>
+<p><strong>What changed</strong> — An experimental <code>webmcp</code> feature for agent tools and a Nitro v3 server builder were added, along with many build performance improvements such as building the client and server concurrently. <code>&#x3C;NuxtErrorBoundary></code> now catches server-side errors and exposes <code>clearBoundaryError</code>, <code>addRouteMiddleware</code> returns an unregister function, and <code>navigateTo</code> with <code>open</code> now defaults to <code>noopener</code>. Fixes also deny the dev server access to Nitro's server output and apply route rules to paths with repeated slashes and to payload URLs. This summary focuses on the feature and performance entries among the 352 commits since 4.6.4.</p>
+<p><strong>What to check when upgrading</strong> — Only the commit history was read, so we could not confirm whether there are breaking changes. If you use <code>window.opener</code> in windows opened with <code>navigateTo</code>'s <code>open</code>, the new <code>noopener</code> default may change that behavior.</p>
+<p>Release notice: None</p>
+<h4 id="opensearch-3101--2198">OpenSearch 3.10.1 · 2.19.8<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#opensearch-3101--2198"><span class="icon icon-link"></span></a></h4>
+<p>A distributed search engine.</p>
+<p><strong>What changed</strong> — 3.10.1 fixes scripted source reads failing on compound segments because the Java agent denied opening the file, and updates the bundled JDK to 25.0.5.1. 2.19.8 blocks ptrace and process memory access in the system call filter, bounds the <code>min_hash</code> filter parameters to prevent OOM, and updates Jackson, zstd-jni and Netty to address multiple CVEs. We could not confirm the CVE numbers.</p>
+<p><strong>What to check when upgrading</strong> — If you are on the 2.x line, we recommend moving to 2.19.8 for the dependency security updates. Both are patches and can be applied as is.</p>
+<p>Release notice: <a href="https://github.com/opensearch-project/OpenSearch/blob/3.10.1/release-notes/opensearch.release-notes-3.10.1.md">3.10.1 release notes</a></p>
+<h4 id="react-router-853--7187">React Router 8.5.3 · 7.18.7<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#react-router-853--7187"><span class="icon icon-link"></span></a></h4>
+<p>A React routing library.</p>
+<p><strong>What changed</strong> — In 8.5.3, <code>navigator.push()</code> and <code>replace()</code> from <code>&#x3C;RouterProvider></code> now forward options such as <code>mask</code>, <code>flushSync</code> and <code>viewTransition</code> instead of dropping them. It also fixes <code>useBlocker</code> blocking twice, the current <code>actionData</code> disappearing while a submission to another route is loading, and <code>session.unset()</code> not removing flashed values, and it leaves clicks on links with a <code>download</code> attribute to the browser. Both versions limit <code>matchPath</code> to 12 optional (<code>?</code>) markers per pattern, and 7.18.7 declares <code>@types/react</code> as an optional peer dependency.</p>
+<p><strong>What to check when upgrading</strong> — Route patterns with more than 12 optional segments will now be rejected, so check for them. Otherwise you can upgrade as is.</p>
+<p>Release notice: <a href="https://github.com/remix-run/react-router/blob/main/packages/react-router/CHANGELOG.md">packages/react-router/CHANGELOG.md</a></p>
+<h4 id="rspack-234">Rspack 2.3.4<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#rspack-234"><span class="icon icon-link"></span></a></h4>
+<p>A web bundler written in Rust.</p>
+<p><strong>What changed</strong> — Lightning CSS gained the <code>lightDark</code> and <code>drafts.scrollNavigationControls</code> options. Fixes cover restoring modules from cache while ignoring <code>force_build</code>, unnecessary dependencies on extracted CSS modules, and client references returned by server actions going missing from RSC output, along with tree-shaking and external CSS <code>@import</code> handling. <code>swc_core</code> was updated to 85.0.0 to keep React Compiler source maps, and HMR performance improved.</p>
+<p><strong>What to check when upgrading</strong> — Only the commit history was read, so we could not confirm whether there are breaking changes. If you use the persistent cache, it is safer to clear it once and rebuild after upgrading.</p>
+<p>Release notice: None</p>
+<h4 id="vitest-512">Vitest 5.1.2<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#vitest-512"><span class="icon icon-link"></span></a></h4>
+<p>A unit test framework built on Vite.</p>
+<p><strong>What changed</strong> — Browser mode no longer fails to mock assets and computed dynamic imports, and failure screenshots are saved per instance. A failed retry no longer leaves new snapshots behind, global setup errors are no longer reported as "no test files", and duplicate coverage metrics caused by source map differences were fixed. <code>--changed</code> is no longer allowed with <code>vitest related</code>.</p>
+<p><strong>What to check when upgrading</strong> — Only the commit history was read, so we could not confirm whether there are breaking changes. Scripts that use <code>vitest related --changed</code> will be rejected from this version on.</p>
+<p>Release notice: None</p>
+<h4 id="argo-cd-v363--v359">Argo CD v3.6.3 · v3.5.9<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#argo-cd-v363--v359"><span class="icon icon-link"></span></a></h4>
+<p>A GitOps deployment tool for Kubernetes.</p>
+<p><strong>What changed</strong> — Both lines received fixes for seven security advisories in a single commit. The commit does not list the advisory numbers or details, so we could not confirm them. Beyond that, temporary certificate and key files are removed after adding a Helm repository, API responses get no-cache headers, and GitHub App installation lookup is now per organization with a configurable timeout. Apps are refreshed when a CRD they manage changes, a stale operation state no longer overwrites a terminate request, and Kyverno policy health checks were fixed.</p>
+<p><strong>What to check when upgrading</strong> — This release contains security fixes, so we recommend moving to the latest patch of your line. Only the commit history was read, so we could not confirm whether there are breaking changes.</p>
+<p>Release notice: None</p>
+<h4 id="biome-269">Biome 2.6.9<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#biome-269"><span class="icon icon-link"></span></a></h4>
+<p>A frontend toolchain combining a formatter and a linter.</p>
+<p><strong>What changed</strong> — Although it is a patch version, a large number of nursery (experimental) rules were added. These include rules for test code (<code>noTestGlobals</code>, <code>useTopLevelDescribe</code>, <code>useExpectToHaveLength</code> and more), <code>noTailwindConflictingClasses</code> for conflicting Tailwind CSS classes, <code>useTanstackQueryExhaustiveDependencies</code> for TanStack Query <code>queryKey</code> dependencies, and <code>noUnsafeSqliteInterpolation</code> for code that interpolates values into SQLite queries. Scope analysis for Astro files improved, and a Markdown parser hang on block quote lines with only spaces after <code>></code> and several parser panics were fixed.</p>
+<p><strong>What to check when upgrading</strong> — Nursery rules only run when enabled, so you can upgrade as is. Some HTML and Markdown formatting output may change, so review the formatting diff once after upgrading.</p>
+<p>Release notice: <a href="https://github.com/biomejs/biome/blob/main/packages/@biomejs/biome/CHANGELOG.md">CHANGELOG.md</a></p>
+<h4 id="crossplane-v250--v244--v238--v12015">Crossplane v2.5.0 · v2.4.4 · v2.3.8 · v1.20.15<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#crossplane-v250--v244--v238--v12015"><span class="icon icon-link"></span></a></h4>
+<p>An add-on for managing infrastructure with Kubernetes.</p>
+<p><strong>What changed</strong> — In v2.5.0, Compositions can have a deletion policy, and letting functions control the deletion of composed resources arrives behind the <code>--enable-function-controlled-deletion</code> flag. A Composition's <code>revisionHistoryLimit</code> cleans up old CompositionRevisions, and composition functions can be given optional credentials. On the patch lines (v2.4.4, v2.3.8, v1.20.15), RBAC grants now require exact MRD ownership, grant names are validated, and rules from rejected permission requests are revoked.</p>
+<p><strong>What to check when upgrading</strong> — Only the commit history was read, so we could not confirm whether there are breaking changes. The RBAC changes on the patch lines may reject permission requests that used to pass, so check provider permissions after upgrading.</p>
+<p>Release notice: None</p>
+<h4 id="gradle-993">Gradle 9.9.3<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#gradle-993"><span class="icon icon-link"></span></a></h4>
+<p>A Java build tool.</p>
+<p><strong>What changed</strong> — This patch fixes one issue: 9.9.2 failing to start when <code>GRADLE_USER_HOME</code> is on an ImDisk RAM disk. The security fixes from 9.9.1 and 9.9.2 are still included.</p>
+<p><strong>What to check when upgrading</strong> — This release is safe to upgrade to as is.</p>
+<p>Release notice: <a href="https://github.com/gradle/gradle/blob/v9.9.3/platforms/documentation/docs/src/docs/release/notes.md">release notes</a></p>
+<h4 id="ollama-v04019-2-patches">ollama v0.40.19 (2 patches)<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#ollama-v04019-2-patches"><span class="icon icon-link"></span></a></h4>
+<p>A tool for running open models locally.</p>
+<p><strong>What changed</strong> — v0.40.18 and v0.40.19 center on the MLX runner. Decode and prefill on Metal got faster, short histories are handled faster, and tensor helpers and model setup are now shared across architectures.</p>
+<p><strong>What to check when upgrading</strong> — Only the commit history was read, so we could not confirm whether there are breaking changes. These changes apply when you use the MLX runner on Apple Silicon.</p>
+<p>Release notice: None</p>
+<h4 id="podman-v621--v5811">podman v6.2.1 · v5.8.11<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#podman-v621--v5811"><span class="icon icon-link"></span></a></h4>
+<p>A container engine.</p>
+<p><strong>What changed</strong> — v6.2.1 fixes ConfigMaps and Secrets mounted as executable with <code>podman kube play</code> not being executable right at pod launch, and the Docker-compatible API returning an empty image author and failing to inspect networks without a gateway. Both versions fix read-only containers using secrets failing to start and <code>podman exec</code> failing to set <code>oom_score_adj</code> as a rootless user. v5.8.11 also fixes being unable to connect to a VM on Windows after the host was shut down.</p>
+<p><strong>What to check when upgrading</strong> — This release is safe to upgrade to as is.</p>
+<p>Release notice: <a href="https://github.com/podman-container-tools/podman/blob/v6.2.1/RELEASE_NOTES.md">RELEASE_NOTES.md</a></p>
+<h4 id="react-native-skia-v3131--v3120--v3111--v2157">React Native Skia v3.13.1 · v3.12.0 · v3.11.1 · v2.15.7<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#react-native-skia-v3131--v3120--v3111--v2157"><span class="icon icon-link"></span></a></h4>
+<p>A library that brings the Skia graphics engine to React Native.</p>
+<p><strong>What changed</strong> — 3.x adds <code>Surface.flushAsync()</code> and <code>Skia.purgeGpuResources()</code> for freeing GPU resources, and now uses one recorder per offscreen surface. Apple binaries for CocoaPods and SPM are now downloaded from GitHub releases, and v3.13.1 fixes the ITMS-91063 warning on App Store submission caused by build stamp file names. 2.x (v2.15.6 and v2.15.7) received backports that throw <code>SkiaSurfaceUnavailableError</code> when the web has no drawing surface and accept a <code>TypefaceFontProvider</code> wherever a <code>FontMgr</code> is expected.</p>
+<p><strong>What to check when upgrading</strong> — Only the commit history was read, so we could not confirm whether there are breaking changes. The download location for iOS binaries changed, so check this if GitHub downloads are blocked on your internal network.</p>
+<p>Release notice: None</p>
+<h4 id="rolldown-134">Rolldown 1.3.4<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#rolldown-134"><span class="icon icon-link"></span></a></h4>
+<p>A JS/TS bundler written in Rust.</p>
+<p><strong>What changed</strong> — A built-in <code>injectPlugin</code> with <code>include</code>/<code>exclude</code> was added, along with <code>maxDuplicatedSize</code> to keep widely copied chunks as files and <code>declaredModuleSize</code> for plugins to declare a module's real size. Passing the <code>watch</code> option to <code>build()</code> now warns. There are many bug fixes, such as code splitting counting JSON modules as 0 bytes, overwriting <code>module.exports</code> of a CommonJS entry, and hangs when <code>resolveId</code> awaits <code>this.load()</code>.</p>
+<p><strong>What to check when upgrading</strong> — This release is safe to upgrade to as is. The code splitting fixes may slightly change chunk composition, so compare your bundle output.</p>
+<p>Release notice: <a href="https://github.com/rolldown/rolldown/blob/main/CHANGELOG.md">CHANGELOG.md</a></p>
+<h4 id="rust-11001">Rust 1.100.1<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#rust-11001"><span class="icon icon-link"></span></a></h4>
+<p>A systems programming language.</p>
+<p><strong>What changed</strong> — It fixes a regression in 1.100.0 where a change to the unstable <code>const</code> version of <code>Iterator</code> caused some types not to be seen as implementing <code>Iterator</code> even when a valid implementation existed.</p>
+<p><strong>What to check when upgrading</strong> — If you hit <code>Iterator</code>-related compile errors after upgrading to 1.100.0, this version resolves them. This release is safe to upgrade to as is.</p>
+<p>Release notice: <a href="https://github.com/rust-lang/rust/blob/1.100.1/RELEASES.md">RELEASES.md</a></p>
+<h4 id="storybook-1069">Storybook 10.6.9<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#storybook-1069"><span class="icon icon-link"></span></a></h4>
+<p>A UI component development tool.</p>
+<p><strong>What changed</strong> — Telemetry now detects renderers for React Native, Astro and unlisted frameworks. It is the only entry in this version's changelog.</p>
+<p><strong>What to check when upgrading</strong> — This release is safe to upgrade to as is.</p>
+<p>Release notice: <a href="https://github.com/storybookjs/storybook/blob/next/CHANGELOG.md">CHANGELOG.md</a></p>
+<h4 id="valkey-921">Valkey 9.2.1<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#valkey-921"><span class="icon icon-link"></span></a></h4>
+<p>A key/value store.</p>
+<p><strong>What changed</strong> — Because of the TLS loading change in 9.2.0, the server refused to start or apply TLS configuration when an expired root certificate was left in a <code>tls-ca-cert-file</code> bundle; this was fixed by restoring the pre-9.2 behavior. Crash fixes include a <code>PHGET</code> crash during a forkless save, a double mutex unlock when reducing the number of IO threads, and a use-after-free while handling a cluster bus message. The upgrade urgency is MODERATE.</p>
+<p><strong>What to check when upgrading</strong> — If your server would not start because of TLS after upgrading to 9.2.0, this version resolves it. It is a patch within the same minor and can be applied as is.</p>
+<p>Release notice: <a href="https://github.com/valkey-io/valkey/blob/9.2.1/00-RELEASENOTES">00-RELEASENOTES</a></p>
+<h4 id="vue-router-553--552">Vue Router 5.5.3 · 5.5.2<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#vue-router-553--552"><span class="icon icon-link"></span></a></h4>
+<p>The official routing library for Vue.js.</p>
+<p><strong>What changed</strong> — 5.5.3 makes <code>__VUE_OPTIONS_API__</code> default to true in the Node ESM entry and adds a <code>caseSensitive</code> option to the experimental router. 5.5.2 removes the old <code>NavigationResult</code> from the experimental API and fixes experimental-feature bugs such as data loader context leaking between SSR requests and scroll restoration for vapor components.</p>
+<p><strong>What to check when upgrading</strong> — If you used <code>NavigationResult</code> from the experimental API, it was removed in 5.5.2 and you need to update your code. If you only use the stable API, you can upgrade as is.</p>
+<p>Release notice: <a href="https://github.com/vuejs/router/blob/main/packages/router/CHANGELOG.md">packages/router/CHANGELOG.md</a></p>
+<h3 id="wrapping-up">Wrapping Up<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#wrapping-up"><span class="icon icon-link"></span></a></h3>
+<p>One release was left out of the body because we could not read its changes (skipped): Visual Studio Code 1.148.0. The repository has no readable release notes and the change history has more than 500 entries, so it could not be summarized.</p>
+<p>The 11 failed checks are sources based on official websites that we could not read because the hosts are blocked on the session network: Expo SDK, GraalVM, JDK, Android, Boundary, Cursor, GitButler, Manus, Swift, Ubuntu and Xcode.</p>
+<p>Method: based on npm/PyPI/git tags (GitHub release bodies not accessed)</p>13:["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"post-prose","dangerouslySetInnerHTML":{"__html":"$22"}}]}]
+14:["$","nav",null,{"aria-label":"Previous / Next","className":"border-line mt-11 grid grid-cols-1 gap-3.5 border-t pt-7 sm:grid-cols-2","children":[["$","$L11",null,{"href":"/en/posts/2026-11-23-package-release-weekly","className":"group border-line bg-surface hover:border-accent flex flex-col gap-1.5 rounded-xl border px-[18px] py-4 transition-colors","rel":"prev","children":[["$","span",null,{"className":"text-accent flex items-center gap-1.5 font-mono text-[12px]","children":[["$","$L23",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"h-3.5 w-3.5","aria-hidden":"true"}],"Previous"]}],["$","span",null,{"className":"text-ink group-hover:text-accent text-[15px] leading-snug font-bold","children":"Weekly Package Releases — 2026-11-23"}]]}],["$","span",null,{"aria-hidden":"true"}]]}]
+15:["$","div",null,{"className":"hidden lg:block","children":["$","$L24",null,{"headings":[{"id":"️-tldr","text":"✍️ TL;DR","depth":2},{"id":"this-week-at-a-glance","text":"This Week at a Glance","depth":2},{"id":"changes-by-package","text":"Changes by Package","depth":2},{"id":"clickhouse-v268509-lts--v263743-lts","text":"ClickHouse v26.8.50.9-lts · v26.3.74.3-lts","depth":3},{"id":"zed-v1302","text":"Zed v1.30.2","depth":3},{"id":"pnpm-12240","text":"pnpm 12.24.0","depth":3},{"id":"-major-electron-4550--44116--43813","text":"🔺 Major Electron 45.5.0 · 44.11.6 · 43.8.13","depth":3},{"id":"oxfmt-0800","text":"Oxfmt 0.80.0","depth":3},{"id":"oxlint-1950","text":"Oxlint 1.95.0","depth":3},{"id":"nuxt-ui-4131","text":"Nuxt UI 4.13.1","depth":3},{"id":"-major-nx-2410--2407","text":"🔺 Major Nx 24.1.0 · 24.0.7","depth":3},{"id":"grafana-1332--1327--13111--13014--12416","text":"Grafana 13.3.2 · 13.2.7 · 13.1.11 · 13.0.14 · 12.4.16","depth":3},{"id":"homebrew-7017-2-patches","text":"Homebrew 7.0.17 (2 patches)","depth":3},{"id":"logtape-243--2314--2217--2121--2030","text":"LogTape 2.4.3 · 2.3.14 · 2.2.17 · 2.1.21 · 2.0.30","depth":3},{"id":"vite-840","text":"Vite 8.4.0","depth":3},{"id":"eslint-10160","text":"ESLint 10.16.0","depth":3},{"id":"hono-41323-3-patches","text":"Hono 4.13.23 (3 patches)","depth":3},{"id":"kubernetes-v1373--v1367","text":"Kubernetes v1.37.3 · v1.36.7","depth":3},{"id":"nuxt-470","text":"Nuxt 4.7.0","depth":3},{"id":"opensearch-3101--2198","text":"OpenSearch 3.10.1 · 2.19.8","depth":3},{"id":"react-router-853--7187","text":"React Router 8.5.3 · 7.18.7","depth":3},{"id":"rspack-234","text":"Rspack 2.3.4","depth":3},{"id":"vitest-512","text":"Vitest 5.1.2","depth":3},{"id":"argo-cd-v363--v359","text":"Argo CD v3.6.3 · v3.5.9","depth":3},{"id":"biome-269","text":"Biome 2.6.9","depth":3},{"id":"crossplane-v250--v244--v238--v12015","text":"Crossplane v2.5.0 · v2.4.4 · v2.3.8 · v1.20.15","depth":3},{"id":"gradle-993","text":"Gradle 9.9.3","depth":3},{"id":"ollama-v04019-2-patches","text":"ollama v0.40.19 (2 patches)","depth":3},{"id":"podman-v621--v5811","text":"podman v6.2.1 · v5.8.11","depth":3},{"id":"react-native-skia-v3131--v3120--v3111--v2157","text":"React Native Skia v3.13.1 · v3.12.0 · v3.11.1 · v2.15.7","depth":3},{"id":"rolldown-134","text":"Rolldown 1.3.4","depth":3},{"id":"rust-11001","text":"Rust 1.100.1","depth":3},{"id":"storybook-1069","text":"Storybook 10.6.9","depth":3},{"id":"valkey-921","text":"Valkey 9.2.1","depth":3},{"id":"vue-router-553--552","text":"Vue Router 5.5.3 · 5.5.2","depth":3},{"id":"wrapping-up","text":"Wrapping Up","depth":2}],"title":"Contents"}]}]
+16:["$","script","script-0",{"src":"/_next/static/chunks/43zhedf-8k_d8.js","async":true}]
+17:["$","$L25",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@26"}]}]
+21:true
+9:300
+26:null
+9:C
+20:0
+b:"$undefined"
+7:"$undefined"
+1f:"$undefined"
+18:"$undefined"
