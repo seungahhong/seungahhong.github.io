@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "rangeDays": 90,
   "items": [
     {
       "slug": "2026-06-02-LLM-WIKI",
-      "views": 102
+      "views": 96
     },
     {
       "slug": "2026-06-04-fe-harness",
-      "views": 92
+      "views": 90
     },
     {
       "slug": "2026-09-19-react-router-v8",
@@ -27,15 +27,23 @@
       "views": 22
     },
     {
-      "slug": "2026-07-14-typescript7.0",
-      "views": 21
+      "slug": "2026-11-14-package-release-weekly",
+      "views": 22
     },
     {
-      "slug": "2026-11-14-package-release-weekly",
-      "views": 21
+      "slug": "2026-07-14-typescript7.0",
+      "views": 20
+    },
+    {
+      "slug": "2026-11-05-claude-code-team-code-review",
+      "views": 20
     },
     {
       "slug": "2026-06-01-RAG",
+      "views": 19
+    },
+    {
+      "slug": "2026-07-13-vite8.0",
       "views": 19
     },
     {
@@ -43,23 +51,19 @@
       "views": 19
     },
     {
-      "slug": "2026-11-05-claude-code-team-code-review",
-      "views": 19
-    },
-    {
-      "slug": "2026-07-13-vite8.0",
-      "views": 18
-    },
-    {
       "slug": "2026-09-15-vitest5",
       "views": 18
     },
     {
       "slug": "2026-06-03-claude-marketplace",
-      "views": 17
+      "views": 16
     },
     {
       "slug": "2022-07-25-msw",
+      "views": 15
+    },
+    {
+      "slug": "2025-09-07-vite7.0",
       "views": 15
     },
     {
@@ -72,10 +76,6 @@
     },
     {
       "slug": "2024-11-23-nextjs-v15-migration",
-      "views": 14
-    },
-    {
-      "slug": "2025-09-07-vite7.0",
       "views": 14
     },
     {
@@ -95,7 +95,15 @@
       "views": 13
     },
     {
+      "slug": "2024-04-28-esbuild",
+      "views": 12
+    },
+    {
       "slug": "2026-08-23-ai-native-sdlc-playbook",
+      "views": 12
+    },
+    {
+      "slug": "2026-09-13-writing-specs-for-agents",
       "views": 12
     },
     {
@@ -104,14 +112,6 @@
     },
     {
       "slug": "2023-07-23-react-query-v5",
-      "views": 11
-    },
-    {
-      "slug": "2024-04-28-esbuild",
-      "views": 11
-    },
-    {
-      "slug": "2026-09-13-writing-specs-for-agents",
       "views": 11
     },
     {
@@ -131,19 +131,11 @@
       "views": 10
     },
     {
-      "slug": "2023-10-30-nextjs-v14",
-      "views": 10
-    },
-    {
       "slug": "2024-03-18-pnpm",
       "views": 10
     },
     {
       "slug": "2024-12-05-react-v19",
-      "views": 10
-    },
-    {
-      "slug": "2026-07-05-meta-harness",
       "views": 10
     },
     {
@@ -155,7 +147,15 @@
       "views": 10
     },
     {
+      "slug": "2026-11-21-product-spec-harness",
+      "views": 10
+    },
+    {
       "slug": "2023-08-26-react-hook-form-v7",
+      "views": 9
+    },
+    {
+      "slug": "2023-10-30-nextjs-v14",
       "views": 9
     },
     {
@@ -171,19 +171,15 @@
       "views": 9
     },
     {
+      "slug": "2026-07-05-meta-harness",
+      "views": 9
+    },
+    {
       "slug": "2026-08-25-agentic-code-quality",
       "views": 9
     },
     {
-      "slug": "2026-08-26-agent-skills",
-      "views": 9
-    },
-    {
       "slug": "2026-09-16-token-roles-agent-design",
-      "views": 9
-    },
-    {
-      "slug": "2026-11-21-product-spec-harness",
       "views": 9
     },
     {
@@ -219,6 +215,10 @@
       "views": 8
     },
     {
+      "slug": "2026-08-26-agent-skills",
+      "views": 8
+    },
+    {
       "slug": "2026-09-17-ai-native-revenue-org",
       "views": 8
     },
@@ -232,14 +232,6 @@
     },
     {
       "slug": "2022-03-22-recoil",
-      "views": 7
-    },
-    {
-      "slug": "2022-03-30-SWR",
-      "views": 7
-    },
-    {
-      "slug": "2022-06-08-react18",
       "views": 7
     },
     {
@@ -259,7 +251,11 @@
       "views": 6
     },
     {
-      "slug": "2020-04-12-webtools",
+      "slug": "2022-03-30-SWR",
+      "views": 6
+    },
+    {
+      "slug": "2022-06-08-react18",
       "views": 6
     },
     {
@@ -293,6 +289,10 @@
     {
       "slug": "2026-10-26-package-release-weekly",
       "views": 6
+    },
+    {
+      "slug": "2020-04-12-webtools",
+      "views": 5
     },
     {
       "slug": "2022-02-13-react17",
@@ -335,6 +335,10 @@
       "views": 4
     },
     {
+      "slug": "2022-05-31-css-in-js",
+      "views": 4
+    },
+    {
       "slug": "2023-11-26-react-hook-form-inside",
       "views": 4
     },
@@ -356,10 +360,6 @@
     },
     {
       "slug": "2022-03-26-redux-toolkit",
-      "views": 3
-    },
-    {
-      "slug": "2022-05-31-css-in-js",
       "views": 3
     },
     {
