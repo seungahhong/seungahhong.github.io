@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "rangeDays": 90,
   "items": [
     {
@@ -27,12 +27,16 @@
       "views": 23
     },
     {
+      "slug": "2026-07-13-vite8.0",
+      "views": 22
+    },
+    {
       "slug": "2026-11-14-package-release-weekly",
       "views": 22
     },
     {
-      "slug": "2026-07-13-vite8.0",
-      "views": 21
+      "slug": "2026-06-01-RAG",
+      "views": 20
     },
     {
       "slug": "2026-10-11-brownfield-agentic-engineering",
@@ -43,11 +47,11 @@
       "views": 20
     },
     {
-      "slug": "2026-06-01-RAG",
+      "slug": "2026-07-14-typescript7.0",
       "views": 19
     },
     {
-      "slug": "2026-07-14-typescript7.0",
+      "slug": "2026-09-15-vitest5",
       "views": 19
     },
     {
@@ -55,12 +59,8 @@
       "views": 18
     },
     {
-      "slug": "2026-09-15-vitest5",
-      "views": 18
-    },
-    {
       "slug": "2026-10-22-tanstack-start",
-      "views": 16
+      "views": 17
     },
     {
       "slug": "2022-07-25-msw",
