@@ -190,3 +190,49 @@ test.describe('Gatsby 옛 주소 → 현재 주소 합치기', () => {
     },
   );
 });
+
+/**
+ * 루트 레이아웃이 하나라 정적 HTML은 모두 `<html lang="ko">`로 나온다. JS를 실행하지
+ * 않는 크롤러(대부분의 AI 크롤러)는 이 첫 HTML만 보므로, `postbuild`
+ * (scripts/localize-html-lang.mjs)가 로케일별로 고쳐 놓았는지 산출물로 확인한다.
+ */
+test.describe('로케일별 정적 HTML 신호', () => {
+  test(
+    '사이트맵의 모든 URL이 첫 HTML부터 자기 언어의 lang을 가진다',
+    { tag: ['@regression', '@e2e-mock'] },
+    async ({ request }) => {
+      const expected = { ko: 'ko-KR', en: 'en' } as const;
+      const wrong: string[] = [];
+      for (const loc of await sitemapLocs(request)) {
+        const locale = loc.replace(SITE_ORIGIN, '').split('/')[1] as
+          keyof typeof expected | undefined;
+        if (!locale || !(locale in expected)) continue;
+        const { html } = await fetchPageHtml(request, loc);
+        const lang = html.match(/<html[^>]*\slang="([^"]+)"/)?.[1];
+        if (lang !== expected[locale]) wrong.push(`${loc} → ${lang}`);
+      }
+      expect(wrong).toEqual([]);
+    },
+  );
+
+  test(
+    '로케일별 RSS 피드가 있고 페이지가 자동 발견 링크로 가리킨다',
+    { tag: ['@regression', '@e2e-mock'] },
+    async ({ request }) => {
+      for (const locale of ['ko', 'en']) {
+        const feed = await request.get(`/${locale}/rss.xml`);
+        expect(feed.status()).toBe(200);
+        const xml = await feed.text();
+        expect(xml).toContain('<rss version="2.0"');
+        expect(xml).toContain(
+          `<atom:link href="${SITE_ORIGIN}/${locale}/rss.xml" rel="self"`,
+        );
+
+        const home = await (await request.get(`/${locale}/`)).text();
+        expect(home).toContain(
+          `<link rel="alternate" type="application/rss+xml" href="${SITE_ORIGIN}/${locale}/rss.xml"/>`,
+        );
+      }
+    },
+  );
+});

@@ -7,9 +7,14 @@ import {
   getPostBySlug,
   getPostMeta,
 } from '@/lib/posts';
-import { locales, localeHtmlLang } from '@/i18n/config';
-import { ogImagePath, siteConfig } from '@/lib/site';
-import { absoluteUrl, decodeSlugParam, postPath } from '@/lib/routes';
+import { locales, ogAlternateLocales, ogLocale } from '@/i18n/config';
+import { isoDateTimeKst, ogImagePath, siteConfig } from '@/lib/site';
+import {
+  absoluteUrl,
+  decodeSlugParam,
+  feedAlternateTypes,
+  postPath,
+} from '@/lib/routes';
 import { blogPostingJsonLd, breadcrumbJsonLd } from '@/lib/jsonld';
 import JsonLd from '@/components/JsonLd';
 import PostHeader from '@/components/post/PostHeader';
@@ -52,15 +57,19 @@ export async function generateMetadata({
         en: absoluteUrl(postPath('en', slug)),
         'x-default': absoluteUrl(postPath('ko', slug)),
       },
+      types: feedAlternateTypes(locale),
     },
     openGraph: {
       type: 'article',
+      // 하위 라우트의 openGraph는 레이아웃 값을 통째로 대체하므로 site_name도 다시 싣는다.
+      siteName: dict.meta.siteTitle,
       title: meta.title,
       description: meta.excerpt,
-      locale: localeHtmlLang[locale],
+      locale: ogLocale[locale],
+      alternateLocale: ogAlternateLocales(locale),
       url: absoluteUrl(postPath(locale, slug)),
-      publishedTime: meta.date,
-      modifiedTime: meta.date,
+      publishedTime: isoDateTimeKst(meta.date),
+      modifiedTime: isoDateTimeKst(meta.updated ?? meta.date),
       authors: [siteConfig.social.portfolio],
       section: meta.category,
       tags: meta.tags,

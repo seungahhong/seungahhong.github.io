@@ -6,7 +6,14 @@ import HtmlLang from '@/components/layout/HtmlLang';
 import SearchProvider from '@/components/search/SearchProvider';
 import { getAllPosts } from '@/lib/posts';
 import { getDictionary } from '@/lib/i18n';
-import { isLocale, locales, localeHtmlLang, type Locale } from '@/i18n/config';
+import {
+  isLocale,
+  locales,
+  localeHtmlLang,
+  ogAlternateLocales,
+  ogLocale,
+  type Locale,
+} from '@/i18n/config';
 import { absoluteUrl, localePath, metadataAlternates } from '@/lib/routes';
 import { ogImagePath } from '@/lib/site';
 
@@ -44,7 +51,8 @@ export async function generateMetadata({
       siteName: dict.meta.siteTitle,
       title: dict.meta.siteTitle,
       description: dict.meta.siteDescription,
-      locale: localeHtmlLang[locale],
+      locale: ogLocale[locale],
+      alternateLocale: ogAlternateLocales(locale),
       url: absoluteUrl(localePath(locale)),
       images: [ogImage],
     },

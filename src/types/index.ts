@@ -5,6 +5,8 @@ export interface PostFrontmatter {
   title: string;
   date: string;
   published?: string;
+  /** 내용을 실제로 고친 날짜(YYYY-MM-DD). 사이트맵 lastmod·dateModified에 쓰인다. */
+  updated?: string;
   category: string;
   tags?: string[];
   thumbnail?: string;
@@ -27,6 +29,12 @@ export interface PostMeta {
   slug: string;
   title: string;
   date: string; // YYYY-MM-DD
+  /**
+   * 마지막으로 내용을 고친 날짜(frontmatter `updated`, 없으면 date).
+   * 사이트맵 lastmod와 dateModified의 근거 — Google은 lastmod가 실제 수정과
+   * 꾸준히 맞을 때만 믿으므로 빌드 시각이 아니라 이 값을 쓴다.
+   */
+  updated?: string;
   category: string;
   tags: string[];
   thumbnail: string | null;

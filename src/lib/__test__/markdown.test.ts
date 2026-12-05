@@ -90,6 +90,18 @@ describe('makeExcerpt', () => {
     expect(excerpt).not.toContain('const');
     expect(excerpt).toContain('본문 내용');
   });
+
+  it('제목 줄은 요약에서 빼고 본문 문장으로 시작한다', () => {
+    expect(
+      makeExcerpt('# SVELTE\n\nSvelte는 컴파일러입니다.\n\n## 특징\n\n빠르다.'),
+    ).toBe('Svelte는 컴파일러입니다. 빠르다.');
+  });
+
+  it('제목뿐인 글이면 제목 텍스트를 요약으로 쓴다', () => {
+    expect(makeExcerpt('# 제목만 있음\n\n## 소제목')).toBe(
+      '제목만 있음 소제목',
+    );
+  });
 });
 
 describe('renderMarkdown', () => {

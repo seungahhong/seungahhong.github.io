@@ -130,6 +130,21 @@ describe('JSON-LD 노드 내용 @regression', () => {
     ]);
   });
 
+  it('발행일·수정일을 KST 시간대가 붙은 ISO 8601로 싣는다', () => {
+    const node = blogPostingJsonLd(
+      makePostMeta({ date: '2024-03-01', updated: '2024-04-10' }),
+      'ko',
+      dict,
+    );
+    expect(node.datePublished).toBe('2024-03-01T00:00:00+09:00');
+    expect(node.dateModified).toBe('2024-04-10T00:00:00+09:00');
+  });
+
+  it('수정일이 없으면 dateModified는 발행일이다', () => {
+    const node = blogPostingJsonLd(makePostMeta(), 'ko', dict);
+    expect(node.dateModified).toBe(node.datePublished);
+  });
+
   it('썸네일이 없는 글은 로케일 기본 OG 이미지를 절대 URL로 쓴다', () => {
     const node = blogPostingJsonLd(
       makePostMeta({ thumbnail: null }),

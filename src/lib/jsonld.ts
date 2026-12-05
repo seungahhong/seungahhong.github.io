@@ -1,7 +1,7 @@
 import { localeHtmlLang, type Locale } from '@/i18n/config';
 import type { Dictionary } from '@/lib/i18n';
 import type { PostMeta } from '@/types';
-import { ogImagePath, siteConfig } from '@/lib/site';
+import { isoDateTimeKst, ogImagePath, siteConfig } from '@/lib/site';
 import { absoluteUrl, localePath, postPath } from '@/lib/routes';
 
 type JsonLdObject = Record<string, unknown>;
@@ -103,7 +103,7 @@ export function blogJsonLd(
       '@type': 'BlogPosting',
       headline: post.title,
       description: post.excerpt,
-      datePublished: post.date,
+      datePublished: isoDateTimeKst(post.date),
       url: absoluteUrl(postPath(locale, post.slug)),
       keywords: post.tags,
     })),
@@ -197,8 +197,8 @@ export function blogPostingJsonLd(
     '@type': 'BlogPosting',
     headline: post.title,
     description: post.excerpt,
-    datePublished: post.date,
-    dateModified: post.date,
+    datePublished: isoDateTimeKst(post.date),
+    dateModified: isoDateTimeKst(post.updated ?? post.date),
     inLanguage: localeHtmlLang[locale],
     url,
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },

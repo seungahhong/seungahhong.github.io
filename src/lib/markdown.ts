@@ -68,16 +68,22 @@ export function extractHeadings(markdown: string): TocHeading[] {
 
 /** 목록 카드용 발췌문(기본 160자). */
 export function makeExcerpt(content: string, max = 160): string {
-  const text = content
-    .replace(/```[\s\S]*?```/g, ' ')
-    .replace(/!\[[^\]]*\]\([^)]*\)/g, ' ')
-    .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
-    .replace(/^#{1,6}\s+/gm, '')
-    .replace(/^>\s?/gm, '')
-    .replace(/[*_`~#|]/g, ' ')
-    .replace(/<[^>]+>/g, ' ')
-    .replace(/\s+/g, ' ')
-    .trim();
+  const plain = (source: string) =>
+    source
+      .replace(/```[\s\S]*?```/g, ' ')
+      .replace(/!\[[^\]]*\]\([^)]*\)/g, ' ')
+      .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
+      .replace(/^#{1,6}\s+/gm, '')
+      .replace(/^>\s?/gm, '')
+      .replace(/[*_`~#|]/g, ' ')
+      .replace(/<[^>]+>/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+  // 이 excerpt가 meta description·og:description·BlogPosting.description이 된다.
+  // 글 대부분이 `# 설치`, `# SVELTE` 같은 제목으로 시작해서 제목까지 이어 붙이면
+  // 검색 결과 스니펫이 "Install …"처럼 문장이 아닌 단어로 시작한다. 제목 줄은 빼고
+  // 본문 문장만 쓴다(제목뿐인 글이면 제목을 포함한 원래 방식으로 되돌린다).
+  const text = plain(content.replace(/^#{1,6}\s+.*$/gm, ' ')) || plain(content);
   if (text.length <= max) return text;
   return text.slice(0, max).replace(/\s+\S*$/, '') + '…';
 }
