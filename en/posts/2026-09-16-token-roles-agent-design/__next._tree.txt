@@ -1,6 +1,6 @@
-:HL["/_next/static/chunks/3t7xzt-rud1rz.css","style"]
+:HL["/_next/static/chunks/3p36-44gwqty4.css","style"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"2026-09-16-token-roles-agent-design","s":[]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":"posts","h":64,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"lang","t":"d","k":"en","s":["about","blog"]},"h":32,"c":"$Q2"}]]
-0:{"b":"yZK6eof7q6NwkS2ZMrtEJ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"kD7NZ1oZsu24YbrVorAmT","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

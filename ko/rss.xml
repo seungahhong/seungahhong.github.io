@@ -6,7 +6,19 @@
     <description>홍승아 기술 블로그 — 개발하며 배우고 고민한 내용을 정리하고, 실무 경험과 기술 지식을 공유합니다.</description>
     <language>ko-KR</language>
     <atom:link href="https://seungahhong.github.io/ko/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 28 Nov 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>RAG vs CAG vs KAG — LLM이 모르는 지식을 쓰게 하는 세 가지 방법, 언제 무엇을 쓸까</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-12-05-rag-cag-kag/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-12-05-rag-cag-kag/</guid>
+      <pubDate>Fri, 04 Dec 2026 15:00:00 GMT</pubDate>
+      <description>LLM은 학습 시점 이후의 데이터도, 우리 회사 내부 문서도 모릅니다. 이 빈칸을 메우는 방법을 세 가지로 나눈 인포그래픽이 최근 많이 공유됐습니다. GenAI.works의 &quot;RAG vs CAG vs KAG — How LLMs use knowledge they were never…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>AI 엔지니어링</category>
+      <category>RAG</category>
+      <category>LLM</category>
+      <category>컨텍스트엔지니어링</category>
+    </item>
     <item>
       <title>이번 주 패키지 릴리스 정리 — 2026-11-29</title>
       <link>https://seungahhong.github.io/ko/posts/2026-11-29-package-release-weekly/</link>

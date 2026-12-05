@@ -6,7 +6,19 @@
     <description>SeungAh Hong&apos;s Tech Blog — notes on what I learn and think about while building, sharing hands-on experience and technical knowledge.</description>
     <language>en</language>
     <atom:link href="https://seungahhong.github.io/en/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 28 Nov 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>RAG vs CAG vs KAG — Three Ways to Give an LLM Knowledge It Never Saw, and When to Use Each</title>
+      <link>https://seungahhong.github.io/en/posts/2026-12-05-rag-cag-kag/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2026-12-05-rag-cag-kag/</guid>
+      <pubDate>Fri, 04 Dec 2026 15:00:00 GMT</pubDate>
+      <description>An LLM knows nothing about data from after its training cutoff or about your company&apos;s internal documents. An infographic from GenAI.works that sorts the fixes…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>AI Engineering</category>
+      <category>RAG</category>
+      <category>LLM</category>
+      <category>context-engineering</category>
+    </item>
     <item>
       <title>Weekly Package Releases — 2026-11-29</title>
       <link>https://seungahhong.github.io/en/posts/2026-11-29-package-release-weekly/</link>
