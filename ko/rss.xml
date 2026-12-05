@@ -1,0 +1,1043 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>홍승아 기술 블로그</title>
+    <link>https://seungahhong.github.io/ko/</link>
+    <description>홍승아 기술 블로그 — 개발하며 배우고 고민한 내용을 정리하고, 실무 경험과 기술 지식을 공유합니다.</description>
+    <language>ko-KR</language>
+    <atom:link href="https://seungahhong.github.io/ko/rss.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Sat, 28 Nov 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>이번 주 패키지 릴리스 정리 — 2026-11-29</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-11-29-package-release-weekly/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-11-29-package-release-weekly/</guid>
+      <pubDate>Sat, 28 Nov 2026 15:00:00 GMT</pubDate>
+      <description>Grafana가 유지보수 중인 다섯 라인 모두에 CVE 수정을 내보냈고 Argo CD는 보안 권고 7건, LogTape는 보안 권고 2건을 고쳤으며, 기능 쪽에서는 Vite 8.4.0·Nuxt 4.7.0·pnpm 12.24.0이 각각 큰 마이너 릴리스를 냈습니다. 기간은…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>주간 릴리스</category>
+    </item>
+    <item>
+      <title>이번 주 패키지 릴리스 정리 — 2026-11-23</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-11-23-package-release-weekly/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-11-23-package-release-weekly/</guid>
+      <pubDate>Sun, 22 Nov 2026 15:00:00 GMT</pubDate>
+      <description>Gradle·Valkey·pnpm·Argo CD가 한 주에 보안 수정을 내보냈고(Gradle은 High 등급 4건, Valkey는 모든 유지보수 라인에 CVE-2026-130822), pnpm 12.23.0은 플랫폼 variants 기능을 없애는 breaking change(기존…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>주간 릴리스</category>
+    </item>
+    <item>
+      <title>인수조건을 계층별 테스트로 — test-layering-harness</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-11-22-test-layering-harness/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-11-22-test-layering-harness/</guid>
+      <pubDate>Sat, 21 Nov 2026 15:00:00 GMT</pubDate>
+      <description>test-layering-harness는 제 Claude Code 플러그인 마켓플레이스(seungah-claude-plugins)에 올려 둔 단일 스킬 플러그인입니다. 인수조건(Acceptance Criteria, Given-When-Then)을 받아 어떤 테스트를, 어느 계층에,…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>테스트</category>
+      <category>하네스</category>
+      <category>단위테스트</category>
+      <category>E2E</category>
+      <category>Claude</category>
+    </item>
+    <item>
+      <title>쓰기 전에 묻고, 쓴 뒤에 의심한다 — product-spec-harness</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-11-21-product-spec-harness/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-11-21-product-spec-harness/</guid>
+      <pubDate>Fri, 20 Nov 2026 15:00:00 GMT</pubDate>
+      <description>product-spec-harness는 기획자(PM)가 요구·문제나 기획안 초안을 가지고 제품 기획문서(PRD) → 사용자 스토리 → 인수조건 을 단계별로 작성하고 검증하도록 돕는 Claude Code 플러그인입니다. 개발 착수 전 단계의 기획 산출물에만 집중하고, 특정 도메인에…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>AI 엔지니어링</category>
+      <category>하네스</category>
+      <category>스펙</category>
+      <category>에이전트</category>
+      <category>Claude</category>
+    </item>
+    <item>
+      <title>이번 주 패키지 릴리스 정리 — 2026-11-16</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-11-16-package-release-weekly/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-11-16-package-release-weekly/</guid>
+      <pubDate>Sun, 15 Nov 2026 15:00:00 GMT</pubDate>
+      <description>Grafana 12.4.15가 이전 유지보수 라인에 CVE 8건 보안 수정을 내보냈고, FastAPI 0.163.0은 의존성마다 동시 실행 수를 제한하는 Depends(max concurrency=...) 를 추가했습니다. 기간은 2026-11-09 2026-11-16(KST)입니다.…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>주간 릴리스</category>
+    </item>
+    <item>
+      <title>이번 주 패키지 릴리스 정리 — 2026-11-14</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-11-14-package-release-weekly/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-11-14-package-release-weekly/</guid>
+      <pubDate>Fri, 13 Nov 2026 15:00:00 GMT</pubDate>
+      <description>Node.js가 26·24·22 세 LTS 라인에 HTTP/2·TLS 관련 High 등급 CVE 여러 건을 고친 보안 릴리스를 냈고, Grafana(CVE 6건)·Gradle(Critical 등급 포함 보안 권고 3건)·Podman(CVE 3건)도 보안 수정을 냈습니다. Rust…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>주간 릴리스</category>
+    </item>
+    <item>
+      <title>이번 주 패키지 릴리스 정리 — 2026-11-07</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-11-07-package-release-weekly/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-11-07-package-release-weekly/</guid>
+      <pubDate>Fri, 06 Nov 2026 15:00:00 GMT</pubDate>
+      <description>Next.js(16.4.5·15.5.29)가 엣지 응답의 내부 쿠키 헤더 제거 등 보안성 수정을 낸 데 이어, Nuxt 4.6.4는 개발 서버 Host 헤더 검증과 x-forwarded-proto 신뢰 범위 제한을, Hono 4.13.16은 JWT 서명 검증 강화와 라우터· mount…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>주간 릴리스</category>
+    </item>
+    <item>
+      <title>사람이 모든 줄을 읽지 않아도 되는 이유 — Claude Code 팀의 코드 리뷰 방식</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-11-05-claude-code-team-code-review/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-11-05-claude-code-team-code-review/</guid>
+      <pubDate>Wed, 04 Nov 2026 15:00:00 GMT</pubDate>
+      <description>Addy Osmani, Morgan Westlee Lunt, Qing Wang이 claude.dev 블로그에 쓴 How the Claude Code team does code review(2026-10-15)를 읽고 정리한 글입니다. 리뷰를 없앤 게 아니라, 읽기의 대부분을 기계로…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>AI 엔지니어링</category>
+      <category>코드품질</category>
+      <category>에이전트</category>
+      <category>Claude</category>
+      <category>하네스</category>
+    </item>
+    <item>
+      <title>이번 주 패키지 릴리스 정리 — 2026-10-26</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-10-26-package-release-weekly/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-10-26-package-release-weekly/</guid>
+      <pubDate>Sun, 25 Oct 2026 15:00:00 GMT</pubDate>
+      <description>침해된 eMudhra 중간 인증서를 신뢰하지 않도록 바꾸는 패치가 Electron·Deno·Bazel·Crossplane·Terraform·Argo CD·Turborepo 등 여러 도구에 한꺼번에 나왔고, Node.js(CVE 9건)와 Kyverno(보안 권고 24건)도 보안 릴리스를…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>주간 릴리스</category>
+    </item>
+    <item>
+      <title>TanStack Start 1.0</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-10-22-tanstack-start/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-10-22-tanstack-start/</guid>
+      <pubDate>Wed, 21 Oct 2026 15:00:00 GMT</pubDate>
+      <description>TanStack Start는 TanStack Router 위에 SSR · 스트리밍 · 서버 함수 · 미들웨어를 얹은 풀스택 React 프레임워크이고, 2026년 10월 13일 1.0(npm 1.169 )으로 정식 안정화됐습니다. 기본값은 &quot;서버에서 그리고 브라우저에서 하이드레이션하는…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>프레임워크</category>
+      <category>tanstack</category>
+      <category>마이그레이션</category>
+    </item>
+    <item>
+      <title>이번 주 패키지 릴리스 정리 — 2026-10-17</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-10-17-package-release-weekly/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-10-17-package-release-weekly/</guid>
+      <pubDate>Fri, 16 Oct 2026 15:00:00 GMT</pubDate>
+      <description>Next.js 16.4.1·15.5.28은 인증 없이 원격 코드를 실행할 수 있는 치명적 취약점(이미지 최적화 API)을 고친 보안 릴리스이고, Grafana(CVE 4건)·Storybook(보안 강화 10건)·podman(CVE-2026-107935)도 보안 패치가 이어졌습니다.…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>주간 릴리스</category>
+    </item>
+    <item>
+      <title>팀보다 오래된 코드베이스에서 에이전트 굴리기 — 브라운필드 에이전틱 엔지니어링</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-10-11-brownfield-agentic-engineering/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-10-11-brownfield-agentic-engineering/</guid>
+      <pubDate>Sat, 10 Oct 2026 15:00:00 GMT</pubDate>
+      <description>Addy Osmani의 글 Brownfield Agentic Engineering(2026-09-14, 부제 &quot;What it takes to run agents in a codebase older than the team&quot;)을 읽고 정리한 글입니다. 오래된 코드베이스에서 에이전트를…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>AI 엔지니어링</category>
+      <category>마이그레이션</category>
+      <category>에이전트</category>
+      <category>하네스</category>
+    </item>
+    <item>
+      <title>React Router v8</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-09-19-react-router-v8/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-09-19-react-router-v8/</guid>
+      <pubDate>Fri, 18 Sep 2026 15:00:00 GMT</pubDate>
+      <description>React Router v8은 새 기능을 싣고 온 릴리스가 아니라, v7에서 future flag로 미리 풀어둔 변경을 기본값으로 굳히고 최소 버전을 올린 릴리스입니다. v7에서 플래그를 모두 켜두었다면 업그레이드는 사실상 pnpm i react-router@latest 한 줄입니다.…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>React</category>
+      <category>react-router</category>
+      <category>마이그레이션</category>
+    </item>
+    <item>
+      <title>절약한 시간은 바닥값이다 — AI 네이티브 매출 조직을 만드는 법</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-09-17-ai-native-revenue-org/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-09-17-ai-native-revenue-org/</guid>
+      <pubDate>Wed, 16 Sep 2026 15:00:00 GMT</pubDate>
+      <description>Anthropic이 낸 가이드 Building an AI-native revenue organization과 동봉된 eBook을 읽고 정리한 글입니다. 제목만 보면 세일즈 조직 이야기이고, 실제로 예시는 전부 CRM·파이프라인·콜 프렙입니다. 그런데 읽다 보면 세일즈라는 단어를 지워도…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>조직·프로세스</category>
+      <category>AI도입</category>
+      <category>Claude</category>
+    </item>
+    <item>
+      <title>토큰을 더 준다고 더 잘하지 않는다 — 같은 예산에서 76점을 89점으로</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-09-16-token-roles-agent-design/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-09-16-token-roles-agent-design/</guid>
+      <pubDate>Tue, 15 Sep 2026 15:00:00 GMT</pubDate>
+      <description>Anthropic의 플랫폼 엔지니어링 리드 Katelyn Lesse와 플랫폼 프로덕트 리드 Angela Jiang의 발표 토큰에게도 각자의 역할이 필요합니다 — Anthropic의 에이전트 설계법을 보고 정리한 글입니다. 한 줄로 요약하면 이렇습니다. 토큰 예산을 늘리는 건 전략이…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>AI 엔지니어링</category>
+      <category>컨텍스트엔지니어링</category>
+      <category>에이전트</category>
+      <category>Claude</category>
+    </item>
+    <item>
+      <title>Vitest 5.0</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-09-15-vitest5/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-09-15-vitest5/</guid>
+      <pubDate>Mon, 14 Sep 2026 15:00:00 GMT</pubDate>
+      <description>2026년 9월 3일, Vitest 5.0 이 출시되었습니다(최초 태그 5.0.1 ). 이번 메이저의 성격은 Vite 8처럼 엔진을 갈아끼우는 종류가 아니라, 기본값을 &quot;안전한 쪽&quot;으로 옮기고 흩어져 있던 산출물·설정을 한 곳으로 모으는 정리에 가깝습니다. 그래서 체감은 이렇게…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>테스트</category>
+      <category>단위테스트</category>
+      <category>마이그레이션</category>
+    </item>
+    <item>
+      <title>작동한다는 건 안전하다는 뜻이 아니다 — AI가 쓴 코드를 지키는 5가지 원칙</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-09-14-securing-ai-generated-code/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-09-14-securing-ai-generated-code/</guid>
+      <pubDate>Sun, 13 Sep 2026 15:00:00 GMT</pubDate>
+      <description>IBM의 보안 아키텍트 Jeff Crume이 IBM Technology 채널에 올린 How Developers Secure AI-Generated Code: 5 Security Best Practices를 보고 정리한 글입니다. 한국어 자막본은 여기에 있습니다. 11분짜리 영상이고,…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>AI 엔지니어링</category>
+      <category>보안</category>
+      <category>코드품질</category>
+      <category>에이전트</category>
+    </item>
+    <item>
+      <title>지시를 늘릴수록 덜 지켜진다 — 에이전트가 실제로 따르는 스펙 쓰는 법</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-09-13-writing-specs-for-agents/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-09-13-writing-specs-for-agents/</guid>
+      <pubDate>Sat, 12 Sep 2026 15:00:00 GMT</pubDate>
+      <description>Addy Osmani의 글 How to write a good spec for AI agents를 읽고 정리한 글입니다. 글은 저자가 받은 질문 하나에서 출발합니다. &quot;에이전트용 스펙을 잘 쓰라는 얘기는 많이 들었는데, 제대로 된 프레임워크는 아직 못 봤습니다. &quot; 이 질문이…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>AI 엔지니어링</category>
+      <category>스펙</category>
+      <category>컨텍스트엔지니어링</category>
+      <category>에이전트</category>
+    </item>
+    <item>
+      <title>트랜스포머는 범용 미분 가능 컴퓨터다 — 카파시 강의를 2026년에 다시 보기</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-09-07-karpathy-transformers/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-09-07-karpathy-transformers/</guid>
+      <pubDate>Sun, 06 Sep 2026 15:00:00 GMT</pubDate>
+      <description>안드레이 카파시(Andrej Karpathy)가 스탠포드 CS25에서 한 트랜스포머 특강 Introduction to Transformers를 보고 정리한 글입니다. 원 강의는 2023년 1월이고, 제가 본 건 한영 자막이 붙은 재업로드본입니다. 3년 전 강의를 지금 정리하는 게…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>AI 엔지니어링</category>
+      <category>LLM</category>
+    </item>
+    <item>
+      <title>조직의 노하우는 이제 스킬에 산다 — 거버넌스 없는 스킬은 새로운 기술부채다</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-09-06-skills-governance/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-09-06-skills-governance/</guid>
+      <pubDate>Sat, 05 Sep 2026 15:00:00 GMT</pubDate>
+      <description>QuantumBlack(McKinsey)의 Imad Touil이 AI Engineer World&apos;s Fair에서 한 발표 AI-Native Organisations Run on Skills: How to Structure and Scale Them을 보고 정리한 글입니다. 발표는…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>조직·프로세스</category>
+      <category>스킬</category>
+      <category>AI도입</category>
+      <category>하네스</category>
+    </item>
+    <item>
+      <title>도구는 변수가 아니었다 — 같은 도구를 쓴 50개 팀이 갈린 지점</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-09-05-frontier-development-teams/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-09-05-frontier-development-teams/</guid>
+      <pubDate>Fri, 04 Sep 2026 15:00:00 GMT</pubDate>
+      <description>AWS의 Clare Liguori가 발표한 From AI-Assisted to AI-Native: Building a Frontier Development Team을 보고 정리한 글입니다. 한 줄로 요약하면 이렇습니다. 50개 팀 중 90%가 같은 코딩 어시스턴트를 썼습니다. 절반은…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>조직·프로세스</category>
+      <category>AI도입</category>
+      <category>에이전트</category>
+    </item>
+    <item>
+      <title>에이전트가 건너뛰는 건 언제나 시니어의 일이다 — Agent Skills가 강제하는 것</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-08-26-agent-skills/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-08-26-agent-skills/</guid>
+      <pubDate>Tue, 25 Aug 2026 15:00:00 GMT</pubDate>
+      <description>Addy Osmani가 쓴 Agent Skills를 읽고 정리한 글입니다. 한 줄로 요약하면 이렇습니다. 시니어 엔지니어의 일은 대부분 diff에 나타나지 않습니다. 스펙, 테스트, 리뷰, 스코프 규율, 검증할 수 없는 걸 내보내지 않는 것. 그리고 에이전트는 그 부분을 기본값으로…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>AI 엔지니어링</category>
+      <category>스킬</category>
+      <category>에이전트</category>
+      <category>하네스</category>
+    </item>
+    <item>
+      <title>코드 품질은 제약에 있다 — 리뷰가 안 되는 규모에서 품질을 지키는 법</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-08-25-agentic-code-quality/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-08-25-agentic-code-quality/</guid>
+      <pubDate>Mon, 24 Aug 2026 15:00:00 GMT</pubDate>
+      <description>Addy Osmani가 쓴 Agentic Code Quality를 읽고 정리한 글입니다. 한 줄로 요약하면 이렇습니다. 코드를 읽어서 품질을 판정하는 방식은 에이전트 규모에서 무너집니다. 그래서 품질 검사는 코드가 아니라 에이전트를 둘러싼 하네스·환경·시스템 으로 옮겨가야 합니다.…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>AI 엔지니어링</category>
+      <category>코드품질</category>
+      <category>에이전트</category>
+      <category>하네스</category>
+    </item>
+    <item>
+      <title>AI 네이티브 SDLC 플레이북 — 코드는 더 이상 병목이 아니다</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-08-23-ai-native-sdlc-playbook/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-08-23-ai-native-sdlc-playbook/</guid>
+      <pubDate>Sat, 22 Aug 2026 15:00:00 GMT</pubDate>
+      <description>한 줄로 요약하면 이렇습니다. 코드 작성이 빨라진 만큼, 병목은 그 앞뒤로 옮겨갔습니다. 기획·설계·리뷰·테스트·배포는 여전히 사람 속도로 돌아갑니다. AI 네이티브 SDLC 플레이북은 &quot;그 나머지를 어떻게 다시 짤 것인가&quot; 에 대한 Anthropic의 답입니다. 지난 글들은 점점…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>조직·프로세스</category>
+      <category>SDLC</category>
+      <category>하네스</category>
+      <category>Claude</category>
+    </item>
+    <item>
+      <title>Claude Code 만든 사람의 손버릇 — 지우고, 어렵게 주고, 검증시켜라</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-08-22-delete-and-verify/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-08-22-delete-and-verify/</guid>
+      <pubDate>Fri, 21 Aug 2026 15:00:00 GMT</pubDate>
+      <description>한 줄로 요약하면 이렇습니다. 에이전트를 잘 쓰는 법은 더 좋은 지시문을 쓰는 게 아니라, 쓰던 지시문을 지우고 대신 채점기를 만드는 것 입니다. 여기서 채점기 는 에이전트가 스스로 돌려서 통과·실패를 알 수 있는 명령입니다 — 타입체크, 테스트, 스크린샷 비교 같은 것들이요. 이 글…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>AI 엔지니어링</category>
+      <category>에이전트</category>
+      <category>하네스</category>
+      <category>Claude</category>
+    </item>
+    <item>
+      <title>Claude 모델 고르기 — 똑똑한 것부터 시작하라</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-08-01-choosing-claude-model/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-08-01-choosing-claude-model/</guid>
+      <pubDate>Fri, 31 Jul 2026 15:00:00 GMT</pubDate>
+      <description>한 줄로 요약하면 이렇습니다. &quot;싼 모델부터 써보고 부족하면 올린다&quot;는 순서가 뒤집혔습니다. 지금 권장되는 순서는 가장 똑똑한 모델로 시작해서, effort(노력 수준)를 낮춰가며 비용을 맞추는 것 입니다. 어제 글(덜어내는 컨텍스트 엔지니어링)에서 마지막에 이렇게 적었습니다.…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>AI 엔지니어링</category>
+      <category>Claude</category>
+      <category>LLM</category>
+    </item>
+    <item>
+      <title>Claude 5 세대의 컨텍스트 엔지니어링 새 규칙</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-07-31-context-engineering-claude5/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-07-31-context-engineering-claude5/</guid>
+      <pubDate>Thu, 30 Jul 2026 15:00:00 GMT</pubDate>
+      <description>한 줄로 요약하면 이렇습니다. &quot;AI에게 규칙을 더 많이 적어줄수록 잘한다&quot;는 상식이 뒤집혔습니다. Anthropic은 Claude Code의 시스템 프롬프트에서 80% 이상을 삭제 했고, 코딩 평가 점수는 떨어지지 않았습니다. 지난 글들에서 저는 하네스를 잘 만드는 법…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>AI 엔지니어링</category>
+      <category>컨텍스트엔지니어링</category>
+      <category>하네스</category>
+      <category>Claude</category>
+    </item>
+    <item>
+      <title>TypeScript 7.0</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-07-14-typescript7.0/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-07-14-typescript7.0/</guid>
+      <pubDate>Mon, 13 Jul 2026 15:00:00 GMT</pubDate>
+      <description>TypeScript 7.0이 공식 출시되었습니다. 이번 메이저 버전의 핵심은 컴파일러를 Go 언어로 완전히 다시 이식(native port) 한 것입니다. 10년 넘게 JavaScript로 작성되어 온 tsc 를 네이티브 코드로 옮기면서, 대규모 프로젝트에서 8 12배 빠른 빌드 와…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>JavaScript·웹</category>
+      <category>typescript</category>
+      <category>컴파일러</category>
+      <category>마이그레이션</category>
+    </item>
+    <item>
+      <title>Vite 8.0</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-07-13-vite8.0/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-07-13-vite8.0/</guid>
+      <pubDate>Sun, 12 Jul 2026 15:00:00 GMT</pubDate>
+      <description>2026년 3월 12일, Vite 8.0이 공식 출시되었습니다. 이번 메이저 버전의 핵심은 통합 툴체인(Unified Toolchain) 으로, 기본 번들러가 Rolldown으로 전환되고 esbuild가 담당하던 변환·최소화가 Oxc로 대체되었습니다. Vite 2 이후 가장 큰…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>빌드·도구</category>
+      <category>vite</category>
+      <category>번들러</category>
+      <category>마이그레이션</category>
+    </item>
+    <item>
+      <title>제품 스펙 하네스 (product-spec-harness)</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-07-12-product-spec-harness/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-07-12-product-spec-harness/</guid>
+      <pubDate>Sat, 11 Jul 2026 15:00:00 GMT</pubDate>
+      <description>product-spec-harness 는 기획자(PM)가 요구·문제 또는 기획안 초안으로부터 제품 기획문서(PRD)와 사용자 스토리를 단계별로 작성·검증하는 도메인 무관 인터랙티브 멀티 에이전트 하네스다. 개발 착수 전 단계의 제품 기획 산출물(문제 정의 → 기획 완성도 점검(DoR)…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>AI 엔지니어링</category>
+      <category>하네스</category>
+      <category>스펙</category>
+      <category>Claude</category>
+    </item>
+    <item>
+      <title>자가치유 하네스 엔지니어링 (meta-harness)</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-07-05-meta-harness/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-07-05-meta-harness/</guid>
+      <pubDate>Sat, 04 Jul 2026 15:00:00 GMT</pubDate>
+      <description>한 줄로 요약하면 이렇습니다. AI가 같은 실수를 반복할 때, 그 실수를 막도록 AI 설정 파일을 스스로 고쳐주는 도구 이야기입니다. 단, 실제로 파일을 바꾸기 전엔 항상 사람에게 &quot;이렇게 고쳐도 될까요?&quot;라고 물어봅니다. 하네스(harness) 는 AI 주위를 둘러싼 설정과 코드 를…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>AI 엔지니어링</category>
+      <category>하네스</category>
+      <category>Claude</category>
+    </item>
+    <item>
+      <title>Frontend 하네스 엔지니어링</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-06-04-fe-harness/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-06-04-fe-harness/</guid>
+      <pubDate>Wed, 03 Jun 2026 15:00:00 GMT</pubDate>
+      <description>AI 모델을 둘러싼 실행 환경 전체 (도구, 피드백 루프, 안전장치, 승인 게이트)를 설계하여, 신뢰할 수 있는 소프트웨어 로 만들어 가는 기술이다. AI를 다루는 방식은 프롬프트 엔지니어링 → 컨텍스트 엔지니어링 → 하네스 엔지니어링으로 진화해 왔다. 단순히 &quot;무엇을 물어볼지&quot;를…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>AI 엔지니어링</category>
+      <category>하네스</category>
+      <category>Claude</category>
+    </item>
+    <item>
+      <title>Claude Code 플러그인 마켓플레이스 구축</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-06-03-claude-marketplace/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-06-03-claude-marketplace/</guid>
+      <pubDate>Tue, 02 Jun 2026 15:00:00 GMT</pubDate>
+      <description>본 문서는 Claude Code 플러그인 마켓플레이스의 등록, 설치 및 사용 방법을 기술합니다. seungah-claude-plugins 마켓플레이스를 통해 플러그인을 공유하고 있습니다. 현재 다음 4개의 팀별 플러그인으로 구성되어 있습니다. 마켓플레이스 버전: 1.4.0 · 저장소:…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>AI 엔지니어링</category>
+      <category>Claude</category>
+      <category>스킬</category>
+      <category>하네스</category>
+    </item>
+    <item>
+      <title>LLM Wiki: RAG를 넘어 지식을 미리 정리해 두는 위키 패턴</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-06-02-LLM-WIKI/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-06-02-LLM-WIKI/</guid>
+      <pubDate>Mon, 01 Jun 2026 15:00:00 GMT</pubDate>
+      <description>LLM Wiki는 기획서, 스펙, 회의록 같은 원본 자료를 모아 두면 Claude가 그 내용을 읽고 정리해 하나의 한국어 위키로 만들어 두는 저장소입니다. 사람은 자료를 모으고 질문하는 역할을 맡고, 위키를 실제로 작성하고 관리하는 일은 Claude가 합니다. Andrej…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>AI 엔지니어링</category>
+      <category>LLM</category>
+      <category>RAG</category>
+    </item>
+    <item>
+      <title>시맨틱(의미 기반) + 키워드 하이브리드 검색 RAG 구축</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-06-01-RAG/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-06-01-RAG/</guid>
+      <pubDate>Sun, 31 May 2026 15:00:00 GMT</pubDate>
+      <description>하나의 기능이 프론트엔드·백엔드 서비스 등 여러 레포에 나뉘어 구현되어 있으면, 관련 코드를 찾기 위해 각 레포를 개별적으로 검색해야 하는 비효율이 발생한다. 기존 GitHub 검색은 키워드 기반으로만 동작하여 &quot;API 응답 캐싱 로직&quot;, &quot;요청 실패 시 재시도 흐름&quot;과 같은 의미…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>AI 엔지니어링</category>
+      <category>RAG</category>
+      <category>LLM</category>
+      <category>MCP</category>
+    </item>
+    <item>
+      <title>Vite 7.0</title>
+      <link>https://seungahhong.github.io/ko/posts/2025-09-07-vite7.0/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2025-09-07-vite7.0/</guid>
+      <pubDate>Sat, 06 Sep 2025 15:00:00 GMT</pubDate>
+      <description>2025년 6월 24일, Vite 7.0이 공식 출시되었습니다. 이번 메이저 버전은 Node.js 지원 정책 변경, 브라우저 타겟 업데이트, Rolldown 통합 등 중요한 변경사항을 포함하고 있습니다. 주간 다운로드 수는 3,100만 건에 달하며, 지난 메이저 릴리즈 이후…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>빌드·도구</category>
+      <category>vite</category>
+      <category>번들러</category>
+      <category>마이그레이션</category>
+    </item>
+    <item>
+      <title>Vite 6.0</title>
+      <link>https://seungahhong.github.io/ko/posts/2025-06-29-vite6.0/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2025-06-29-vite6.0/</guid>
+      <pubDate>Sat, 28 Jun 2025 15:00:00 GMT</pubDate>
+      <description>- 환경(Environment) API 도입 - 프로덕션과 더 가까운 개발 경험을 제공하기 위한 새로운 API - 프레임워크 및 플러그인 작성자를 위한 유연성 강화 - 가이드: Environment API 소개 - - ≤ v5 - - v6 ≥ - Node.js 지원 업데이트 -…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>빌드·도구</category>
+      <category>vite</category>
+      <category>번들러</category>
+      <category>마이그레이션</category>
+    </item>
+    <item>
+      <title>figma mcp link</title>
+      <link>https://seungahhong.github.io/ko/posts/2025-06-28-figma-mcp-link/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2025-06-28-figma-mcp-link/</guid>
+      <pubDate>Fri, 27 Jun 2025 15:00:00 GMT</pubDate>
+      <description>- VSCode 버전: 1.99 이상 - Copilot 계정 필요 - Node.js (v16.0 이상) - npm (v7.0 이상) 또는 pnpm (v8.0 이상) - Figma 계정: 전문가 또는 기업 계획이 권장됩니다. - Figma API 액세스 토큰: 읽기 권한이 있는…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>AI 엔지니어링</category>
+      <category>MCP</category>
+      <category>UI</category>
+      <category>Claude</category>
+    </item>
+    <item>
+      <title>FE 성능개선 - gif to mp4 변환</title>
+      <link>https://seungahhong.github.io/ko/posts/2025-02-09-git-to-mp4-convert/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2025-02-09-git-to-mp4-convert/</guid>
+      <pubDate>Sat, 08 Feb 2025 15:00:00 GMT</pubDate>
+      <description>리소스 중에 용량이 큰 gif 포멧을 효율적인 압축 방식을 제공하는 mp4 비디오 포멧으로 변경해서 리소스 수신 용량을 줄이고 로딩 속도를 개선하기 위해서 해당 기능을 서비스에 적용을 위한 성능개선 작업을 진행하였습니다. - 변환 형식 - img &gt; gif → video &gt; mp4 -…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>성능</category>
+      <category>브라우저</category>
+    </item>
+    <item>
+      <title>react v19</title>
+      <link>https://seungahhong.github.io/ko/posts/2024-12-05-react-v19/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2024-12-05-react-v19/</guid>
+      <pubDate>Wed, 04 Dec 2024 15:00:00 GMT</pubDate>
+      <description>React 19는 개발자 경험을 향상시키고, 일반적인 패턴을 간소화하며 성능을 개선하는 여러 새로운 기능과 개선 사항을 도입했다. 아래는 주요 변경 사항과 코드 예제를 포함한 요약이다. React 앱에서 일반적인 사용 사례는 데이터 변형을 수행한 다음 응답에서 상태를 업데이트…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>React</category>
+      <category>react</category>
+      <category>마이그레이션</category>
+    </item>
+    <item>
+      <title>nextjs 15</title>
+      <link>https://seungahhong.github.io/ko/posts/2024-11-23-nextjs-v15-migration/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2024-11-23-nextjs-v15-migration/</guid>
+      <pubDate>Fri, 22 Nov 2024 15:00:00 GMT</pubDate>
+      <description>이번 릴리즈에서는 RC1, RC2 기반에 기능이 포함되어 있으며, 안정성에 중점/그 외에 여러 기능이 포함되어 있습니다. 그 내용에 대해서는 컨퍼런스에서 확인이 가능합니다. 10월 24일 목요일 컨퍼런스 → Next.js Conf Next.js Conf by Vercel - 지원하는…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>프레임워크</category>
+      <category>nextjs</category>
+      <category>마이그레이션</category>
+    </item>
+    <item>
+      <title>CRA To Vite Migration</title>
+      <link>https://seungahhong.github.io/ko/posts/2024-11-16-vite/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2024-11-16-vite/</guid>
+      <pubDate>Fri, 15 Nov 2024 15:00:00 GMT</pubDate>
+      <description>- 브라우저에서 Native ESM 방식을 지원하기 전까지는 Javascript 모듈화를 브라우저 레벨에서 진행할 수 없었고, 해당 소스 모듈을 브라우저에서 지원하기 위해서 require/IIFE/import,expor를 통한 모듈화 문법을 이용하여서 여러개의 파일로 합쳐주거나 의미…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>빌드·도구</category>
+      <category>vite</category>
+      <category>번들러</category>
+      <category>마이그레이션</category>
+    </item>
+    <item>
+      <title>Nextjs(v14)</title>
+      <link>https://seungahhong.github.io/ko/posts/2023-10-30-nextjs-v14/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2023-10-30-nextjs-v14/</guid>
+      <pubDate>Tue, 29 Oct 2024 15:00:00 GMT</pubDate>
+      <description>- 지원하는 브라우저에서 Internet Explorer를 삭제하고, 최신 브라우저를 지원하는걸로 변경되었습니다. - Chrome 64+ - Edge 79+ - Firefox 67+ - Opera 51+ - Safari 12+ - 최소 Node 버전이 12.22.0 → 18.17.x…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>프레임워크</category>
+      <category>nextjs</category>
+    </item>
+    <item>
+      <title>개발 생산성 &amp; 빌드 성능 개선</title>
+      <link>https://seungahhong.github.io/ko/posts/2024-05-12-development-improvements/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2024-05-12-development-improvements/</guid>
+      <pubDate>Sat, 11 May 2024 15:00:00 GMT</pubDate>
+      <description>개발을 진행하면서 개발 생산성 &amp; 빌드 성능 개선했던 사례들을 공유하려고 합니다. husky를 통해서 Lint 검사에 대한 속도 개선을 위해서 eslint, prettier cache 적용하였습니다. cache flag 적용 시 이전에 검사했던 파일이나 항목을 cache에 저장하여…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>성능</category>
+      <category>번들러</category>
+      <category>패키지매니저</category>
+    </item>
+    <item>
+      <title>esbuild</title>
+      <link>https://seungahhong.github.io/ko/posts/2024-04-28-esbuild/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2024-04-28-esbuild/</guid>
+      <pubDate>Sat, 27 Apr 2024 15:00:00 GMT</pubDate>
+      <description>- Go언어를 기반으로 작성되었고 정적(네이티브) 코드 방식으로 컴파일 프로그래밍 언어로 작성된 코드를 기계가 이해할 수 있는 기계어로 바뀌는 변환 방식은 총 3가지로 표현됩니다. - 정적 컴파일 - 컴파일 진행 시 전체를 기계어로 변환되기 때문에 전체 실행시간이 짧아진다는 장점이…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>빌드·도구</category>
+      <category>번들러</category>
+    </item>
+    <item>
+      <title>PNPM</title>
+      <link>https://seungahhong.github.io/ko/posts/2024-03-18-pnpm/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2024-03-18-pnpm/</guid>
+      <pubDate>Sun, 17 Mar 2024 15:00:00 GMT</pubDate>
+      <description>- yarn classic(1.0), npm(v3 ) 둘 다 중복 패키지에 대한 용량을 효율적으로 관리하기 위해서 호이스팅 &amp; 병합을 기법을 사용해서 평탄화 작업 진행(놀랍게도 npm v2 까지는 모든 의존성을 중복 설치했다고 합니다.) - 내부의 중복된 패키지를 최소화하기 위해 각…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>빌드·도구</category>
+      <category>패키지매니저</category>
+      <category>마이그레이션</category>
+    </item>
+    <item>
+      <title>미사용 의존성 제거</title>
+      <link>https://seungahhong.github.io/ko/posts/2024-03-17-remove-unused-dependencies/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2024-03-17-remove-unused-dependencies/</guid>
+      <pubDate>Sat, 16 Mar 2024 15:00:00 GMT</pubDate>
+      <description>- 패키지 종속성에서 불필요한 파일을 정리하고 제거(빌드와 상관없는 파일) - yarn install - yarn add - yarn autoclean --force - yarn autoclean --init - yarn autoclean --force - yarn.lock 중복되는…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>성능</category>
+      <category>패키지매니저</category>
+    </item>
+    <item>
+      <title>React v18 migration</title>
+      <link>https://seungahhong.github.io/ko/posts/2024-01-27-react-v18-migration/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2024-01-27-react-v18-migration/</guid>
+      <pubDate>Fri, 26 Jan 2024 15:00:00 GMT</pubDate>
+      <description>The new root API also enables the new concurrent renderer, which allows you to opt-into concurrent features. We’ve also changed unmountComponentAtNode to…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>React</category>
+      <category>react</category>
+      <category>마이그레이션</category>
+    </item>
+    <item>
+      <title>next14 migration</title>
+      <link>https://seungahhong.github.io/ko/posts/2024-01-20-nextjs-v14-migration/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2024-01-20-nextjs-v14-migration/</guid>
+      <pubDate>Fri, 19 Jan 2024 15:00:00 GMT</pubDate>
+      <description>@types/react@latest 최신 버전을 올릴 경우 nextJS Component에 대한 타입 추가가 되지 않아서 나온 이슈여서 18.0.18 이하 버전으로 Installation하도록 처리(혹여 Installation가 된 경우에는 .lock 파일로 다시 롤백해서 재…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>프레임워크</category>
+      <category>nextjs</category>
+      <category>마이그레이션</category>
+      <category>css</category>
+    </item>
+    <item>
+      <title>CORS(교차 출처 리소스 공유)</title>
+      <link>https://seungahhong.github.io/ko/posts/2024-01-14-cors/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2024-01-14-cors/</guid>
+      <pubDate>Sat, 13 Jan 2024 15:00:00 GMT</pubDate>
+      <description>CORS(교차 출처 리소스 공유)는 다른 출처(origin:프로토콜, 호스트, 포트)출처의 자원을 접근할 수 있도록 알려주는 것을 것을 뜻한다. 다른 출처의 리소스를 불러올 때 올바를 CORS 헤더를 포함하지 않는다면 접근이 제한됨을 뜻합니다. - XMLHttpRequest와…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>JavaScript·웹</category>
+      <category>API</category>
+      <category>보안</category>
+      <category>브라우저</category>
+    </item>
+    <item>
+      <title>react-hook-form inside code</title>
+      <link>https://seungahhong.github.io/ko/posts/2023-11-26-react-hook-form-inside/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2023-11-26-react-hook-form-inside/</guid>
+      <pubDate>Sat, 25 Nov 2023 15:00:00 GMT</pubDate>
+      <description>useForm에서 데이터를 최초 세팅 후 defaultValues 세팅 이후에 다시 변경 시 변경이 안되는 경우가 있는데 아래 코드 처럼 useRef 최초 1회 생성 시에만 defaultValues를 세팅함으로 변경이 안되는거 였다. 해당 이슈를 해결을 위해서는 데이터를 얻어온 이후에…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>React</category>
+      <category>react-hook-form</category>
+    </item>
+    <item>
+      <title>Gatsby(v5)</title>
+      <link>https://seungahhong.github.io/ko/posts/2023-09-17-gatsby-v5/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2023-09-17-gatsby-v5/</guid>
+      <pubDate>Sat, 16 Sep 2023 15:00:00 GMT</pubDate>
+      <description>공통 구성요소를 한번만 빌드하게 해서 빌드 성능을 높일 수 있게 되었다. 즉, Slice로 분리된 컴포넌트가 변경 시 한번만 빌드 후에 다른 구성요소에 합쳐지게 됨으로 이전처럼 전체를 빌드할 필요가 없습니다. react 18에 추가된 부분 Hydration 기능 추가(단, Beta…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>프레임워크</category>
+      <category>graphql</category>
+      <category>마이그레이션</category>
+    </item>
+    <item>
+      <title>리액트 상태관리 정리</title>
+      <link>https://seungahhong.github.io/ko/posts/2023-09-10-react-state/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2023-09-10-react-state/</guid>
+      <pubDate>Sat, 09 Sep 2023 15:00:00 GMT</pubDate>
+      <description>리액트는 처음 출시될 때 Model View Controller 중 View만 담당하는 라이브러리로 발표되었기 때문에 상태를 구성하거나 관리하는 방안이 필요해졌고, 초창기에는 상태와 비즈니스 로직을 Container/Presenter에 몰아넣고 View로직을 props로 받아…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>상태관리</category>
+      <category>Flux</category>
+      <category>Atomic</category>
+      <category>서버상태</category>
+    </item>
+    <item>
+      <title>Nextjs(v13)</title>
+      <link>https://seungahhong.github.io/ko/posts/2023-08-27-nextjs-v13/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2023-08-27-nextjs-v13/</guid>
+      <pubDate>Sat, 26 Aug 2023 15:00:00 GMT</pubDate>
+      <description>- 지원하는 브라우저에서 Internet Explorer를 삭제하고, 최신 브라우저를 지원하는걸로 변경되었습니다. - Chrome 64+ - Edge 79+ - Firefox 67+ - Opera 51+ - Safari 12+ - 최소 Node 버전이 12.22.0 → 14.0.0…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>프레임워크</category>
+      <category>nextjs</category>
+    </item>
+    <item>
+      <title>react-hook-form v7</title>
+      <link>https://seungahhong.github.io/ko/posts/2023-08-26-react-hook-form-v7/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2023-08-26-react-hook-form-v7/</guid>
+      <pubDate>Fri, 25 Aug 2023 15:00:00 GMT</pubDate>
+      <description>config 파일명에 prefix에 validation 삭제 errors 객체가 formState 객체 속성으로 변경 shouldUnregister 기본 값이 false → true로 수정 resolver 3번째 인자로 options 객체 설정 추가 register 메서드를 더 이상…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>React</category>
+      <category>react-hook-form</category>
+      <category>마이그레이션</category>
+    </item>
+    <item>
+      <title>nodejs</title>
+      <link>https://seungahhong.github.io/ko/posts/2023-08-25-nodejs/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2023-08-25-nodejs/</guid>
+      <pubDate>Thu, 24 Aug 2023 15:00:00 GMT</pubDate>
+      <description>- node.js의 소개와 내부 구조 http://bcho.tistory.com/881 - 설치와 개발환경 구축 http://bcho.tistory.com/884 - Event,Module,NPM http://bcho.tistory.com/885 - 웹 개발 프레임웍 Express…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>JavaScript·웹</category>
+      <category>nodejs</category>
+    </item>
+    <item>
+      <title>Tree Shaking</title>
+      <link>https://seungahhong.github.io/ko/posts/2023-08-16-treeshaking/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2023-08-16-treeshaking/</guid>
+      <pubDate>Tue, 15 Aug 2023 15:00:00 GMT</pubDate>
+      <description>나무를 흔들어 잔가지를 털어내듯 불필요한 코드를 제거 하는 최적화 작업 - Webpack 4버전 이상을 사용하는 경우에는 ES6 모듈을 대상으로 기본적인 트리쉐이킹을 제공한다.( import , export 를 사용하는 모듈) - Create React App을 통해 만든 React…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>성능</category>
+      <category>번들러</category>
+    </item>
+    <item>
+      <title>ecmascript</title>
+      <link>https://seungahhong.github.io/ko/posts/2023-08-15-ecmascript/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2023-08-15-ecmascript/</guid>
+      <pubDate>Mon, 14 Aug 2023 15:00:00 GMT</pubDate>
+      <description>ES2024에 추가된 기능들 ECMAScript® 2024 Language Specification ECMAScript 2024, the 15th edition, added facilities for resizing and transferring ArrayBuffers and…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>JavaScript·웹</category>
+      <category>javascript</category>
+    </item>
+    <item>
+      <title>react-query(v5)</title>
+      <link>https://seungahhong.github.io/ko/posts/2023-07-23-react-query-v5/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2023-07-23-react-query-v5/</guid>
+      <pubDate>Sat, 22 Jul 2023 15:00:00 GMT</pubDate>
+      <description>- Simplified optimistic updates - 낙관적 UI 업데이트에 필요한 variables 사용방법이 간단해졌습니다(리턴값으로 variables가 리턴) - New combine option for useQueries - useQueries에 호출되는 query에…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>상태관리</category>
+      <category>서버상태</category>
+      <category>tanstack</category>
+      <category>마이그레이션</category>
+    </item>
+    <item>
+      <title>zustand</title>
+      <link>https://seungahhong.github.io/ko/posts/2023-07-22-zustand/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2023-07-22-zustand/</guid>
+      <pubDate>Fri, 21 Jul 2023 15:00:00 GMT</pubDate>
+      <description>참고코드: GitHub - seungahhong/states-todos - 상태관리 설명 요즘 상태관리에 대한 접근 방식을 3가지로 나눠서 볼 수 있을 것 같습니다. - Flux (Redux, Zustand) - 일반적으로 사용하는 Flux 방식으로써,…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>상태관리</category>
+      <category>Flux</category>
+    </item>
+    <item>
+      <title>react-query(v4)</title>
+      <link>https://seungahhong.github.io/ko/posts/2023-06-30-react-query-v4/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2023-06-30-react-query-v4/</guid>
+      <pubDate>Thu, 29 Jun 2023 15:00:00 GMT</pubDate>
+      <description>- typescript - TypeScript v4.1 or greater - Supported Browsers - v4부터 React Query는 최신 브라우저에 최적화 - Support for React 18 - 오프라인 지원을 개선하기 위해 새로운 fetchStatus가 도입 -…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>상태관리</category>
+      <category>서버상태</category>
+      <category>tanstack</category>
+      <category>마이그레이션</category>
+    </item>
+    <item>
+      <title>Playwright</title>
+      <link>https://seungahhong.github.io/ko/posts/2023-04-02-playwright/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2023-04-02-playwright/</guid>
+      <pubDate>Sat, 01 Apr 2023 15:00:00 GMT</pubDate>
+      <description>- 테스트 환경 로딩, 테스트 수행 시 너무 많은 시간이 소요한다는 느낌을 받았습니다. - 테스트 환경에서 엘리먼트를 Cypress 선택 시 못 찾는 경우가 다수 발생했고, 원인을 찾을 수 없었습니다. - Cypress 만에 문법이 FE 개발자분들에게 익숙하지 않았습니다. - 테스트…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>테스트</category>
+      <category>E2E</category>
+    </item>
+    <item>
+      <title>FE 개발 프로세스</title>
+      <link>https://seungahhong.github.io/ko/posts/2023-01-01-fe-process/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2023-01-01-fe-process/</guid>
+      <pubDate>Sat, 31 Dec 2022 15:00:00 GMT</pubDate>
+      <description>- 와이어프레임 및 디자인 시안 검토 - 디자인 시안에 대한 공통 컴포넌트화 설계 및 공유 - 마케팅 수집 체크 - API 인터페이스 검토 및 FE 피드백 전달 - https://sanghaklee.tistory.com/57 - 기획안, 와이어프레임, 디자인 시안, API 명세서,…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>조직·프로세스</category>
+      <category>SDLC</category>
+    </item>
+    <item>
+      <title>react-query</title>
+      <link>https://seungahhong.github.io/ko/posts/2022-12-30-react-query/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2022-12-30-react-query/</guid>
+      <pubDate>Thu, 29 Dec 2022 15:00:00 GMT</pubDate>
+      <description>- React를 위한 Data Synchronization Library - React application에서 서버 상태 를 fetching, caching, synchronizing, updating 작업을 쉽게 만들어 줍니다. - 원격에 위치한 공간에 저장되며 앱이 소유하거나…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>상태관리</category>
+      <category>서버상태</category>
+    </item>
+    <item>
+      <title>cypress</title>
+      <link>https://seungahhong.github.io/ko/posts/2022-08-07-cypress/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2022-08-07-cypress/</guid>
+      <pubDate>Sat, 06 Aug 2022 15:00:00 GMT</pubDate>
+      <description>- 최종 개발물을 사용자 관점에서 테스트 할 수 있는 방법으로써, 페이지에서 원하는 텍스트가 제대로 출력이 되는지 버튼 클릭 시 올바른 동작을 하는지를 사용자 관점에서 테스트하는 End-to-End Testing 을 의미합니다. - Endpoint(종단) 간 테스트로 사용자의 입장에서…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>테스트</category>
+      <category>E2E</category>
+    </item>
+    <item>
+      <title>msw</title>
+      <link>https://seungahhong.github.io/ko/posts/2022-07-25-msw/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2022-07-25-msw/</guid>
+      <pubDate>Sun, 24 Jul 2022 15:00:00 GMT</pubDate>
+      <description>- 신규 개발 진행 시 - 백엔드 API 작업과 동시에 FE 개발을 진행할 경우 - FE 개발사항 - 백엔드 개발자와 API 인터페이스 상의 후 스펙정의 - mocking 데이터가 만들어지기 전까지는 샘플 데이터를 만들어서 화면 컴포넌트를 개발 진행 - 기획/디자인 시안에 맞게…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>테스트</category>
+      <category>API</category>
+      <category>단위테스트</category>
+    </item>
+    <item>
+      <title>jest</title>
+      <link>https://seungahhong.github.io/ko/posts/2022-07-24-jest/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2022-07-24-jest/</guid>
+      <pubDate>Sat, 23 Jul 2022 15:00:00 GMT</pubDate>
+      <description>react testing library - 설치 - 사용할때 주의할점 참고 url https://seongry.github.io/2021/06-20-common-mistakes-with-rty/ Common mistakes with React Testing Library -…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>테스트</category>
+      <category>단위테스트</category>
+    </item>
+    <item>
+      <title>emotion</title>
+      <link>https://seungahhong.github.io/ko/posts/2022-07-23-emotion/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2022-07-23-emotion/</guid>
+      <pubDate>Fri, 22 Jul 2022 15:00:00 GMT</pubDate>
+      <description>- 설치 - 설명 - 추가적인 setup, babel plugin, 다른 환경설정이 요구하지 않는다. - auto vendor-prefixing, nested selectors, media queries 지원한다.. - auto vendor-prefixing - webkit-…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>React</category>
+      <category>css</category>
+    </item>
+    <item>
+      <title>jotai</title>
+      <link>https://seungahhong.github.io/ko/posts/2022-06-14-jotai/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2022-06-14-jotai/</guid>
+      <pubDate>Mon, 13 Jun 2022 15:00:00 GMT</pubDate>
+      <description>참고코드: GitHub - seungahhong/states-todos - 상태관리 설명 요즘 상태관리에 대한 접근 방식을 3가지로 나눠서 볼 수 있을 것 같습니다. - Flux (Redux, Zustand) - 일반적으로 사용하는 Flux 방식으로써,…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>상태관리</category>
+      <category>Atomic</category>
+    </item>
+    <item>
+      <title>react18</title>
+      <link>https://seungahhong.github.io/ko/posts/2022-06-08-react18/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2022-06-08-react18/</guid>
+      <pubDate>Tue, 07 Jun 2022 15:00:00 GMT</pubDate>
+      <description>React 18부터 react-dom의 render 함수는 deprecated 됩니다. 배칭(batching)은 리액트가 더 나은 성능을 위해 여러개의 state(상태) 업데이트를 하나의 re-render가 발생하도록 그룹화 하는 것을 의미한다. React 18 동시성 처리를 위한…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>React</category>
+      <category>react</category>
+      <category>마이그레이션</category>
+    </item>
+    <item>
+      <title>css-in-js</title>
+      <link>https://seungahhong.github.io/ko/posts/2022-05-31-css-in-js/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2022-05-31-css-in-js/</guid>
+      <pubDate>Mon, 30 May 2022 15:00:00 GMT</pubDate>
+      <description>CSS-in-JS는 단어 그대로 자바스크립트 코드에서 CSS를 작성하는 방식을 말합니다. 2014년 페이스북 개발자인 Christopher Chedeau aka Vjeux가 처음 소개하였습니다. Vjeux는 CSS를 작성하는 어려움을 다음과 같이 설명하였으며 CSS-in-JS로 이들…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>React</category>
+      <category>css</category>
+    </item>
+    <item>
+      <title>form</title>
+      <link>https://seungahhong.github.io/ko/posts/2022-05-30-form/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2022-05-30-form/</guid>
+      <pubDate>Sun, 29 May 2022 15:00:00 GMT</pubDate>
+      <description>hook-form vanila javascript 설계 easier data control easier inputs, inputs event better validation React에서 Form을 쉽게 만들기 위한 라이브러리로 공식문서에 적혀있는 그대로 성능이 좋고 유연하며 유효성…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>React</category>
+      <category>react-hook-form</category>
+    </item>
+    <item>
+      <title>SWR</title>
+      <link>https://seungahhong.github.io/ko/posts/2022-03-30-SWR/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2022-03-30-SWR/</guid>
+      <pubDate>Tue, 29 Mar 2022 15:00:00 GMT</pubDate>
+      <description>- NextJS를 만든 zeit이라는 그룹에서 만든 React Hooks for Remote Data Fetching Library - SWR은 먼저 캐시(스태일)로부터 데이터를 반환한 후, fetch 요청(재검증)을 하고, 최종적으로 최신화된 데이터를 가져오는 전략 - 단 한 줄의…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>상태관리</category>
+      <category>서버상태</category>
+    </item>
+    <item>
+      <title>canvas</title>
+      <link>https://seungahhong.github.io/ko/posts/2022-03-29-canvas/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2022-03-29-canvas/</guid>
+      <pubDate>Mon, 28 Mar 2022 15:00:00 GMT</pubDate>
+      <description>- Canvas API는 JavaScript와 HTML CANVAS 엘리먼트를 통해 그래픽을 그리기위한 수단을 제공합니다. 무엇보다도 애니메이션, 게임 그래픽, 데이터 시각화, 사진 조작 및 실시간 비디오 처리를 위해 사용됩니다. -…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>JavaScript·웹</category>
+      <category>브라우저</category>
+    </item>
+    <item>
+      <title>javascript</title>
+      <link>https://seungahhong.github.io/ko/posts/2022-03-28-javascript/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2022-03-28-javascript/</guid>
+      <pubDate>Sun, 27 Mar 2022 15:00:00 GMT</pubDate>
+      <description>- Javascript6 10 참고사이트 Nomad Courses</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>JavaScript·웹</category>
+      <category>javascript</category>
+    </item>
+    <item>
+      <title>redux-toolkit</title>
+      <link>https://seungahhong.github.io/ko/posts/2022-03-26-redux-toolkit/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2022-03-26-redux-toolkit/</guid>
+      <pubDate>Fri, 25 Mar 2022 15:00:00 GMT</pubDate>
+      <description>- redux toolkit 라이브러리는 리덕스팀의 3가지 걱정을 해결하기 위해 등장하였다. 1. 리덕스 스토어를 구성하는 것은 너무 복잡하다. 2. 리덕스가 유용해지려면 많은 패키지들을 추가로 설치해야한다. 3. 리덕스는 너무 많은 보일러플레이트 코드를 요구한다. 이 세가지를 해결한…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>상태관리</category>
+      <category>Flux</category>
+    </item>
+    <item>
+      <title>recoil</title>
+      <link>https://seungahhong.github.io/ko/posts/2022-03-22-recoil/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2022-03-22-recoil/</guid>
+      <pubDate>Mon, 21 Mar 2022 15:00:00 GMT</pubDate>
+      <description>참고코드(redux-toolkit vs recoil): https://github.com/seungahhong/states-todos 리액트 상태 관리 로직의 한계점 - ContextAPI 부모와 자식간의 커플링에 의존성 발생 - 특히 리렌더링에 문제점 발생 - 상태관리는…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>상태관리</category>
+      <category>Atomic</category>
+    </item>
+    <item>
+      <title>storybook</title>
+      <link>https://seungahhong.github.io/ko/posts/2022-03-19-storybook/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2022-03-19-storybook/</guid>
+      <pubDate>Fri, 18 Mar 2022 15:00:00 GMT</pubDate>
+      <description>- 기획, 디자인이 병렬로 진행중인 사항에서 계속적으로 스펙이 변경됨을 반영해서 기획자, 디자이너에 공유를 목적으로 합니다. - 백엔드와도 병렬로 진행 시 로직(container), 화면(presentation) 분리해서 진행해야함으로 그것을 검증하기 위해서 storybook 단위의…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>빌드·도구</category>
+      <category>UI</category>
+    </item>
+    <item>
+      <title>react-router-v6</title>
+      <link>https://seungahhong.github.io/ko/posts/2022-03-12-react-router-v6/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2022-03-12-react-router-v6/</guid>
+      <pubDate>Fri, 11 Mar 2022 15:00:00 GMT</pubDate>
+      <description>2021년 11월 4일 v6.0.0 beta → release 출시되었습니다. 단, React ≥ 15 이상이면 react router v5 이상을 호환하고 있어서 v6로 업그레이드 하지 않더라도 react만 업그레이드 가능합니다. - 샘플코드:…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>React</category>
+      <category>react-router</category>
+      <category>마이그레이션</category>
+    </item>
+    <item>
+      <title>redux-saga</title>
+      <link>https://seungahhong.github.io/ko/posts/2022-03-07-redux-saga/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2022-03-07-redux-saga/</guid>
+      <pubDate>Sun, 06 Mar 2022 15:00:00 GMT</pubDate>
+      <description>리액트/리덕스 애플리케이션의 side effect를 더 쉽고 좋게 만드는 것을 목적으로 하는 미들웨어 라이브러리 redux-actions와 같은 Typescript 용 라이브러리입니다. 액션 생성 함수와 Reducer를 더 편하게 작성하고 사용할 수 있습니다. 샘플코드 GitHub -…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>상태관리</category>
+      <category>Flux</category>
+    </item>
+    <item>
+      <title>react17</title>
+      <link>https://seungahhong.github.io/ko/posts/2022-02-13-react17/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2022-02-13-react17/</guid>
+      <pubDate>Sat, 12 Feb 2022 15:00:00 GMT</pubDate>
+      <description>JSX 를 사용하기 위해선 늘 React 를 import 해야 했다(그것을 명시적으로 사용하지 않더라도). JSX 코드는 babel, typescript 등을 통해 일반 javascript transpile 되었기 때문이다. - &lt;= v16 v17 버전 이후부터는 더 이상…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>React</category>
+      <category>react</category>
+    </item>
+    <item>
+      <title>typescript</title>
+      <link>https://seungahhong.github.io/ko/posts/2022-01-16-typescript/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2022-01-16-typescript/</guid>
+      <pubDate>Sat, 15 Jan 2022 15:00:00 GMT</pubDate>
+      <description>Typescript는 코드를 보다 읽기 쉽게 만든다. - 변수,리턴,인터페이스 등등 타입을 명시함으로써 코드에 대한 이해가 쉬워진다. Typescript는 개발자의 실수를 줄여준다. - 코드 작성 중/컴파일 단계에서 에러 발견이 쉽다. - 에러에 대한 대응을 빠르게 가능하며, 사이드…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>JavaScript·웹</category>
+      <category>typescript</category>
+    </item>
+    <item>
+      <title>RxJS</title>
+      <link>https://seungahhong.github.io/ko/posts/2022-01-10-RxJS/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2022-01-10-RxJS/</guid>
+      <pubDate>Sun, 09 Jan 2022 15:00:00 GMT</pubDate>
+      <description>RxJS는 Reactive Extensions For JavaScript 라이브러리이다. ReactiveX 는 Observer 패턴, Iterator 패턴, 함수형 프로그래밍을 조합하여 제공한다. 동기와 비동기 처리를 하나의 스트림으로 관리하고 처리가 가능하다. - 비동기 프로그래밍:…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>JavaScript·웹</category>
+      <category>javascript</category>
+    </item>
+    <item>
+      <title>graphql</title>
+      <link>https://seungahhong.github.io/ko/posts/2022-01-09-graphql/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2022-01-09-graphql/</guid>
+      <pubDate>Sat, 08 Jan 2022 15:00:00 GMT</pubDate>
+      <description>- 데이터를 주고받을 주체들간 약속된 형식 - GET: 정보 받아오기 - POST: 정보 입력하기 - PUT/PATCH: 정보 수정하기 - DELETE: 정보 삭제하기 - overfetching: 필요한 정보들만 받아올 수가 없다. - underfetching: 필요한 정보들을 한번에…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>JavaScript·웹</category>
+      <category>graphql</category>
+      <category>API</category>
+    </item>
+    <item>
+      <title>webassembly</title>
+      <link>https://seungahhong.github.io/ko/posts/2022-01-08-webassembly/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2022-01-08-webassembly/</guid>
+      <pubDate>Fri, 07 Jan 2022 15:00:00 GMT</pubDate>
+      <description>구글의 NaCI(Native Client), 모질라의 asm.js(JavaScript 서브셋) 등 네이티브 머신 코드를 웹으로 가져오기 위한, 그리고 빠르게 실행하기 위한 시도들은 결과적으로 웹어셈블리(이하 &apos;wasm&apos;으로 표기)로 귀결되면서 개발이 시작되었다. 2019년 12월,…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>JavaScript·웹</category>
+      <category>브라우저</category>
+      <category>컴파일러</category>
+    </item>
+    <item>
+      <title>mobx</title>
+      <link>https://seungahhong.github.io/ko/posts/2021-12-31-mobx/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2021-12-31-mobx/</guid>
+      <pubDate>Thu, 30 Dec 2021 15:00:00 GMT</pubDate>
+      <description>참고코드: GitHub - seungahhong/states-todos - Mobx 주요개념 - observable state - Observable State로 관찰 받고 있는 데이터이다. Mobx에서는 해당 State가 관찰하고 있다가 변화가 일어나면 computed values,…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>상태관리</category>
+      <category>서버상태</category>
+      <category>마이그레이션</category>
+    </item>
+    <item>
+      <title>redux</title>
+      <link>https://seungahhong.github.io/ko/posts/2021-12-30-redux/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2021-12-30-redux/</guid>
+      <pubDate>Wed, 29 Dec 2021 15:00:00 GMT</pubDate>
+      <description>상태에 어떠한 변화가 필요하게 될 땐, 우리는 액션이란 것을 발생시킵니다. 이는, 하나의 객체로 표현되는데요, 액션 객체는 다음과 같은 형식으로 이뤄져있습니다. 액션 객체는 type 필드를 필수적으로 가지고 있어야하고 그 외의 값들은 개발자 마음대로 넣어줄 수 있습니다. 액션…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>상태관리</category>
+      <category>Flux</category>
+    </item>
+    <item>
+      <title>svelte</title>
+      <link>https://seungahhong.github.io/ko/posts/2021-12-02-svelte/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2021-12-02-svelte/</guid>
+      <pubDate>Wed, 01 Dec 2021 15:00:00 GMT</pubDate>
+      <description>Svelte(스벨트)는 Rich Harris가 제작한 새로운 접근 방식을 가지는 프론트엔드 프레임워크입니다. Svelte는 자신을 ‘프레임워크가 없는 프레임워크’ 혹은 ‘컴파일러’라고 소개합니다. 이는 Virtual(가상) DOM이 없고, Runtime(런타임)에 로드할 프레임워크가…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>프레임워크</category>
+      <category>컴파일러</category>
+    </item>
+    <item>
+      <title>deno</title>
+      <link>https://seungahhong.github.io/ko/posts/2021-12-01-deno/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2021-12-01-deno/</guid>
+      <pubDate>Tue, 30 Nov 2021 15:00:00 GMT</pubDate>
+      <description>node.js를 만든 Ryan Dahl이 JS Fest 2019 Spring 컨퍼런스에서 새 프로젝트인 ‘Deno’를 소개했습니다. ‘A New Way to JavaScript’라는 제목의 이 발표에서 Ryan은 Deno가 node.js와 어떻게 다른지, 어떤 부분에서 새로워졌는지를…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>JavaScript·웹</category>
+      <category>nodejs</category>
+    </item>
+    <item>
+      <title>Front-End Performance</title>
+      <link>https://seungahhong.github.io/ko/posts/2020-09-12-fe-performance/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2020-09-12-fe-performance/</guid>
+      <pubDate>Fri, 11 Sep 2020 15:00:00 GMT</pubDate>
+      <description>javascript 메모리 누수 - 전역변수는 메모리를 해제할 수가 없다.(null 처리 또는 재할당 되지 않는 경우) 프론트엔드 성능 최적화 렌더링 최적화 - Reflow, Repaint 줄이기 지금까지 웹 페이지가 렌더링되는 과정을 알아보았습니다. 그렇다면 웹 성능 최적화를 어떻게…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>성능</category>
+      <category>브라우저</category>
+      <category>javascript</category>
+    </item>
+    <item>
+      <title>concept</title>
+      <link>https://seungahhong.github.io/ko/posts/2020-06-28-concept/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2020-06-28-concept/</guid>
+      <pubDate>Sat, 27 Jun 2020 15:00:00 GMT</pubDate>
+      <description>- 쿠키를 설정하면 이후 모든 웹 요청은 쿠키정보를 포함하여 서버로 전송 - 문자열만 저장, 4KB용량 제한 - 대개, 방문한 페이지를 저장하거나 유저의 로그인 정보를 저장 - Seesion cookies : 만료일이 포함되지 않는 쿠키(브라우저 탭이 열려 있는 동안만) -…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>JavaScript·웹</category>
+      <category>javascript</category>
+      <category>브라우저</category>
+    </item>
+    <item>
+      <title>web tools</title>
+      <link>https://seungahhong.github.io/ko/posts/2020-04-12-webtools/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2020-04-12-webtools/</guid>
+      <pubDate>Sat, 11 Apr 2020 15:00:00 GMT</pubDate>
+      <description>- Jekyll theme 테마를 이용한 개인 블로그 만들기 - Blog Theme 1 - Blog Theme 2 - 웹페이지 개발시 필요한 아이콘을 무료로 다운 받을 수 있는 페이지 - Icon 1 - Icon 2 - 글꼴, 배경, 테두리 등과 같은 UI에서 사용하는 Color…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>빌드·도구</category>
+      <category>UI</category>
+    </item>
+    <item>
+      <title>C/C++</title>
+      <link>https://seungahhong.github.io/ko/posts/2020-02-17-c-c++/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2020-02-17-c-c++/</guid>
+      <pubDate>Sun, 16 Feb 2020 15:00:00 GMT</pubDate>
+      <description>1. 특징 - 함수외부에서 선언 - 메모리의 어느 특정공간(heap)에 자리를 차지하고 모든 함수 access 가능 - 프로그램 시작 시 생성 및 할당, 프로그램 종료가 되면 그 메모리 공간을 반환 2. 장점 - 사용하기 편리하다, 모든 함수에서 access 가능,…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>CS·시스템</category>
+      <category>windows</category>
+    </item>
+    <item>
+      <title>Windows API</title>
+      <link>https://seungahhong.github.io/ko/posts/2020-02-16-winapi/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2020-02-16-winapi/</guid>
+      <pubDate>Sat, 15 Feb 2020 15:00:00 GMT</pubDate>
+      <description>- 윈도우즈의 장점 1. 그래픽 기반의 운영체제 - 화면 처리를 문자 단위가 아닌 디지털 표현의 최소 단위인 픽셀로 처리해서 화면 처리 가능 2. 멀티 태스킹이 가능하다. - 한번에 여러가지 일을 수행함. 3. 장치에 영향을 받지 않는다. - 디바이스 드라이버에 의해 주변 장치들을…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>CS·시스템</category>
+      <category>windows</category>
+    </item>
+    <item>
+      <title>MSSQL</title>
+      <link>https://seungahhong.github.io/ko/posts/2020-02-14-mssql/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2020-02-14-mssql/</guid>
+      <pubDate>Thu, 13 Feb 2020 15:00:00 GMT</pubDate>
+      <description>- 트랜잭션 : 여러 데이터 변경에 대해 하나의 논리적 작업 단위로 취급하여 전체가 완료되거나 롤백되어 데이터의 무결성을 유지 - COMMIT : 모든 트랜잭션 수정이 영구적으로 데이터베이스 일부로 적용, 트랜잭션에 의해 사용된 리소스 해제 - ROLLBACK : 시작 상태로 되돌려서…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>CS·시스템</category>
+    </item>
+    <item>
+      <title>pdf</title>
+      <link>https://seungahhong.github.io/ko/posts/2020-01-01-pdf/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2020-01-01-pdf/</guid>
+      <pubDate>Tue, 31 Dec 2019 15:00:00 GMT</pubDate>
+      <description>PDF 파일 포맷은 크게 Header, Body, Cross-reference Table, File Trailer로 총 4가지 영역으로 구분된다. 각각의 역할은 아래와 같다. Header : 총 8바이트로, PDF의 시그니처와 PDF 문서의 버전 정보를 포함한다. Body : 실제…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>CS·시스템</category>
+    </item>
+  </channel>
+</rss>

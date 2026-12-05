@@ -1,0 +1,1043 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>SeungAh Hong · Tech Blog</title>
+    <link>https://seungahhong.github.io/en/</link>
+    <description>SeungAh Hong&apos;s Tech Blog — notes on what I learn and think about while building, sharing hands-on experience and technical knowledge.</description>
+    <language>en</language>
+    <atom:link href="https://seungahhong.github.io/en/rss.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Sat, 28 Nov 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Weekly Package Releases — 2026-11-29</title>
+      <link>https://seungahhong.github.io/en/posts/2026-11-29-package-release-weekly/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2026-11-29-package-release-weekly/</guid>
+      <pubDate>Sat, 28 Nov 2026 15:00:00 GMT</pubDate>
+      <description>Grafana shipped CVE fixes on all five of its maintained lines, Argo CD fixed seven security advisories and LogTape fixed two, while on the feature side Vite…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>Weekly Releases</category>
+    </item>
+    <item>
+      <title>Weekly Package Releases — 2026-11-23</title>
+      <link>https://seungahhong.github.io/en/posts/2026-11-23-package-release-weekly/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2026-11-23-package-release-weekly/</guid>
+      <pubDate>Sun, 22 Nov 2026 15:00:00 GMT</pubDate>
+      <description>Gradle, Valkey, pnpm and Argo CD all shipped security fixes in the same week (four High-rated issues in Gradle, CVE-2026-130822 across every Valkey maintenance…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>Weekly Releases</category>
+    </item>
+    <item>
+      <title>From Acceptance Criteria to Layered Tests — test-layering-harness</title>
+      <link>https://seungahhong.github.io/en/posts/2026-11-22-test-layering-harness/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2026-11-22-test-layering-harness/</guid>
+      <pubDate>Sat, 21 Nov 2026 15:00:00 GMT</pubDate>
+      <description>test-layering-harness is a single-skill plugin I published to my Claude Code plugin marketplace (seungah-claude-plugins). It takes acceptance criteria…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>Testing</category>
+      <category>harness</category>
+      <category>unit-testing</category>
+      <category>E2E</category>
+      <category>Claude</category>
+    </item>
+    <item>
+      <title>Ask Before Writing, Doubt After — product-spec-harness</title>
+      <link>https://seungahhong.github.io/en/posts/2026-11-21-product-spec-harness/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2026-11-21-product-spec-harness/</guid>
+      <pubDate>Fri, 20 Nov 2026 15:00:00 GMT</pubDate>
+      <description>product-spec-harness is a Claude Code plugin that helps product managers go from a problem statement or a rough planning draft to a product requirements…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>AI Engineering</category>
+      <category>harness</category>
+      <category>spec</category>
+      <category>agents</category>
+      <category>Claude</category>
+    </item>
+    <item>
+      <title>Weekly Package Releases — 2026-11-16</title>
+      <link>https://seungahhong.github.io/en/posts/2026-11-16-package-release-weekly/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2026-11-16-package-release-weekly/</guid>
+      <pubDate>Sun, 15 Nov 2026 15:00:00 GMT</pubDate>
+      <description>Grafana 12.4.15 shipped 8 CVE security fixes for an older maintenance line, and FastAPI 0.163.0 added Depends(max concurrency=...) to cap how many instances of…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>Weekly Releases</category>
+    </item>
+    <item>
+      <title>Weekly Package Releases — 2026-11-14</title>
+      <link>https://seungahhong.github.io/en/posts/2026-11-14-package-release-weekly/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2026-11-14-package-release-weekly/</guid>
+      <pubDate>Fri, 13 Nov 2026 15:00:00 GMT</pubDate>
+      <description>Node.js shipped security releases on all three LTS lines (26, 24, 22) fixing several High-severity HTTP/2 and TLS CVEs, and Grafana (6 CVEs), Gradle (3…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>Weekly Releases</category>
+    </item>
+    <item>
+      <title>Weekly Package Releases — 2026-11-07</title>
+      <link>https://seungahhong.github.io/en/posts/2026-11-07-package-release-weekly/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2026-11-07-package-release-weekly/</guid>
+      <pubDate>Fri, 06 Nov 2026 15:00:00 GMT</pubDate>
+      <description>Next.js (16.4.5 and 15.5.29) shipped security-minded fixes such as stripping internal cookie headers from edge responses. Nuxt 4.6.4 added dev-server Host…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>Weekly Releases</category>
+    </item>
+    <item>
+      <title>Why Humans Don&apos;t Have to Read Every Line — How the Claude Code Team Does Code Review</title>
+      <link>https://seungahhong.github.io/en/posts/2026-11-05-claude-code-team-code-review/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2026-11-05-claude-code-team-code-review/</guid>
+      <pubDate>Wed, 04 Nov 2026 15:00:00 GMT</pubDate>
+      <description>Notes on How the Claude Code team does code review by Addy Osmani, Morgan Westlee Lunt, and Qing Wang on the claude.dev blog (2026-10-15). They didn&apos;t remove…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>AI Engineering</category>
+      <category>code-quality</category>
+      <category>agents</category>
+      <category>Claude</category>
+      <category>harness</category>
+    </item>
+    <item>
+      <title>Weekly Package Releases — 2026-10-26</title>
+      <link>https://seungahhong.github.io/en/posts/2026-10-26-package-release-weekly/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2026-10-26-package-release-weekly/</guid>
+      <pubDate>Sun, 25 Oct 2026 15:00:00 GMT</pubDate>
+      <description>Patches that stop trusting the compromised eMudhra intermediate certificate landed across many tools at once — Electron, Deno, Bazel, Crossplane, Terraform,…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>Weekly Releases</category>
+    </item>
+    <item>
+      <title>TanStack Start 1.0</title>
+      <link>https://seungahhong.github.io/en/posts/2026-10-22-tanstack-start/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2026-10-22-tanstack-start/</guid>
+      <pubDate>Wed, 21 Oct 2026 15:00:00 GMT</pubDate>
+      <description>TanStack Start is a full-stack React framework that adds SSR, streaming, server functions, and middleware on top of TanStack Router, and it became stable as…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>Frameworks</category>
+      <category>tanstack</category>
+      <category>migration</category>
+    </item>
+    <item>
+      <title>Weekly Package Releases — 2026-10-17</title>
+      <link>https://seungahhong.github.io/en/posts/2026-10-17-package-release-weekly/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2026-10-17-package-release-weekly/</guid>
+      <pubDate>Fri, 16 Oct 2026 15:00:00 GMT</pubDate>
+      <description>Next.js 16.4.1 and 15.5.28 are security releases fixing a critical unauthenticated remote code execution flaw in the image optimization API, and more security…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>Weekly Releases</category>
+    </item>
+    <item>
+      <title>Running Agents in a Codebase Older Than the Team — Brownfield Agentic Engineering</title>
+      <link>https://seungahhong.github.io/en/posts/2026-10-11-brownfield-agentic-engineering/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2026-10-11-brownfield-agentic-engineering/</guid>
+      <pubDate>Sat, 10 Oct 2026 15:00:00 GMT</pubDate>
+      <description>Notes on Addy Osmani&apos;s Brownfield Agentic Engineering (2026-09-14, subtitled &quot;What it takes to run agents in a codebase older than the team&quot;). What makes…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>AI Engineering</category>
+      <category>migration</category>
+      <category>agents</category>
+      <category>harness</category>
+    </item>
+    <item>
+      <title>React Router v8</title>
+      <link>https://seungahhong.github.io/en/posts/2026-09-19-react-router-v8/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2026-09-19-react-router-v8/</guid>
+      <pubDate>Fri, 18 Sep 2026 15:00:00 GMT</pubDate>
+      <description>React Router v8 isn&apos;t a release that ships new features — it locks in, as defaults, the changes v7 already exposed behind future flags, and raises the minimum…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>React</category>
+      <category>react-router</category>
+      <category>migration</category>
+    </item>
+    <item>
+      <title>Hours Saved Is the Floor — Building an AI-Native Revenue Organization</title>
+      <link>https://seungahhong.github.io/en/posts/2026-09-17-ai-native-revenue-org/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2026-09-17-ai-native-revenue-org/</guid>
+      <pubDate>Wed, 16 Sep 2026 15:00:00 GMT</pubDate>
+      <description>Notes on Anthropic&apos;s guide Building an AI-native revenue organization and the eBook that ships with it. The title says sales organization, and every example is…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>Teams &amp; Process</category>
+      <category>ai-adoption</category>
+      <category>Claude</category>
+    </item>
+    <item>
+      <title>More Tokens Won&apos;t Make It Smarter — 76 to 89 on the Same Budget</title>
+      <link>https://seungahhong.github.io/en/posts/2026-09-16-token-roles-agent-design/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2026-09-16-token-roles-agent-design/</guid>
+      <pubDate>Tue, 15 Sep 2026 15:00:00 GMT</pubDate>
+      <description>Notes on a talk by Katelyn Lesse (platform engineering lead) and Angela Jiang (platform product lead) at Anthropic — Every Token Needs a Role — How Anthropic…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>AI Engineering</category>
+      <category>context-engineering</category>
+      <category>agents</category>
+      <category>Claude</category>
+    </item>
+    <item>
+      <title>Vitest 5.0</title>
+      <link>https://seungahhong.github.io/en/posts/2026-09-15-vitest5/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2026-09-15-vitest5/</guid>
+      <pubDate>Mon, 14 Sep 2026 15:00:00 GMT</pubDate>
+      <description>Vitest 5.0 shipped on September 3, 2026 (first tag: 5.0.1 ). Unlike Vite 8, this major isn&apos;t an engine swap — it&apos;s a cleanup that moves defaults toward the…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>Testing</category>
+      <category>unit-testing</category>
+      <category>migration</category>
+    </item>
+    <item>
+      <title>Running Is Not the Same as Safe — 5 Principles for Securing AI-Generated Code</title>
+      <link>https://seungahhong.github.io/en/posts/2026-09-14-securing-ai-generated-code/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2026-09-14-securing-ai-generated-code/</guid>
+      <pubDate>Sun, 13 Sep 2026 15:00:00 GMT</pubDate>
+      <description>Notes on How Developers Secure AI-Generated Code: 5 Security Best Practices, a talk by IBM security architect Jeff Crume on the IBM Technology channel. A…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>AI Engineering</category>
+      <category>security</category>
+      <category>code-quality</category>
+      <category>agents</category>
+    </item>
+    <item>
+      <title>More Instructions, Less Compliance — Writing Specs Agents Actually Follow</title>
+      <link>https://seungahhong.github.io/en/posts/2026-09-13-writing-specs-for-agents/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2026-09-13-writing-specs-for-agents/</guid>
+      <pubDate>Sat, 12 Sep 2026 15:00:00 GMT</pubDate>
+      <description>Notes on Addy Osmani&apos;s How to write a good spec for AI agents. The piece opens with a question the author received: &quot;I&apos;ve heard a lot about writing good specs…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>AI Engineering</category>
+      <category>spec</category>
+      <category>context-engineering</category>
+      <category>agents</category>
+    </item>
+    <item>
+      <title>The Transformer Is a General-Purpose Differentiable Computer — Rewatching Karpathy&apos;s Lecture in 2026</title>
+      <link>https://seungahhong.github.io/en/posts/2026-09-07-karpathy-transformers/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2026-09-07-karpathy-transformers/</guid>
+      <pubDate>Sun, 06 Sep 2026 15:00:00 GMT</pubDate>
+      <description>Notes from watching Andrej Karpathy&apos;s Stanford CS25 guest lecture, Introduction to Transformers. The original talk is from January 2023; what I watched is a…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+    </item>
+    <item>
+      <title>Your Org&apos;s Know-How Now Lives in Skills — Ungoverned, It Becomes Technical Debt</title>
+      <link>https://seungahhong.github.io/en/posts/2026-09-06-skills-governance/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2026-09-06-skills-governance/</guid>
+      <pubDate>Sat, 05 Sep 2026 15:00:00 GMT</pubDate>
+      <description>Notes on AI-Native Organisations Run on Skills: How to Structure and Scale Them, a talk by Imad Touil of QuantumBlack (AI by McKinsey) at the AI Engineer…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>Teams &amp; Process</category>
+      <category>skills</category>
+      <category>ai-adoption</category>
+      <category>harness</category>
+    </item>
+    <item>
+      <title>The Tool Was Not the Variable — Where 50 Teams Using the Same Tool Split</title>
+      <link>https://seungahhong.github.io/en/posts/2026-09-05-frontier-development-teams/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2026-09-05-frontier-development-teams/</guid>
+      <pubDate>Fri, 04 Sep 2026 15:00:00 GMT</pubDate>
+      <description>Notes on Clare Liguori&apos;s talk From AI-Assisted to AI-Native: Building a Frontier Development Team. In one sentence: Ninety percent of the 50 teams used the…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>Teams &amp; Process</category>
+      <category>ai-adoption</category>
+      <category>agents</category>
+    </item>
+    <item>
+      <title>What Agents Skip Is Always the Senior Work — What Agent Skills Enforces</title>
+      <link>https://seungahhong.github.io/en/posts/2026-08-26-agent-skills/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2026-08-26-agent-skills/</guid>
+      <pubDate>Tue, 25 Aug 2026 15:00:00 GMT</pubDate>
+      <description>Notes on Addy Osmani&apos;s Agent Skills. In one sentence: Most of a senior engineer&apos;s job never shows up in the diff. Specs, tests, reviews, scope discipline,…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>AI Engineering</category>
+      <category>skills</category>
+      <category>agents</category>
+      <category>harness</category>
+    </item>
+    <item>
+      <title>Quality Lives in the Constraints — Holding the Bar at a Scale Nobody Can Review</title>
+      <link>https://seungahhong.github.io/en/posts/2026-08-25-agentic-code-quality/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2026-08-25-agentic-code-quality/</guid>
+      <pubDate>Mon, 24 Aug 2026 15:00:00 GMT</pubDate>
+      <description>Notes on Addy Osmani&apos;s Agentic Code Quality. In one sentence: Judging quality by reading code breaks down at agent scale. So the checks have to move out of the…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>AI Engineering</category>
+      <category>code-quality</category>
+      <category>agents</category>
+      <category>harness</category>
+    </item>
+    <item>
+      <title>The AI-Native SDLC Playbook — Code Is No Longer the Bottleneck</title>
+      <link>https://seungahhong.github.io/en/posts/2026-08-23-ai-native-sdlc-playbook/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2026-08-23-ai-native-sdlc-playbook/</guid>
+      <pubDate>Sat, 22 Aug 2026 15:00:00 GMT</pubDate>
+      <description>Here it is in a single sentence. As writing code got faster, the bottleneck moved to everything around it. Planning, design, review, testing, and deployment…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>Teams &amp; Process</category>
+      <category>SDLC</category>
+      <category>harness</category>
+      <category>Claude</category>
+    </item>
+    <item>
+      <title>How the Creator of Claude Code Works — Delete, Overshoot, Verify</title>
+      <link>https://seungahhong.github.io/en/posts/2026-08-22-delete-and-verify/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2026-08-22-delete-and-verify/</guid>
+      <pubDate>Fri, 21 Aug 2026 15:00:00 GMT</pubDate>
+      <description>In one line: Getting good with agents is not about writing better instructions. It is about deleting the instructions you have and building a grader instead.…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>AI Engineering</category>
+      <category>agents</category>
+      <category>harness</category>
+      <category>Claude</category>
+    </item>
+    <item>
+      <title>Choosing a Claude Model — Start Smart</title>
+      <link>https://seungahhong.github.io/en/posts/2026-08-01-choosing-claude-model/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2026-08-01-choosing-claude-model/</guid>
+      <pubDate>Fri, 31 Jul 2026 15:00:00 GMT</pubDate>
+      <description>Here it is in a single sentence. The order of &quot;try the cheap model first, move up if it falls short&quot; has been inverted. The recommended order now is to start…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>AI Engineering</category>
+      <category>Claude</category>
+      <category>LLM</category>
+    </item>
+    <item>
+      <title>The New Rules of Context Engineering for Claude 5</title>
+      <link>https://seungahhong.github.io/en/posts/2026-07-31-context-engineering-claude5/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2026-07-31-context-engineering-claude5/</guid>
+      <pubDate>Thu, 30 Jul 2026 15:00:00 GMT</pubDate>
+      <description>Here it is in a single sentence. The conventional wisdom that &quot;the more rules you write for the AI, the better it performs&quot; has been overturned. Anthropic…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>AI Engineering</category>
+      <category>context-engineering</category>
+      <category>harness</category>
+      <category>Claude</category>
+    </item>
+    <item>
+      <title>TypeScript 7.0</title>
+      <link>https://seungahhong.github.io/en/posts/2026-07-14-typescript7.0/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2026-07-14-typescript7.0/</guid>
+      <pubDate>Mon, 13 Jul 2026 15:00:00 GMT</pubDate>
+      <description>TypeScript 7.0 has been officially released. The heart of this major version is a complete native port of the compiler to Go . By moving tsc — written in…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>JavaScript &amp; Web</category>
+      <category>typescript</category>
+      <category>compiler</category>
+      <category>migration</category>
+    </item>
+    <item>
+      <title>Vite 8.0</title>
+      <link>https://seungahhong.github.io/en/posts/2026-07-13-vite8.0/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2026-07-13-vite8.0/</guid>
+      <pubDate>Sun, 12 Jul 2026 15:00:00 GMT</pubDate>
+      <description>On March 12, 2026, Vite 8.0 was officially released. The heart of this major version is the Unified Toolchain : the default bundler switches to Rolldown, and…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>Build &amp; Tooling</category>
+      <category>vite</category>
+      <category>bundler</category>
+      <category>migration</category>
+    </item>
+    <item>
+      <title>Product Spec Harness (product-spec-harness)</title>
+      <link>https://seungahhong.github.io/en/posts/2026-07-12-product-spec-harness/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2026-07-12-product-spec-harness/</guid>
+      <pubDate>Sat, 11 Jul 2026 15:00:00 GMT</pubDate>
+      <description>product-spec-harness is a domain-agnostic, interactive multi-agent harness with which a product manager (PM) drafts and validates a Product Requirements…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>AI Engineering</category>
+      <category>harness</category>
+      <category>spec</category>
+      <category>Claude</category>
+    </item>
+    <item>
+      <title>Self-Healing Harness Engineering (meta-harness)</title>
+      <link>https://seungahhong.github.io/en/posts/2026-07-05-meta-harness/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2026-07-05-meta-harness/</guid>
+      <pubDate>Sat, 04 Jul 2026 15:00:00 GMT</pubDate>
+      <description>Here it is in a single sentence. This is a story about a tool that, when the AI keeps making the same mistake, fixes the AI&apos;s configuration files on its own to…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>AI Engineering</category>
+      <category>harness</category>
+      <category>Claude</category>
+    </item>
+    <item>
+      <title>Frontend Harness Engineering</title>
+      <link>https://seungahhong.github.io/en/posts/2026-06-04-fe-harness/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2026-06-04-fe-harness/</guid>
+      <pubDate>Wed, 03 Jun 2026 15:00:00 GMT</pubDate>
+      <description>It is the discipline of designing the entire execution environment surrounding an AI model (tools, feedback loops, safeguards, approval gates) to turn it into…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>AI Engineering</category>
+      <category>harness</category>
+      <category>Claude</category>
+    </item>
+    <item>
+      <title>Building a Claude Code Plugin Marketplace</title>
+      <link>https://seungahhong.github.io/en/posts/2026-06-03-claude-marketplace/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2026-06-03-claude-marketplace/</guid>
+      <pubDate>Tue, 02 Jun 2026 15:00:00 GMT</pubDate>
+      <description>This document describes how to register, install, and use the Claude Code plugin marketplace. Plugins are shared through the seungah-claude-plugins…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>AI Engineering</category>
+      <category>Claude</category>
+      <category>skills</category>
+      <category>harness</category>
+    </item>
+    <item>
+      <title>LLM Wiki: A Wiki Pattern That Organizes Knowledge Up Front, Beyond RAG</title>
+      <link>https://seungahhong.github.io/en/posts/2026-06-02-LLM-WIKI/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2026-06-02-LLM-WIKI/</guid>
+      <pubDate>Mon, 01 Jun 2026 15:00:00 GMT</pubDate>
+      <description>LLM Wiki is a repository where you collect source materials such as planning documents, specs, and meeting notes, and Claude reads them, organizes their…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>AI Engineering</category>
+      <category>LLM</category>
+      <category>RAG</category>
+    </item>
+    <item>
+      <title>Building a Hybrid Semantic + Keyword Search RAG System</title>
+      <link>https://seungahhong.github.io/en/posts/2026-06-01-RAG/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2026-06-01-RAG/</guid>
+      <pubDate>Sun, 31 May 2026 15:00:00 GMT</pubDate>
+      <description>When a single feature is implemented across multiple repositories spanning frontend and backend services, finding the relevant code means searching each…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>AI Engineering</category>
+      <category>RAG</category>
+      <category>LLM</category>
+      <category>MCP</category>
+    </item>
+    <item>
+      <title>Vite 7.0</title>
+      <link>https://seungahhong.github.io/en/posts/2025-09-07-vite7.0/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2025-09-07-vite7.0/</guid>
+      <pubDate>Sat, 06 Sep 2025 15:00:00 GMT</pubDate>
+      <description>On June 24, 2025, Vite 7.0 was officially released. This major version includes significant changes such as an updated Node.js support policy, revised browser…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>Build &amp; Tooling</category>
+      <category>vite</category>
+      <category>bundler</category>
+      <category>migration</category>
+    </item>
+    <item>
+      <title>Vite 6.0</title>
+      <link>https://seungahhong.github.io/en/posts/2025-06-29-vite6.0/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2025-06-29-vite6.0/</guid>
+      <pubDate>Sat, 28 Jun 2025 15:00:00 GMT</pubDate>
+      <description>- Introduction of the Environment API - A new API designed to provide a development experience closer to production - Enhanced flexibility for framework and…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>Build &amp; Tooling</category>
+      <category>vite</category>
+      <category>bundler</category>
+      <category>migration</category>
+    </item>
+    <item>
+      <title>figma mcp link</title>
+      <link>https://seungahhong.github.io/en/posts/2025-06-28-figma-mcp-link/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2025-06-28-figma-mcp-link/</guid>
+      <pubDate>Fri, 27 Jun 2025 15:00:00 GMT</pubDate>
+      <description>- VSCode version: 1.99 or higher - Copilot account required - Node.js (v16.0 or higher) - npm (v7.0 or higher) or pnpm (v8.0 or higher) - Figma account: A…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>AI Engineering</category>
+      <category>MCP</category>
+      <category>UI</category>
+      <category>Claude</category>
+    </item>
+    <item>
+      <title>FE Performance Improvement - Converting gif to mp4</title>
+      <link>https://seungahhong.github.io/en/posts/2025-02-09-git-to-mp4-convert/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2025-02-09-git-to-mp4-convert/</guid>
+      <pubDate>Sat, 08 Feb 2025 15:00:00 GMT</pubDate>
+      <description>Among our resources, the gif format tends to be large in size. To reduce the amount of data users need to download and to improve loading speed, I carried out…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>Performance</category>
+      <category>browser</category>
+    </item>
+    <item>
+      <title>react v19</title>
+      <link>https://seungahhong.github.io/en/posts/2024-12-05-react-v19/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2024-12-05-react-v19/</guid>
+      <pubDate>Wed, 04 Dec 2024 15:00:00 GMT</pubDate>
+      <description>React 19 introduces a number of new features and improvements that enhance the developer experience, simplify common patterns, and boost performance. Below is…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>React</category>
+      <category>react</category>
+      <category>migration</category>
+    </item>
+    <item>
+      <title>nextjs 15</title>
+      <link>https://seungahhong.github.io/en/posts/2024-11-23-nextjs-v15-migration/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2024-11-23-nextjs-v15-migration/</guid>
+      <pubDate>Fri, 22 Nov 2024 15:00:00 GMT</pubDate>
+      <description>This release incorporates features that were built on top of RC1 and RC2. It focuses on stability while also introducing a number of other features. You can…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>Frameworks</category>
+      <category>nextjs</category>
+      <category>migration</category>
+    </item>
+    <item>
+      <title>CRA To Vite Migration</title>
+      <link>https://seungahhong.github.io/en/posts/2024-11-16-vite/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2024-11-16-vite/</guid>
+      <pubDate>Fri, 15 Nov 2024 15:00:00 GMT</pubDate>
+      <description>- Before browsers natively supported ES Modules (Native ESM), JavaScript modularization could not be handled at the browser level. To support such source…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>Build &amp; Tooling</category>
+      <category>vite</category>
+      <category>bundler</category>
+      <category>migration</category>
+    </item>
+    <item>
+      <title>Nextjs(v14)</title>
+      <link>https://seungahhong.github.io/en/posts/2023-10-30-nextjs-v14/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2023-10-30-nextjs-v14/</guid>
+      <pubDate>Tue, 29 Oct 2024 15:00:00 GMT</pubDate>
+      <description>- Internet Explorer has been dropped from the list of supported browsers, and support has shifted to modern browsers. - Chrome 64+ - Edge 79+ - Firefox 67+ -…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>Frameworks</category>
+      <category>nextjs</category>
+    </item>
+    <item>
+      <title>Improving Development Productivity &amp; Build Performance</title>
+      <link>https://seungahhong.github.io/en/posts/2024-05-12-development-improvements/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2024-05-12-development-improvements/</guid>
+      <pubDate>Sat, 11 May 2024 15:00:00 GMT</pubDate>
+      <description>I would like to share some cases where I improved development productivity and build performance while working on development. To improve the speed of Lint…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>Performance</category>
+      <category>bundler</category>
+      <category>package-manager</category>
+    </item>
+    <item>
+      <title>esbuild</title>
+      <link>https://seungahhong.github.io/en/posts/2024-04-28-esbuild/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2024-04-28-esbuild/</guid>
+      <pubDate>Sat, 27 Apr 2024 15:00:00 GMT</pubDate>
+      <description>- Written in Go and compiled using static (native) code There are three ways to describe how code written in a programming language is converted into machine…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>Build &amp; Tooling</category>
+      <category>bundler</category>
+    </item>
+    <item>
+      <title>PNPM</title>
+      <link>https://seungahhong.github.io/en/posts/2024-03-18-pnpm/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2024-03-18-pnpm/</guid>
+      <pubDate>Sun, 17 Mar 2024 15:00:00 GMT</pubDate>
+      <description>- Both yarn classic (1.0) and npm (v3+) use hoisting and merging to flatten the dependency tree in order to efficiently manage the storage taken up by…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>Build &amp; Tooling</category>
+      <category>package-manager</category>
+      <category>migration</category>
+    </item>
+    <item>
+      <title>Removing Unused Dependencies</title>
+      <link>https://seungahhong.github.io/en/posts/2024-03-17-remove-unused-dependencies/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2024-03-17-remove-unused-dependencies/</guid>
+      <pubDate>Sat, 16 Mar 2024 15:00:00 GMT</pubDate>
+      <description>- Cleans up and removes unnecessary files from package dependencies (files unrelated to the build) - yarn install - yarn add - yarn autoclean --force - yarn…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>Performance</category>
+      <category>package-manager</category>
+    </item>
+    <item>
+      <title>React v18 migration</title>
+      <link>https://seungahhong.github.io/en/posts/2024-01-27-react-v18-migration/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2024-01-27-react-v18-migration/</guid>
+      <pubDate>Fri, 26 Jan 2024 15:00:00 GMT</pubDate>
+      <description>The new root API also enables the new concurrent renderer, which allows you to opt-into concurrent features. We’ve also changed unmountComponentAtNode to…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>React</category>
+      <category>react</category>
+      <category>migration</category>
+    </item>
+    <item>
+      <title>next14 migration</title>
+      <link>https://seungahhong.github.io/en/posts/2024-01-20-nextjs-v14-migration/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2024-01-20-nextjs-v14-migration/</guid>
+      <pubDate>Fri, 19 Jan 2024 15:00:00 GMT</pubDate>
+      <description>This issue occurs because installing the latest version of @types/react@latest does not add the type definitions for the Next.js Component, so install a…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>Frameworks</category>
+      <category>nextjs</category>
+      <category>migration</category>
+      <category>css</category>
+    </item>
+    <item>
+      <title>CORS (Cross-Origin Resource Sharing)</title>
+      <link>https://seungahhong.github.io/en/posts/2024-01-14-cors/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2024-01-14-cors/</guid>
+      <pubDate>Sat, 13 Jan 2024 15:00:00 GMT</pubDate>
+      <description>CORS (Cross-Origin Resource Sharing) is a mechanism that tells the browser whether it is allowed to access resources from a different origin (origin: protocol,…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>JavaScript &amp; Web</category>
+      <category>API</category>
+      <category>security</category>
+      <category>browser</category>
+    </item>
+    <item>
+      <title>react-hook-form inside code</title>
+      <link>https://seungahhong.github.io/en/posts/2023-11-26-react-hook-form-inside/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2023-11-26-react-hook-form-inside/</guid>
+      <pubDate>Sat, 25 Nov 2023 15:00:00 GMT</pubDate>
+      <description>There are cases where, after setting data in useForm for the first time and setting defaultValues, changing it again afterward does not take effect. As shown…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>React</category>
+      <category>react-hook-form</category>
+    </item>
+    <item>
+      <title>Gatsby(v5)</title>
+      <link>https://seungahhong.github.io/en/posts/2023-09-17-gatsby-v5/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2023-09-17-gatsby-v5/</guid>
+      <pubDate>Sat, 16 Sep 2023 15:00:00 GMT</pubDate>
+      <description>Common components can now be built just once, which improves build performance. In other words, when a component split out as a Slice changes, it is built only…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>Frameworks</category>
+      <category>graphql</category>
+      <category>migration</category>
+    </item>
+    <item>
+      <title>A Summary of React State Management</title>
+      <link>https://seungahhong.github.io/en/posts/2023-09-10-react-state/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2023-09-10-react-state/</guid>
+      <pubDate>Sat, 09 Sep 2023 15:00:00 GMT</pubDate>
+      <description>When React was first released, it was announced as a library responsible only for the View portion of Model-View-Controller. As a result, a way to compose and…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>State Management</category>
+      <category>Flux</category>
+      <category>Atomic</category>
+      <category>server-state</category>
+    </item>
+    <item>
+      <title>Nextjs(v13)</title>
+      <link>https://seungahhong.github.io/en/posts/2023-08-27-nextjs-v13/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2023-08-27-nextjs-v13/</guid>
+      <pubDate>Sat, 26 Aug 2023 15:00:00 GMT</pubDate>
+      <description>- Internet Explorer has been dropped from the list of supported browsers, and the set of modern browsers is now supported instead. - Chrome 64+ - Edge 79+ -…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>Frameworks</category>
+      <category>nextjs</category>
+    </item>
+    <item>
+      <title>react-hook-form v7</title>
+      <link>https://seungahhong.github.io/en/posts/2023-08-26-react-hook-form-v7/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2023-08-26-react-hook-form-v7/</guid>
+      <pubDate>Fri, 25 Aug 2023 15:00:00 GMT</pubDate>
+      <description>Removed the validation prefix from config option names The errors object was moved to become a property of the formState object The default value of…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>React</category>
+      <category>react-hook-form</category>
+      <category>migration</category>
+    </item>
+    <item>
+      <title>nodejs</title>
+      <link>https://seungahhong.github.io/en/posts/2023-08-25-nodejs/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2023-08-25-nodejs/</guid>
+      <pubDate>Thu, 24 Aug 2023 15:00:00 GMT</pubDate>
+      <description>- Introduction to node.js and its internal architecture http://bcho.tistory.com/881 - Installation and setting up a development environment…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>JavaScript &amp; Web</category>
+      <category>nodejs</category>
+    </item>
+    <item>
+      <title>Tree Shaking</title>
+      <link>https://seungahhong.github.io/en/posts/2023-08-16-treeshaking/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2023-08-16-treeshaking/</guid>
+      <pubDate>Tue, 15 Aug 2023 15:00:00 GMT</pubDate>
+      <description>An optimization technique that removes unnecessary code , much like shaking a tree to knock off its dead branches. - When using Webpack version 4 or higher,…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>Performance</category>
+      <category>bundler</category>
+    </item>
+    <item>
+      <title>ECMAScript</title>
+      <link>https://seungahhong.github.io/en/posts/2023-08-15-ecmascript/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2023-08-15-ecmascript/</guid>
+      <pubDate>Mon, 14 Aug 2023 15:00:00 GMT</pubDate>
+      <description>Features added in ES2024 ECMAScript® 2024 Language Specification ECMAScript 2024, the 15th edition, added facilities for resizing and transferring ArrayBuffers…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>JavaScript &amp; Web</category>
+      <category>javascript</category>
+    </item>
+    <item>
+      <title>react-query(v5)</title>
+      <link>https://seungahhong.github.io/en/posts/2023-07-23-react-query-v5/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2023-07-23-react-query-v5/</guid>
+      <pubDate>Sat, 22 Jul 2023 15:00:00 GMT</pubDate>
+      <description>- Simplified optimistic updates - Using the variables needed for optimistic UI updates has become simpler (the variables are returned as the return value). -…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>State Management</category>
+      <category>server-state</category>
+      <category>tanstack</category>
+      <category>migration</category>
+    </item>
+    <item>
+      <title>zustand</title>
+      <link>https://seungahhong.github.io/en/posts/2023-07-22-zustand/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2023-07-22-zustand/</guid>
+      <pubDate>Fri, 21 Jul 2023 15:00:00 GMT</pubDate>
+      <description>Reference code: GitHub - seungahhong/states-todos - State management overview These days, approaches to state management can roughly be divided into three…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>State Management</category>
+      <category>Flux</category>
+    </item>
+    <item>
+      <title>react-query(v4)</title>
+      <link>https://seungahhong.github.io/en/posts/2023-06-30-react-query-v4/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2023-06-30-react-query-v4/</guid>
+      <pubDate>Thu, 29 Jun 2023 15:00:00 GMT</pubDate>
+      <description>- typescript - TypeScript v4.1 or greater - Supported Browsers - Starting from v4, React Query is optimized for modern browsers - Support for React 18 - A new…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>State Management</category>
+      <category>server-state</category>
+      <category>tanstack</category>
+      <category>migration</category>
+    </item>
+    <item>
+      <title>Playwright</title>
+      <link>https://seungahhong.github.io/en/posts/2023-04-02-playwright/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2023-04-02-playwright/</guid>
+      <pubDate>Sat, 01 Apr 2023 15:00:00 GMT</pubDate>
+      <description>- We felt that loading the test environment and running the tests took far too much time. - There were many cases where Cypress failed to find elements in the…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>Testing</category>
+      <category>E2E</category>
+    </item>
+    <item>
+      <title>FE Development Process</title>
+      <link>https://seungahhong.github.io/en/posts/2023-01-01-fe-process/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2023-01-01-fe-process/</guid>
+      <pubDate>Sat, 31 Dec 2022 15:00:00 GMT</pubDate>
+      <description>- Review wireframes and design drafts - Design and share a plan for shared componentization based on the design drafts - Check marketing tracking - Review the…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>Teams &amp; Process</category>
+      <category>SDLC</category>
+    </item>
+    <item>
+      <title>react-query</title>
+      <link>https://seungahhong.github.io/en/posts/2022-12-30-react-query/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2022-12-30-react-query/</guid>
+      <pubDate>Thu, 29 Dec 2022 15:00:00 GMT</pubDate>
+      <description>- A Data Synchronization Library for React - It makes fetching, caching, synchronizing, and updating server state in a React application easy. - It is stored…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>State Management</category>
+      <category>server-state</category>
+    </item>
+    <item>
+      <title>cypress</title>
+      <link>https://seungahhong.github.io/en/posts/2022-08-07-cypress/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2022-08-07-cypress/</guid>
+      <pubDate>Sat, 06 Aug 2022 15:00:00 GMT</pubDate>
+      <description>- E2E testing is a way to test the final product from the user&apos;s perspective. It refers to End-to-End Testing that verifies, from the user&apos;s point of view ,…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>Testing</category>
+      <category>E2E</category>
+    </item>
+    <item>
+      <title>msw</title>
+      <link>https://seungahhong.github.io/en/posts/2022-07-25-msw/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2022-07-25-msw/</guid>
+      <pubDate>Sun, 24 Jul 2022 15:00:00 GMT</pubDate>
+      <description>- When developing a new feature - When frontend development proceeds in parallel with backend API work - Frontend work items - Define the spec after discussing…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>Testing</category>
+      <category>API</category>
+      <category>unit-testing</category>
+    </item>
+    <item>
+      <title>jest</title>
+      <link>https://seungahhong.github.io/en/posts/2022-07-24-jest/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2022-07-24-jest/</guid>
+      <pubDate>Sat, 23 Jul 2022 15:00:00 GMT</pubDate>
+      <description>react testing library - Installation - Things to watch out for when using it Reference URLs https://seongry.github.io/2021/06-20-common-mistakes-with-rty/…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>Testing</category>
+      <category>unit-testing</category>
+    </item>
+    <item>
+      <title>emotion</title>
+      <link>https://seungahhong.github.io/en/posts/2022-07-23-emotion/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2022-07-23-emotion/</guid>
+      <pubDate>Fri, 22 Jul 2022 15:00:00 GMT</pubDate>
+      <description>- Installation - Description - It doesn&apos;t require any additional setup, a babel plugin, or other configuration. - It supports auto vendor-prefixing, nested…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>React</category>
+      <category>css</category>
+    </item>
+    <item>
+      <title>jotai</title>
+      <link>https://seungahhong.github.io/en/posts/2022-06-14-jotai/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2022-06-14-jotai/</guid>
+      <pubDate>Mon, 13 Jun 2022 15:00:00 GMT</pubDate>
+      <description>Reference code: GitHub - seungahhong/states-todos - State management overview Recent approaches to state management can be broadly divided into three…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>State Management</category>
+      <category>Atomic</category>
+    </item>
+    <item>
+      <title>React 18</title>
+      <link>https://seungahhong.github.io/en/posts/2022-06-08-react18/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2022-06-08-react18/</guid>
+      <pubDate>Tue, 07 Jun 2022 15:00:00 GMT</pubDate>
+      <description>Starting from React 18, react-dom&apos;s render function is deprecated. Batching refers to React grouping multiple state updates into a single re-render for better…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>React</category>
+      <category>react</category>
+      <category>migration</category>
+    </item>
+    <item>
+      <title>css-in-js</title>
+      <link>https://seungahhong.github.io/en/posts/2022-05-31-css-in-js/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2022-05-31-css-in-js/</guid>
+      <pubDate>Mon, 30 May 2022 15:00:00 GMT</pubDate>
+      <description>CSS-in-JS, as the name suggests, refers to the approach of writing CSS within JavaScript code. It was first introduced in 2014 by Christopher Chedeau (aka…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>React</category>
+      <category>css</category>
+    </item>
+    <item>
+      <title>form</title>
+      <link>https://seungahhong.github.io/en/posts/2022-05-30-form/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2022-05-30-form/</guid>
+      <pubDate>Sun, 29 May 2022 15:00:00 GMT</pubDate>
+      <description>hook-form vanilla javascript design easier data control easier inputs, inputs event better validation A library that makes building forms in React easy. As…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>React</category>
+      <category>react-hook-form</category>
+    </item>
+    <item>
+      <title>SWR</title>
+      <link>https://seungahhong.github.io/en/posts/2022-03-30-SWR/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2022-03-30-SWR/</guid>
+      <pubDate>Tue, 29 Mar 2022 15:00:00 GMT</pubDate>
+      <description>- A React Hooks library for remote data fetching, created by zeit, the group behind Next.js - SWR is a strategy that first returns the data from cache (stale),…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>State Management</category>
+      <category>server-state</category>
+    </item>
+    <item>
+      <title>canvas</title>
+      <link>https://seungahhong.github.io/en/posts/2022-03-29-canvas/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2022-03-29-canvas/</guid>
+      <pubDate>Mon, 28 Mar 2022 15:00:00 GMT</pubDate>
+      <description>- The Canvas API provides a means for drawing graphics via JavaScript and the HTML CANVAS element. Among other things, it is used for animation, game graphics,…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>JavaScript &amp; Web</category>
+      <category>browser</category>
+    </item>
+    <item>
+      <title>javascript</title>
+      <link>https://seungahhong.github.io/en/posts/2022-03-28-javascript/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2022-03-28-javascript/</guid>
+      <pubDate>Sun, 27 Mar 2022 15:00:00 GMT</pubDate>
+      <description>- JavaScript 6 10 reference sites Nomad Courses</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>JavaScript &amp; Web</category>
+      <category>javascript</category>
+    </item>
+    <item>
+      <title>redux-toolkit</title>
+      <link>https://seungahhong.github.io/en/posts/2022-03-26-redux-toolkit/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2022-03-26-redux-toolkit/</guid>
+      <pubDate>Fri, 25 Mar 2022 15:00:00 GMT</pubDate>
+      <description>- The Redux Toolkit library was created to address three concerns the Redux team had. 1. Configuring a Redux store is too complicated. 2. To make Redux useful,…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>State Management</category>
+      <category>Flux</category>
+    </item>
+    <item>
+      <title>recoil</title>
+      <link>https://seungahhong.github.io/en/posts/2022-03-22-recoil/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2022-03-22-recoil/</guid>
+      <pubDate>Mon, 21 Mar 2022 15:00:00 GMT</pubDate>
+      <description>Reference code (redux-toolkit vs recoil): https://github.com/seungahhong/states-todos Limitations of React&apos;s state management logic - ContextAPI creates…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>State Management</category>
+      <category>Atomic</category>
+    </item>
+    <item>
+      <title>storybook</title>
+      <link>https://seungahhong.github.io/en/posts/2022-03-19-storybook/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2022-03-19-storybook/</guid>
+      <pubDate>Fri, 18 Mar 2022 15:00:00 GMT</pubDate>
+      <description>- As planning and design proceed in parallel and the spec keeps changing, the goal is to reflect those changes and share them with planners and designers. -…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>Build &amp; Tooling</category>
+      <category>UI</category>
+    </item>
+    <item>
+      <title>react-router-v6</title>
+      <link>https://seungahhong.github.io/en/posts/2022-03-12-react-router-v6/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2022-03-12-react-router-v6/</guid>
+      <pubDate>Fri, 11 Mar 2022 15:00:00 GMT</pubDate>
+      <description>The v6.0.0 beta was promoted to a full release on November 4, 2021. That said, since React ≥ 15 is compatible with react router v5 and above, you can upgrade…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>React</category>
+      <category>react-router</category>
+      <category>migration</category>
+    </item>
+    <item>
+      <title>redux-saga</title>
+      <link>https://seungahhong.github.io/en/posts/2022-03-07-redux-saga/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2022-03-07-redux-saga/</guid>
+      <pubDate>Sun, 06 Mar 2022 15:00:00 GMT</pubDate>
+      <description>A middleware library whose purpose is to make handling side effects in React/Redux applications easier and cleaner. This is a TypeScript library similar to…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>State Management</category>
+      <category>Flux</category>
+    </item>
+    <item>
+      <title>React 17</title>
+      <link>https://seungahhong.github.io/en/posts/2022-02-13-react17/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2022-02-13-react17/</guid>
+      <pubDate>Sat, 12 Feb 2022 15:00:00 GMT</pubDate>
+      <description>To use JSX, you always had to import React (even if you didn&apos;t reference it explicitly). This was because JSX code was transpiled into plain JavaScript through…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>React</category>
+      <category>react</category>
+    </item>
+    <item>
+      <title>typescript</title>
+      <link>https://seungahhong.github.io/en/posts/2022-01-16-typescript/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2022-01-16-typescript/</guid>
+      <pubDate>Sat, 15 Jan 2022 15:00:00 GMT</pubDate>
+      <description>TypeScript makes code easier to read. - By explicitly annotating types for variables, return values, interfaces, and so on, the code becomes easier to…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>JavaScript &amp; Web</category>
+      <category>typescript</category>
+    </item>
+    <item>
+      <title>RxJS</title>
+      <link>https://seungahhong.github.io/en/posts/2022-01-10-RxJS/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2022-01-10-RxJS/</guid>
+      <pubDate>Sun, 09 Jan 2022 15:00:00 GMT</pubDate>
+      <description>RxJS is the Reactive Extensions For JavaScript library. ReactiveX combines the Observer pattern, the Iterator pattern, and functional programming into a single…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>JavaScript &amp; Web</category>
+      <category>javascript</category>
+    </item>
+    <item>
+      <title>graphql</title>
+      <link>https://seungahhong.github.io/en/posts/2022-01-09-graphql/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2022-01-09-graphql/</guid>
+      <pubDate>Sat, 08 Jan 2022 15:00:00 GMT</pubDate>
+      <description>- A format agreed upon between the parties that exchange data - GET: retrieve information - POST: submit information - PUT/PATCH: update information - DELETE:…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>JavaScript &amp; Web</category>
+      <category>graphql</category>
+      <category>API</category>
+    </item>
+    <item>
+      <title>webassembly</title>
+      <link>https://seungahhong.github.io/en/posts/2022-01-08-webassembly/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2022-01-08-webassembly/</guid>
+      <pubDate>Fri, 07 Jan 2022 15:00:00 GMT</pubDate>
+      <description>Various attempts to bring native machine code to the web and to execute it quickly—such as Google&apos;s NaCI(Native Client) and Mozilla&apos;s asm.js(a subset of…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>JavaScript &amp; Web</category>
+      <category>browser</category>
+      <category>compiler</category>
+    </item>
+    <item>
+      <title>mobx</title>
+      <link>https://seungahhong.github.io/en/posts/2021-12-31-mobx/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2021-12-31-mobx/</guid>
+      <pubDate>Thu, 30 Dec 2021 15:00:00 GMT</pubDate>
+      <description>Reference code: GitHub - seungahhong/states-todos - Core concepts of Mobx - observable state - This is data that is being observed as Observable State. In…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>State Management</category>
+      <category>server-state</category>
+      <category>migration</category>
+    </item>
+    <item>
+      <title>redux</title>
+      <link>https://seungahhong.github.io/en/posts/2021-12-30-redux/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2021-12-30-redux/</guid>
+      <pubDate>Wed, 29 Dec 2021 15:00:00 GMT</pubDate>
+      <description>When some change needs to happen to the state, we dispatch what is called an action. An action is represented as a single object, and an action object takes…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>State Management</category>
+      <category>Flux</category>
+    </item>
+    <item>
+      <title>svelte</title>
+      <link>https://seungahhong.github.io/en/posts/2021-12-02-svelte/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2021-12-02-svelte/</guid>
+      <pubDate>Wed, 01 Dec 2021 15:00:00 GMT</pubDate>
+      <description>Svelte is a frontend framework created by Rich Harris that takes a fresh approach. Svelte introduces itself as a &quot;framework without a framework&quot; or a…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>Frameworks</category>
+      <category>compiler</category>
+    </item>
+    <item>
+      <title>deno</title>
+      <link>https://seungahhong.github.io/en/posts/2021-12-01-deno/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2021-12-01-deno/</guid>
+      <pubDate>Tue, 30 Nov 2021 15:00:00 GMT</pubDate>
+      <description>Ryan Dahl, the creator of node.js, introduced his new project, &quot;Deno,&quot; at the JS Fest 2019 Spring conference. In this talk titled &quot;A New Way to JavaScript,&quot;…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>JavaScript &amp; Web</category>
+      <category>nodejs</category>
+    </item>
+    <item>
+      <title>Front-End Performance</title>
+      <link>https://seungahhong.github.io/en/posts/2020-09-12-fe-performance/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2020-09-12-fe-performance/</guid>
+      <pubDate>Fri, 11 Sep 2020 15:00:00 GMT</pubDate>
+      <description>JavaScript Memory Leaks - Global variables cannot have their memory released (when they are not set to null or reassigned). Front-End Performance Optimization…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>Performance</category>
+      <category>browser</category>
+      <category>javascript</category>
+    </item>
+    <item>
+      <title>Concept</title>
+      <link>https://seungahhong.github.io/en/posts/2020-06-28-concept/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2020-06-28-concept/</guid>
+      <pubDate>Sat, 27 Jun 2020 15:00:00 GMT</pubDate>
+      <description>- Once a cookie is set, every subsequent web request is sent to the server including the cookie information - Stores strings only, with a 4KB size limit -…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>JavaScript &amp; Web</category>
+      <category>javascript</category>
+      <category>browser</category>
+    </item>
+    <item>
+      <title>web tools</title>
+      <link>https://seungahhong.github.io/en/posts/2020-04-12-webtools/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2020-04-12-webtools/</guid>
+      <pubDate>Sat, 11 Apr 2020 15:00:00 GMT</pubDate>
+      <description>- Creating a personal blog using a Jekyll theme - Blog Theme 1 - Blog Theme 2 - A page where you can download the icons you need for web development for free -…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>Build &amp; Tooling</category>
+      <category>UI</category>
+    </item>
+    <item>
+      <title>C/C++</title>
+      <link>https://seungahhong.github.io/en/posts/2020-02-17-c-c++/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2020-02-17-c-c++/</guid>
+      <pubDate>Sun, 16 Feb 2020 15:00:00 GMT</pubDate>
+      <description>1. Characteristics - Declared outside of functions - Occupies a specific region of memory (heap) and is accessible from all functions - Created and allocated…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>CS &amp; Systems</category>
+      <category>windows</category>
+    </item>
+    <item>
+      <title>Windows API</title>
+      <link>https://seungahhong.github.io/en/posts/2020-02-16-winapi/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2020-02-16-winapi/</guid>
+      <pubDate>Sat, 15 Feb 2020 15:00:00 GMT</pubDate>
+      <description>- Advantages of Windows 1. A graphics-based operating system - The screen is handled in pixels, the smallest unit of digital representation, rather than in…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>CS &amp; Systems</category>
+      <category>windows</category>
+    </item>
+    <item>
+      <title>MSSQL</title>
+      <link>https://seungahhong.github.io/en/posts/2020-02-14-mssql/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2020-02-14-mssql/</guid>
+      <pubDate>Thu, 13 Feb 2020 15:00:00 GMT</pubDate>
+      <description>- Transaction: Treating multiple data changes as a single logical unit of work so that everything is either completed or rolled back, maintaining data…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>CS &amp; Systems</category>
+    </item>
+    <item>
+      <title>pdf</title>
+      <link>https://seungahhong.github.io/en/posts/2020-01-01-pdf/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2020-01-01-pdf/</guid>
+      <pubDate>Tue, 31 Dec 2019 15:00:00 GMT</pubDate>
+      <description>The PDF file format is broadly divided into four areas: the Header, the Body, the Cross-reference Table, and the File Trailer. The role of each is described…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>CS &amp; Systems</category>
+    </item>
+  </channel>
+</rss>
