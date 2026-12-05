@@ -1,0 +1,66 @@
+name: nightly
+
+# 매일 02:00 KST에 master(배포본)를 전체 검증한다.
+#   unit/integration — Vitest 전체
+#   e2e              — @e2e-mock 중 @regression ∪ @nightly (nightly 전용 E2E 포함)
+# @e2e-live(실제 외부 API 호출)는 여기서 돌리지 않는다. 수동 `pnpm test:e2e:live` 전용이다.
+#
+# schedule 트리거는 기본 브랜치(develop)에 있는 이 파일을 기준으로 동작하므로,
+# 검증 대상은 ref: master로 명시한다.
+
+on:
+  schedule:
+    # 02:00 KST (= 17:00 UTC 전날)
+    - cron: '0 17 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: nightly
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  nightly:
+    name: Nightly — unit/integration + E2E (master)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Git checkout (master)
+        uses: actions/checkout@v4
+        with:
+          ref: master
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'pnpm'
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Nightly — unit/integration (Vitest, full)
+        run: pnpm test
+
+      - name: Build (static export → out/)
+        run: pnpm build
+
+      - name: Install Playwright browser
+        run: pnpm exec playwright install --with-deps chromium
+
+      - name: Nightly — E2E (Playwright, (@regression ∪ @nightly) ∧ @e2e-mock)
+        run: pnpm e2e:nightly
+
+      - name: Upload Playwright report
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report-nightly
+          path: |
+            playwright-report/
+            test-results/
+          retention-days: 14

@@ -32,7 +32,9 @@ jobs:
           pnpm lint
           pnpm typecheck
 
-      - name: Unit tests (Vitest)
+      # master 머지 = regression. 통과해야 배포된다.
+      # 유닛/통합은 Vitest 전체가 regression 기본체다.
+      - name: Regression — unit/integration (Vitest)
         run: pnpm test
 
       - name: Build (static export → out/)
@@ -41,8 +43,9 @@ jobs:
       - name: Install Playwright browser
         run: pnpm exec playwright install --with-deps chromium
 
-      - name: E2E tests (Playwright)
-        run: pnpm e2e
+      # @regression ∧ @e2e-mock. @nightly 전용 E2E는 nightly.yml에서 돈다.
+      - name: Regression — E2E (Playwright)
+        run: pnpm e2e:regression
 
       # 실패한 E2E를 로컬에서 재현할 수 있도록 리포트와 트레이스를 남긴다.
       # (잡 로그 다운로드는 저장소 admin 권한이 필요해 협업자가 볼 수 없다)
