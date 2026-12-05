@@ -16,6 +16,7 @@
     "dev": "next dev",
     "prebuild": "pnpm sync:assets",
     "build": "next build",
+    "postbuild": "node scripts/localize-html-lang.mjs",
     "serve": "serve out",
     "clean": "rm -rf .next out test-results .vitest public/blog-assets *.tsbuildinfo",
     "lint": "node --import ./scripts/eslint-ts5-shim.mjs ./node_modules/eslint/bin/eslint.js .",

@@ -10,6 +10,8 @@
   어휘(한국어→영문 짝)에서만 고른다. `.en.md`는 원문의 짝을 같은 순서로 쓴다 — 테스트가 강제한다.
   카테고리는 주제 하나, 태그는 카테고리를 가로지르는 기술·개념이다. 카테고리 이름을 되풀이하는
   태그나 한 편에만 붙을 태그는 만들지 않는다(글 카드는 태그를 앞 3개만 보여주니 중요한 것부터)
+- 글을 내용상 고쳤다면 frontmatter에 `updated: YYYY-MM-DD`를 단다. 사이트맵 lastmod·`dateModified`의
+  근거라 실제로 고친 날만 쓴다(Google은 lastmod가 실제 수정과 어긋나면 사이트 전체 lastmod를 무시)
 - `data/popular.json` - GA4 조회수 스냅샷(최근 90일, ko/en 합산). 커밋되며 빌드 시 읽는다.
   `items` 배열 순서가 곧 Top 5 노출 순서다 — 빌드는 재정렬하지 않으니 정렬은 수집 스크립트 책임.
   `.github/workflows/refresh-popular.yml`(매일 07:00 KST)이 갱신하고, 없거나 비어 있으면 최신순 폴백.
@@ -35,5 +37,8 @@ pnpm fetch:popular
 - 예외로 `refresh-popular.yml`은 `master`에 `data/popular.json`만 직접 커밋한다(develop 경유 안 함).
   크론이 작업 중인 `develop`을 배포로 밀어내지 않게 하려는 것이다. 대신 `develop`의 스냅샷은
   뒤처지므로, `develop`에서 `pnpm fetch:popular`를 돌려 커밋하면 머지 때 충돌할 수 있다
+- 루트 레이아웃이 하나라 정적 HTML이 모두 `<html lang="ko">`로 나온다. `postbuild`
+  (`scripts/localize-html-lang.mjs`)가 `out/<locale>/` HTML의 lang을 고친다 — JS를 안 돌리는
+  AI 크롤러가 보는 값이라 이 훅을 빼면 안 된다(E2E `seo.test.ts`가 확인)
 - Gatsby 시절 주소(`/blog/<연>/<월>/<슬러그>/`, `/about/`)는 `src/lib/legacy-urls.ts` 기준으로
   canonical 스텁을 익스포트해 새 주소로 합친다. 정적 호스팅이라 301을 쓸 수 없어서다

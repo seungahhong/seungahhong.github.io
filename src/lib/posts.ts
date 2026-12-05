@@ -145,6 +145,7 @@ function pickSource(
 function toMeta(src: PostSource): PostMeta {
   const fm = src.frontmatter;
   const date = normalizeDate(fm.date);
+  const updated = fm.updated ? normalizeDate(fm.updated) : date;
   const tags = Array.isArray(fm.tags) ? fm.tags.map(String) : [];
   const excerpt = fm.summary ? String(fm.summary) : makeExcerpt(src.body);
   const thumbnail = fm.thumbnail
@@ -154,6 +155,8 @@ function toMeta(src: PostSource): PostMeta {
     slug: src.slug,
     title: String(fm.title ?? src.slug),
     date,
+    // 발행일보다 이른 수정일은 오타로 보고 발행일로 맞춘다.
+    updated: updated > date ? updated : date,
     category: String(fm.category ?? '기타'),
     tags,
     thumbnail,

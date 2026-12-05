@@ -157,6 +157,39 @@ describe('dynamic post discovery', () => {
     expect(getAllPosts('ko', root)).toHaveLength(3);
   });
 
+  it('updated가 있으면 수정일로 쓰고, 없거나 발행일보다 이르면 발행일을 쓴다', () => {
+    const root = makeFixture({
+      '2024/01/2024-01-01-a.md': fm({
+        title: 'A',
+        date: '2024-01-01',
+        updated: '2024-05-02',
+        category: '개발',
+        tags: ['x'],
+      }),
+      '2024/02/2024-02-01-b.md': fm({
+        title: 'B',
+        date: '2024-02-01',
+        category: '개발',
+        tags: ['y'],
+      }),
+      '2024/03/2024-03-01-c.md': fm({
+        title: 'C',
+        date: '2024-03-01',
+        updated: '2023-12-31',
+        category: '개발',
+        tags: ['z'],
+      }),
+    });
+    const bySlug = Object.fromEntries(
+      getAllPosts('ko', root).map((post) => [post.slug, post.updated]),
+    );
+    expect(bySlug).toEqual({
+      '2024-01-01-a': '2024-05-02',
+      '2024-02-01-b': '2024-02-01',
+      '2024-03-01-c': '2024-03-01',
+    });
+  });
+
   it('computes previous(older)/next(newer) adjacency', () => {
     const root = makeFixture({
       '2024/01/2024-01-01-a.md': fm({

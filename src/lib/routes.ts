@@ -65,5 +65,22 @@ export function metadataAlternates(locale: Locale, sub = '') {
       en: absoluteUrl(localePath('en', sub)),
       'x-default': absoluteUrl(localePath('ko', sub)),
     },
+    // 하위 라우트가 alternates를 선언하면 레이아웃 값이 통째로 대체되므로
+    // RSS 자동 발견 링크도 여기서 매 페이지 함께 싣는다.
+    types: feedAlternateTypes(locale),
   };
+}
+
+/** 로케일별 RSS 피드 경로(`/ko/rss.xml`). 파일이라 끝에 `/`를 붙이지 않는다. */
+export function feedPath(locale: Locale): string {
+  return `${localePath(locale)}/rss.xml`;
+}
+
+export function feedUrl(locale: Locale): string {
+  return `${siteConfig.url}${feedPath(locale)}`;
+}
+
+/** `<link rel="alternate" type="application/rss+xml">`용 metadata alternates.types */
+export function feedAlternateTypes(locale: Locale) {
+  return { 'application/rss+xml': feedUrl(locale) };
 }

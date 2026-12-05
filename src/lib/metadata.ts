@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { localeHtmlLang, type Locale } from '@/i18n/config';
+import { ogAlternateLocales, ogLocale, type Locale } from '@/i18n/config';
 import { getDictionary } from '@/lib/i18n';
 import { absoluteUrl, localePath, metadataAlternates } from '@/lib/routes';
 import { ogImagePath } from '@/lib/site';
@@ -43,7 +43,8 @@ export function sectionMetadata({
       siteName: dict.meta.siteTitle,
       title,
       description,
-      locale: localeHtmlLang[locale],
+      locale: ogLocale[locale],
+      alternateLocale: ogAlternateLocales(locale),
       url: absoluteUrl(localePath(locale, sub)),
       images: [image],
     },

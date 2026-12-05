@@ -75,6 +75,14 @@ export function formatViews(views: number, locale: Locale): string {
   }).format(views);
 }
 
+/**
+ * 글 날짜(YYYY-MM-DD)를 시간대가 붙은 ISO 8601로 바꾼다(구조화 데이터·article 메타용).
+ * 시간대가 없으면 Google은 Googlebot 기준 시간대로 해석하므로, 글을 쓰는 KST로 고정한다.
+ */
+export function isoDateTimeKst(date: string): string {
+  return /^\d{4}-\d{2}-\d{2}$/.test(date) ? `${date}T00:00:00+09:00` : date;
+}
+
 /** 로케일별 날짜 포맷 (YYYY-MM-DD → 표시용) */
 export function formatDate(date: string, locale: Locale): string {
   const [y, m, d] = date.split('-');

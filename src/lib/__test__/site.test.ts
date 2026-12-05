@@ -1,5 +1,11 @@
 import { describe, expect, it } from 'vitest';
-import { formatDate, formatViews, ogImagePath, siteConfig } from '@/lib/site';
+import {
+  formatDate,
+  formatViews,
+  isoDateTimeKst,
+  ogImagePath,
+  siteConfig,
+} from '@/lib/site';
 
 /**
  * AC-18.6 / AC-9.4 / AC-10.5 (site 상수·포맷터 층)
@@ -70,6 +76,16 @@ describe('formatViews @regression', () => {
     // maximumFractionDigits: 1 — 1.25K가 아니라 1.3K.
     expect(formatViews(1250, 'en')).toBe('1.3K');
     expect(formatViews(1_000_000, 'en')).toBe('1M');
+  });
+});
+
+describe('isoDateTimeKst', () => {
+  it('날짜만 있는 값에 KST 자정 시각과 시간대를 붙인다', () => {
+    expect(isoDateTimeKst('2024-03-01')).toBe('2024-03-01T00:00:00+09:00');
+  });
+
+  it('이미 시각이 있거나 형식이 다르면 그대로 둔다', () => {
+    expect(isoDateTimeKst('2024-03-01T10:00:00Z')).toBe('2024-03-01T10:00:00Z');
   });
 });
 

@@ -21,6 +21,17 @@ function alternatesFor(
   };
 }
 
+/**
+ * Google은 lastmod가 실제 수정 시점과 꾸준히 맞을 때만 신뢰한다(어긋나면 사이트 전체의
+ * lastmod를 무시). 그래서 빌드 시각이 아니라 글의 수정일(updated, 없으면 발행일)을 쓴다.
+ * changefreq·priority는 Google이 쓰지 않지만 다른 검색엔진용으로 남겨 둔다.
+ */
+function lastModifiedOf(
+  post: { date: string; updated?: string } | null | undefined,
+) {
+  return post ? (post.updated ?? post.date) : undefined;
+}
+
 const SECTIONS = [
   { sub: '', priority: 1, changeFrequency: 'daily' },
   { sub: '/posts', priority: 0.9, changeFrequency: 'daily' },
@@ -30,8 +41,8 @@ const SECTIONS = [
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const entries: MetadataRoute.Sitemap = [];
-  // 목록/홈은 새 글이 올라올 때 바뀌므로 최신 글 날짜를 갱신일로 쓴다.
-  const latest = getAllPosts()[0]?.date;
+  // 목록/홈은 글이 새로 올라오거나 고쳐질 때 바뀌므로 그중 가장 최근 날짜를 쓴다.
+  const latest = getAllPosts().map(lastModifiedOf).sort().at(-1);
 
   for (const { sub, priority, changeFrequency } of SECTIONS) {
     for (const lang of locales) {
@@ -49,7 +60,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (const lang of locales) {
       entries.push({
         url: absoluteUrl(postPath(lang, slug)),
-        lastModified: getPostMeta(slug, lang)?.date,
+        lastModified: lastModifiedOf(getPostMeta(slug, lang)),
         changeFrequency: 'monthly',
         priority: 0.6,
         alternates: alternatesFor(`/posts/${slug}`),

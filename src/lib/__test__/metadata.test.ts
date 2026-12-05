@@ -57,16 +57,21 @@ describe('sectionMetadata 공통 필드 @regression', () => {
     expect(og.url).toBe('https://seungahhong.github.io/ko/posts/');
   });
 
-  it('openGraph.locale이 문서 html lang과 같은 값을 쓴다', () => {
-    // 값을 하드코딩하지 않고 두 모듈의 일치를 본다 — sectionMetadata가 제 나름의
-    // 표기('en-US' 등)를 따로 박아 넣으면 문서 lang과 어긋나는데, 그 어긋남이
-    // 이 테스트가 잡으려는 것이다. (현재 config는 ko: 'ko-KR', en: 'en')
-    expect((meta('ko').openGraph as { locale: string }).locale).toBe(
-      localeHtmlLang.ko,
-    );
-    expect((meta('en').openGraph as { locale: string }).locale).toBe(
-      localeHtmlLang.en,
-    );
+  it('openGraph.locale은 OGP 형식(언어_지역)이고 언어는 문서 html lang과 같다', () => {
+    // OGP는 `ko-KR` 같은 BCP 47이 아니라 `ko_KR`만 정의한다. 표기는 달라도
+    // 언어 부분이 문서 lang과 어긋나면 안 된다 — 그 어긋남을 여기서 잡는다.
+    for (const locale of ['ko', 'en'] as const) {
+      const og = meta(locale).openGraph as {
+        locale: string;
+        alternateLocale: string[];
+      };
+      expect(og.locale).toMatch(/^[a-z]{2}_[A-Z]{2}$/);
+      expect(og.locale.split('_')[0]).toBe(
+        localeHtmlLang[locale].split('-')[0],
+      );
+      expect(og.alternateLocale).not.toContain(og.locale);
+      expect(og.alternateLocale).toHaveLength(1);
+    }
   });
 
   it('alternates가 canonical과 언어별 대체 URL을 함께 낸다', () => {
