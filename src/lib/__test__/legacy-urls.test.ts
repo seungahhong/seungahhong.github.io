@@ -84,61 +84,93 @@ function toPath({
   return `/${year}/${month}/${slug}/`;
 }
 
-describe('getLegacyBlogRoutes @regression', () => {
+describe('getLegacyBlogRoutes', () => {
   const routes = getLegacyBlogRoutes();
   const paths = new Set(routes.map(toPath));
 
-  it('색인돼 있던 옛 주소를 하나도 빠뜨리지 않는다 @smoke', () => {
-    const missing = INDEXED_LEGACY_PATHS.filter((p) => !paths.has(p));
-    expect(missing, `리다이렉트 없이 404로 남는 옛 주소`).toEqual([]);
-  });
+  it(
+    '색인돼 있던 옛 주소를 하나도 빠뜨리지 않는다',
+    { tags: ['smoke', 'regression', 'nightly'] },
+    () => {
+      const missing = INDEXED_LEGACY_PATHS.filter((p) => !paths.has(p));
+      expect(missing, `리다이렉트 없이 404로 남는 옛 주소`).toEqual([]);
+    },
+  );
 
-  it('같은 주소를 두 번 만들지 않는다', () => {
-    // 익스포트 시 경로가 겹치면 어느 쪽이 남는지 보장할 수 없다.
-    expect(paths.size).toBe(routes.length);
-  });
+  it(
+    '같은 주소를 두 번 만들지 않는다',
+    { tags: ['regression', 'nightly'] },
+    () => {
+      // 익스포트 시 경로가 겹치면 어느 쪽이 남는지 보장할 수 없다.
+      expect(paths.size).toBe(routes.length);
+    },
+  );
 
-  it('연/월은 네 자리·두 자리 숫자다', () => {
-    for (const route of routes) {
-      expect(route.year, toPath(route)).toMatch(/^\d{4}$/);
-      expect(route.month, toPath(route)).toMatch(/^\d{2}$/);
-    }
-  });
+  it(
+    '연/월은 네 자리·두 자리 숫자다',
+    { tags: ['regression', 'nightly'] },
+    () => {
+      for (const route of routes) {
+        expect(route.year, toPath(route)).toMatch(/^\d{4}$/);
+        expect(route.month, toPath(route)).toMatch(/^\d{2}$/);
+      }
+    },
+  );
 });
 
-describe('resolveLegacySlug @regression', () => {
-  it('옛 주소를 현재 슬러그로 되돌린다 @smoke', () => {
-    expect(resolveLegacySlug('2020', '04', '2020-04-12-webtools')).toBe(
-      '2020-04-12-webtools',
-    );
-  });
+describe('resolveLegacySlug', () => {
+  it(
+    '옛 주소를 현재 슬러그로 되돌린다',
+    { tags: ['smoke', 'regression', 'nightly'] },
+    () => {
+      expect(resolveLegacySlug('2020', '04', '2020-04-12-webtools')).toBe(
+        '2020-04-12-webtools',
+      );
+    },
+  );
 
-  it('특수문자가 든 슬러그도 되돌린다', () => {
-    // `c-c++`는 익스포트 경로가 퍼센트 인코딩되는 유일한 슬러그다.
-    expect(resolveLegacySlug('2020', '02', '2020-02-17-c-c++')).toBe(
-      '2020-02-17-c-c++',
-    );
-  });
+  it(
+    '특수문자가 든 슬러그도 되돌린다',
+    { tags: ['regression', 'nightly'] },
+    () => {
+      // `c-c++`는 익스포트 경로가 퍼센트 인코딩되는 유일한 슬러그다.
+      expect(resolveLegacySlug('2020', '02', '2020-02-17-c-c++')).toBe(
+        '2020-02-17-c-c++',
+      );
+    },
+  );
 
-  it('이름이 바뀐 글은 별칭으로 현재 글에 연결한다', () => {
-    expect(resolveLegacySlug('2024', '11', '2024-11-24-react-v19-rc')).toBe(
-      '2024-12-05-react-v19',
-    );
-  });
+  it(
+    '이름이 바뀐 글은 별칭으로 현재 글에 연결한다',
+    { tags: ['regression', 'nightly'] },
+    () => {
+      expect(resolveLegacySlug('2024', '11', '2024-11-24-react-v19-rc')).toBe(
+        '2024-12-05-react-v19',
+      );
+    },
+  );
 
-  it('별칭이 가리키는 글은 실제로 존재한다', () => {
-    for (const [key, slug] of Object.entries(LEGACY_SLUG_ALIASES)) {
-      const [year, month, ...rest] = key.split('/');
-      expect(resolveLegacySlug(year, month, rest.join('/')), key).toBe(slug);
-    }
-  });
+  it(
+    '별칭이 가리키는 글은 실제로 존재한다',
+    { tags: ['regression', 'nightly'] },
+    () => {
+      for (const [key, slug] of Object.entries(LEGACY_SLUG_ALIASES)) {
+        const [year, month, ...rest] = key.split('/');
+        expect(resolveLegacySlug(year, month, rest.join('/')), key).toBe(slug);
+      }
+    },
+  );
 
-  it('연/월이 다르면 매칭하지 않는다', () => {
-    // 아무 연월로나 같은 글에 닿으면 중복 URL이 무한히 늘어난다.
-    expect(resolveLegacySlug('2021', '04', '2020-04-12-webtools')).toBeNull();
-  });
+  it(
+    '연/월이 다르면 매칭하지 않는다',
+    { tags: ['regression', 'nightly'] },
+    () => {
+      // 아무 연월로나 같은 글에 닿으면 중복 URL이 무한히 늘어난다.
+      expect(resolveLegacySlug('2021', '04', '2020-04-12-webtools')).toBeNull();
+    },
+  );
 
-  it('없는 글은 null이다', () => {
+  it('없는 글은 null이다', { tags: ['regression', 'nightly'] }, () => {
     expect(resolveLegacySlug('2020', '04', 'no-such-post')).toBeNull();
   });
 });

@@ -67,99 +67,139 @@ afterEach(() => {
   document.body.innerHTML = '';
 });
 
-describe('Toc 렌더 @regression', () => {
-  it('AC-7.1 제목과 모든 heading 항목을 렌더한다 @smoke', () => {
-    render(<Toc headings={headings} title="목차" />);
-    expect(
-      screen.getByRole('navigation', { name: '목차' }),
-    ).toBeInTheDocument();
-    for (const h of headings) {
-      expect(screen.getByRole('link', { name: h.text })).toBeInTheDocument();
-    }
-  });
+describe('Toc 렌더', () => {
+  it(
+    '[AC-7.1] 제목과 모든 heading 항목을 렌더한다',
+    { tags: ['smoke', 'regression', 'nightly'] },
+    () => {
+      render(<Toc headings={headings} title="목차" />);
+      expect(
+        screen.getByRole('navigation', { name: '목차' }),
+      ).toBeInTheDocument();
+      for (const h of headings) {
+        expect(screen.getByRole('link', { name: h.text })).toBeInTheDocument();
+      }
+    },
+  );
 
-  it('AC-7.2 각 항목이 해당 heading의 #슬러그로 링크된다', () => {
-    render(<Toc headings={headings} title="목차" />);
-    expect(screen.getByRole('link', { name: '본론' })).toHaveAttribute(
-      'href',
-      '#body',
-    );
-  });
+  it(
+    '[AC-7.2] 각 항목이 해당 heading의 #슬러그로 링크된다',
+    { tags: ['regression', 'nightly'] },
+    () => {
+      render(<Toc headings={headings} title="목차" />);
+      expect(screen.getByRole('link', { name: '본론' })).toHaveAttribute(
+        'href',
+        '#body',
+      );
+    },
+  );
 
-  it('heading 깊이를 data-depth로 남겨 들여쓰기 근거를 준다', () => {
-    render(<Toc headings={headings} title="목차" />);
-    const deep = screen.getByRole('link', { name: '세부' }).closest('li');
-    expect(deep).toHaveAttribute('data-depth', '3');
-  });
+  it(
+    'heading 깊이를 data-depth로 남겨 들여쓰기 근거를 준다',
+    { tags: ['regression', 'nightly'] },
+    () => {
+      render(<Toc headings={headings} title="목차" />);
+      const deep = screen.getByRole('link', { name: '세부' }).closest('li');
+      expect(deep).toHaveAttribute('data-depth', '3');
+    },
+  );
 
-  it('AC-7.7 heading이 하나도 없으면 아무것도 렌더하지 않는다', () => {
-    // 목차 자리만 덩그러니 남으면 본문 폭이 줄어든 채 빈 칸이 된다.
-    const { container } = render(<Toc headings={[]} title="목차" />);
-    expect(container).toBeEmptyDOMElement();
-  });
+  it(
+    '[AC-7.7] heading이 하나도 없으면 아무것도 렌더하지 않는다',
+    { tags: ['regression', 'nightly'] },
+    () => {
+      // 목차 자리만 덩그러니 남으면 본문 폭이 줄어든 채 빈 칸이 된다.
+      const { container } = render(<Toc headings={[]} title="목차" />);
+      expect(container).toBeEmptyDOMElement();
+    },
+  );
 
-  it('AC-7.7 heading이 없으면 관찰자를 아예 만들지 않는다', () => {
-    render(<Toc headings={[]} title="목차" />);
-    expect(observe).not.toHaveBeenCalled();
-  });
+  it(
+    '[AC-7.7] heading이 없으면 관찰자를 아예 만들지 않는다',
+    { tags: ['regression', 'nightly'] },
+    () => {
+      render(<Toc headings={[]} title="목차" />);
+      expect(observe).not.toHaveBeenCalled();
+    },
+  );
 });
 
-describe('Toc 활성 항목 전환 @regression', () => {
-  it('AC-7.3 화면에 보이는 heading 중 가장 위쪽이 활성이 된다', () => {
-    render(<Toc headings={headings} title="목차" />);
-    expect(capturedCallback).not.toBeNull();
+describe('Toc 활성 항목 전환', () => {
+  it(
+    '[AC-7.3] 화면에 보이는 heading 중 가장 위쪽이 활성이 된다',
+    { tags: ['regression', 'nightly'] },
+    () => {
+      render(<Toc headings={headings} title="목차" />);
+      expect(capturedCallback).not.toBeNull();
 
-    act(() => {
-      capturedCallback!([
-        entry('body', true, 300),
-        entry('deep', true, 120), // 더 위쪽
-      ]);
-    });
+      act(() => {
+        capturedCallback!([
+          entry('body', true, 300),
+          entry('deep', true, 120), // 더 위쪽
+        ]);
+      });
 
-    const deep = screen.getByRole('link', { name: '세부' }).closest('li');
-    expect(deep).toHaveAttribute('data-active', 'true');
-  });
+      const deep = screen.getByRole('link', { name: '세부' }).closest('li');
+      expect(deep).toHaveAttribute('data-active', 'true');
+    },
+  );
 
-  it('AC-7.3 화면 밖 heading은 활성 후보에서 제외된다', () => {
-    render(<Toc headings={headings} title="목차" />);
-    act(() => {
-      capturedCallback!([
-        entry('intro', false, 10), // 가장 위지만 보이지 않음
-        entry('body', true, 200),
-      ]);
-    });
+  it(
+    '[AC-7.3] 화면 밖 heading은 활성 후보에서 제외된다',
+    { tags: ['regression', 'nightly'] },
+    () => {
+      render(<Toc headings={headings} title="목차" />);
+      act(() => {
+        capturedCallback!([
+          entry('intro', false, 10), // 가장 위지만 보이지 않음
+          entry('body', true, 200),
+        ]);
+      });
 
-    expect(
-      screen.getByRole('link', { name: '본론' }).closest('li'),
-    ).toHaveAttribute('data-active', 'true');
-    expect(
-      screen.getByRole('link', { name: '들어가며' }).closest('li'),
-    ).toHaveAttribute('data-active', 'false');
-  });
+      expect(
+        screen.getByRole('link', { name: '본론' }).closest('li'),
+      ).toHaveAttribute('data-active', 'true');
+      expect(
+        screen.getByRole('link', { name: '들어가며' }).closest('li'),
+      ).toHaveAttribute('data-active', 'false');
+    },
+  );
 
-  it('AC-7.3 보이는 heading이 하나도 없으면 직전 활성을 유지한다', () => {
-    // 섹션 사이 여백을 지날 때 활성 표시가 깜빡이면 안 된다.
-    render(<Toc headings={headings} title="목차" />);
-    act(() => {
-      capturedCallback!([entry('body', true, 100)]);
-    });
-    act(() => {
-      capturedCallback!([entry('body', false, -100)]);
-    });
+  it(
+    '[AC-7.3] 보이는 heading이 하나도 없으면 직전 활성을 유지한다',
+    { tags: ['regression', 'nightly'] },
+    () => {
+      // 섹션 사이 여백을 지날 때 활성 표시가 깜빡이면 안 된다.
+      render(<Toc headings={headings} title="목차" />);
+      act(() => {
+        capturedCallback!([entry('body', true, 100)]);
+      });
+      act(() => {
+        capturedCallback!([entry('body', false, -100)]);
+      });
 
-    expect(
-      screen.getByRole('link', { name: '본론' }).closest('li'),
-    ).toHaveAttribute('data-active', 'true');
-  });
+      expect(
+        screen.getByRole('link', { name: '본론' }).closest('li'),
+      ).toHaveAttribute('data-active', 'true');
+    },
+  );
 
-  it('모든 heading 요소를 관찰 대상으로 등록한다', () => {
-    render(<Toc headings={headings} title="목차" />);
-    expect(observe).toHaveBeenCalledTimes(headings.length);
-  });
+  it(
+    '모든 heading 요소를 관찰 대상으로 등록한다',
+    { tags: ['regression', 'nightly'] },
+    () => {
+      render(<Toc headings={headings} title="목차" />);
+      expect(observe).toHaveBeenCalledTimes(headings.length);
+    },
+  );
 
-  it('언마운트 시 관찰자를 정리한다', () => {
-    const { unmount } = render(<Toc headings={headings} title="목차" />);
-    unmount();
-    expect(disconnect).toHaveBeenCalled();
-  });
+  it(
+    '언마운트 시 관찰자를 정리한다',
+    { tags: ['regression', 'nightly'] },
+    () => {
+      const { unmount } = render(<Toc headings={headings} title="목차" />);
+      unmount();
+      expect(disconnect).toHaveBeenCalled();
+    },
+  );
 });

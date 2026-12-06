@@ -33,9 +33,9 @@ jobs:
           pnpm typecheck
 
       # master 머지 = regression. 통과해야 배포된다.
-      # 유닛/통합은 Vitest 전체가 regression 기본체다.
+      # 태그 포함 관계: nightly ⊇ regression ⊇ smoke. Vitest는 테스트 옵션의 tags(`--tags-filter`), Playwright는 tag로 고른다.
       - name: Regression — unit/integration (Vitest)
-        run: pnpm test
+        run: pnpm exec vitest run --tags-filter regression
 
       - name: Build (static export → out/)
         run: pnpm build

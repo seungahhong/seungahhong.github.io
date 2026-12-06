@@ -12,8 +12,8 @@ import { test, expect } from '@playwright/test';
 
 test.describe('theme', () => {
   test(
-    'AC-8.1 AC-8.2 테마를 바꾸면 새로고침 후에도 유지된다',
-    { tag: ['@smoke', '@regression', '@e2e-mock'] },
+    '[AC-8.1] AC-8.2 테마를 바꾸면 새로고침 후에도 유지된다',
+    { tag: ['@smoke', '@regression', '@nightly', '@e2e-mock'] },
     async ({ page }) => {
       await page.goto('/ko/');
       const html = page.locator('html');
@@ -32,8 +32,8 @@ test.describe('theme', () => {
   );
 
   test(
-    'AC-8.3 첫 방문에 OS 다크 모드를 따른다',
-    { tag: ['@regression', '@e2e-mock'] },
+    '[AC-8.3] 첫 방문에 OS 다크 모드를 따른다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
     async ({ browser }) => {
       // 저장된 선택이 없는 새 컨텍스트 — 통합 테스트로는 재현할 수 없는 조건이다.
       const context = await browser.newContext({ colorScheme: 'dark' });
@@ -45,8 +45,8 @@ test.describe('theme', () => {
   );
 
   test(
-    'AC-8.3 OS 라이트 모드면 라이트로 시작한다',
-    { tag: ['@regression', '@e2e-mock'] },
+    '[AC-8.3] OS 라이트 모드면 라이트로 시작한다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
     async ({ browser }) => {
       const context = await browser.newContext({ colorScheme: 'light' });
       const page = await context.newPage();

@@ -147,6 +147,19 @@ const rehypeRewriteAssets: Plugin<[string], Root> = (relDir) => (tree) => {
   });
 };
 
+/**
+ * 모든 코드 블록을 키보드로 스크롤할 수 있게 한다(WCAG 2.1.1, axe `scrollable-region-focusable`).
+ * rehype-pretty-code는 언어가 붙은 펜스에만 `tabindex="0"`을 달고, 들여쓰기 코드 블록이나
+ * 본문에 직접 쓴 `<pre>`는 그대로 둔다 — 가로로 넘치는 블록을 키보드로 볼 수 없게 된다.
+ */
+const rehypeFocusablePre: Plugin<[], Root> = () => (tree) => {
+  visit(tree, 'element', (node: Element) => {
+    if (node.tagName !== 'pre') return;
+    node.properties ??= {};
+    if (node.properties.tabIndex === undefined) node.properties.tabIndex = 0;
+  });
+};
+
 export interface RenderResult {
   html: string;
   headings: TocHeading[];
@@ -182,6 +195,7 @@ export async function renderMarkdown(
       },
       keepBackground: false,
     })
+    .use(rehypeFocusablePre)
     .use(rehypeRewriteAssets, relDir)
     .use(rehypeStringify, { allowDangerousHtml: true })
     .process(content);

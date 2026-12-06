@@ -82,8 +82,14 @@ export default function TagsExplorer({
       </header>
 
       <div className="flex flex-col">
-        {filtered.map((post) => (
-          <PostCard key={post.slug} post={post} locale={locale} dict={dict} />
+        {filtered.map((post, index) => (
+          <PostCard
+            key={post.slug}
+            post={post}
+            locale={locale}
+            dict={dict}
+            eager={index === 0}
+          />
         ))}
       </div>
     </div>

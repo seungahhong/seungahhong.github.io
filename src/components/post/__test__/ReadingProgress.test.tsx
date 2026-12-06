@@ -50,94 +50,146 @@ afterEach(() => {
   }
 });
 
-describe('ReadingProgress 진행률 계산 @regression', () => {
-  it('AC-7.4 문서 맨 위에서는 0%다', () => {
-    setScrollGeometry({ scrollHeight: 2000, clientHeight: 1000, scrollTop: 0 });
-    const { container } = render(<ReadingProgress />);
-    expect(bar(container).style.width).toBe('0%');
-  });
+describe('ReadingProgress 진행률 계산', () => {
+  it(
+    '[AC-7.4] 문서 맨 위에서는 0%다',
+    { tags: ['regression', 'nightly'] },
+    () => {
+      setScrollGeometry({
+        scrollHeight: 2000,
+        clientHeight: 1000,
+        scrollTop: 0,
+      });
+      const { container } = render(<ReadingProgress />);
+      expect(bar(container).style.width).toBe('0%');
+    },
+  );
 
-  it('AC-7.4 스크롤하면 비율만큼 막대가 길어진다 @smoke', () => {
-    setScrollGeometry({ scrollHeight: 2000, clientHeight: 1000, scrollTop: 0 });
-    const { container } = render(<ReadingProgress />);
+  it(
+    '[AC-7.4] 스크롤하면 비율만큼 막대가 길어진다',
+    { tags: ['smoke', 'regression', 'nightly'] },
+    () => {
+      setScrollGeometry({
+        scrollHeight: 2000,
+        clientHeight: 1000,
+        scrollTop: 0,
+      });
+      const { container } = render(<ReadingProgress />);
 
-    // 스크롤 가능 높이 1000 중 500 → 50%
-    setScrollGeometry({
-      scrollHeight: 2000,
-      clientHeight: 1000,
-      scrollTop: 500,
-    });
-    act(() => {
-      window.dispatchEvent(new Event('scroll'));
-    });
-    expect(bar(container).style.width).toBe('50%');
-  });
+      // 스크롤 가능 높이 1000 중 500 → 50%
+      setScrollGeometry({
+        scrollHeight: 2000,
+        clientHeight: 1000,
+        scrollTop: 500,
+      });
+      act(() => {
+        window.dispatchEvent(new Event('scroll'));
+      });
+      expect(bar(container).style.width).toBe('50%');
+    },
+  );
 
-  it('AC-7.4 문서 끝에서는 100%다', () => {
-    setScrollGeometry({ scrollHeight: 2000, clientHeight: 1000, scrollTop: 0 });
-    const { container } = render(<ReadingProgress />);
+  it(
+    '[AC-7.4] 문서 끝에서는 100%다',
+    { tags: ['regression', 'nightly'] },
+    () => {
+      setScrollGeometry({
+        scrollHeight: 2000,
+        clientHeight: 1000,
+        scrollTop: 0,
+      });
+      const { container } = render(<ReadingProgress />);
 
-    setScrollGeometry({
-      scrollHeight: 2000,
-      clientHeight: 1000,
-      scrollTop: 1000,
-    });
-    act(() => {
-      window.dispatchEvent(new Event('scroll'));
-    });
-    expect(bar(container).style.width).toBe('100%');
-  });
+      setScrollGeometry({
+        scrollHeight: 2000,
+        clientHeight: 1000,
+        scrollTop: 1000,
+      });
+      act(() => {
+        window.dispatchEvent(new Event('scroll'));
+      });
+      expect(bar(container).style.width).toBe('100%');
+    },
+  );
 
-  it('AC-7.4 과다 스크롤(바운스)에도 100%를 넘지 않는다', () => {
-    setScrollGeometry({ scrollHeight: 2000, clientHeight: 1000, scrollTop: 0 });
-    const { container } = render(<ReadingProgress />);
+  it(
+    '[AC-7.4] 과다 스크롤(바운스)에도 100%를 넘지 않는다',
+    { tags: ['regression', 'nightly'] },
+    () => {
+      setScrollGeometry({
+        scrollHeight: 2000,
+        clientHeight: 1000,
+        scrollTop: 0,
+      });
+      const { container } = render(<ReadingProgress />);
 
-    setScrollGeometry({
-      scrollHeight: 2000,
-      clientHeight: 1000,
-      scrollTop: 1500,
-    });
-    act(() => {
-      window.dispatchEvent(new Event('scroll'));
-    });
-    expect(bar(container).style.width).toBe('100%');
-  });
+      setScrollGeometry({
+        scrollHeight: 2000,
+        clientHeight: 1000,
+        scrollTop: 1500,
+      });
+      act(() => {
+        window.dispatchEvent(new Event('scroll'));
+      });
+      expect(bar(container).style.width).toBe('100%');
+    },
+  );
 
-  it('스크롤할 곳이 없는 짧은 글에서는 0%로 둔다', () => {
-    // scrollable이 0이면 0으로 나눠 NaN%가 되기 쉬운 자리다.
-    setScrollGeometry({ scrollHeight: 800, clientHeight: 800, scrollTop: 0 });
-    const { container } = render(<ReadingProgress />);
-    expect(bar(container).style.width).toBe('0%');
-  });
+  it(
+    '스크롤할 곳이 없는 짧은 글에서는 0%로 둔다',
+    { tags: ['regression', 'nightly'] },
+    () => {
+      // scrollable이 0이면 0으로 나눠 NaN%가 되기 쉬운 자리다.
+      setScrollGeometry({ scrollHeight: 800, clientHeight: 800, scrollTop: 0 });
+      const { container } = render(<ReadingProgress />);
+      expect(bar(container).style.width).toBe('0%');
+    },
+  );
 
-  it('창 크기가 바뀌어도 다시 계산한다', () => {
-    setScrollGeometry({ scrollHeight: 2000, clientHeight: 1000, scrollTop: 0 });
-    const { container } = render(<ReadingProgress />);
+  it(
+    '창 크기가 바뀌어도 다시 계산한다',
+    { tags: ['regression', 'nightly'] },
+    () => {
+      setScrollGeometry({
+        scrollHeight: 2000,
+        clientHeight: 1000,
+        scrollTop: 0,
+      });
+      const { container } = render(<ReadingProgress />);
 
-    setScrollGeometry({
-      scrollHeight: 2000,
-      clientHeight: 1000,
-      scrollTop: 250,
-    });
-    act(() => {
-      window.dispatchEvent(new Event('resize'));
-    });
-    expect(bar(container).style.width).toBe('25%');
-  });
+      setScrollGeometry({
+        scrollHeight: 2000,
+        clientHeight: 1000,
+        scrollTop: 250,
+      });
+      act(() => {
+        window.dispatchEvent(new Event('resize'));
+      });
+      expect(bar(container).style.width).toBe('25%');
+    },
+  );
 });
 
-describe('ReadingProgress 접근성 @regression', () => {
-  it('AC-7.10 진행률 막대는 aria-hidden이라 스크린리더에 읽히지 않는다', () => {
-    const { container } = render(<ReadingProgress />);
-    expect(container.querySelector('.reading-progress')).toHaveAttribute(
-      'aria-hidden',
-      'true',
-    );
-  });
+describe('ReadingProgress 접근성', () => {
+  it(
+    '[AC-7.10] 진행률 막대는 aria-hidden이라 스크린리더에 읽히지 않는다',
+    { tags: ['regression', 'nightly'] },
+    () => {
+      const { container } = render(<ReadingProgress />);
+      expect(container.querySelector('.reading-progress')).toHaveAttribute(
+        'aria-hidden',
+        'true',
+      );
+    },
+  );
 
-  it('접근성 트리에 노출되는 요소를 만들지 않는다', () => {
-    const { container } = render(<ReadingProgress />);
-    // 장식 요소가 role을 갖게 되면 스크린리더 순회에 잡음이 된다.
-    expect(container.querySelector('[role]')).toBeNull();
-  });
+  it(
+    '접근성 트리에 노출되는 요소를 만들지 않는다',
+    { tags: ['regression', 'nightly'] },
+    () => {
+      const { container } = render(<ReadingProgress />);
+      // 장식 요소가 role을 갖게 되면 스크린리더 순회에 잡음이 된다.
+      expect(container.querySelector('[role]')).toBeNull();
+    },
+  );
 });

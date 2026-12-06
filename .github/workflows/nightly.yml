@@ -1,8 +1,9 @@
 name: nightly
 
 # 매일 02:00 KST에 master(배포본)를 전체 검증한다.
-#   unit/integration — Vitest 전체
+#   unit/integration — Vitest @nightly (= regression·smoke 포함 전체 + nightly 전용)
 #   e2e              — @e2e-mock 중 @regression ∪ @nightly (nightly 전용 E2E 포함)
+# 태그 포함 관계: nightly ⊇ regression ⊇ smoke (각 it/test에 소속 태그를 모두 단다).
 # @e2e-live(실제 외부 API 호출)는 여기서 돌리지 않는다. 수동 `pnpm test:e2e:live` 전용이다.
 #
 # schedule 트리거는 기본 브랜치(develop)에 있는 이 파일을 기준으로 동작하므로,
@@ -43,8 +44,9 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
-      - name: Nightly — unit/integration (Vitest, full)
-        run: pnpm test
+      # nightly 태그 = 전체(regression·smoke 포함) + nightly 전용
+      - name: Nightly — unit/integration (Vitest)
+        run: pnpm exec vitest run --tags-filter nightly
 
       - name: Build (static export → out/)
         run: pnpm build

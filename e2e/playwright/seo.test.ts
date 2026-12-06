@@ -44,8 +44,8 @@ async function fetchPageHtml(
  */
 test.describe('sitemap ↔ canonical 정합성', () => {
   test(
-    'AC-10.2 사이트맵의 모든 URL이 슬래시로 끝난다',
-    { tag: ['@smoke', '@regression', '@e2e-mock'] },
+    '[AC-10.2] 사이트맵의 모든 URL이 슬래시로 끝난다',
+    { tag: ['@smoke', '@regression', '@nightly', '@e2e-mock'] },
     async ({ request }) => {
       const locs = await sitemapLocs(request);
       expect(locs.length).toBeGreaterThan(0);
@@ -54,8 +54,8 @@ test.describe('sitemap ↔ canonical 정합성', () => {
   );
 
   test(
-    'AC-10.3 모든 사이트맵 URL의 canonical이 <loc>과 정확히 일치한다',
-    { tag: ['@regression', '@e2e-mock'] },
+    '[AC-10.3] 모든 사이트맵 URL의 canonical이 <loc>과 정확히 일치한다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
     async ({ request }) => {
       const locs = await sitemapLocs(request);
       const mismatched: string[] = [];
@@ -84,8 +84,8 @@ test.describe('sitemap ↔ canonical 정합성', () => {
    * 떨어지므로, 특수문자가 든 슬러그가 실제 글로 렌더되는지 직접 확인한다.
    */
   test(
-    'AC-1.6 AC-14.5 AC-19.3 특수문자·점이 든 슬러그도 실제 글로 렌더된다',
-    { tag: ['@regression', '@e2e-mock'] },
+    '[AC-1.6] AC-14.5 AC-19.3 특수문자·점이 든 슬러그도 실제 글로 렌더된다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
     async ({ request }) => {
       const cases = [
         { slug: '2020-02-17-c-c++', title: 'C/C++' },
@@ -132,8 +132,8 @@ test.describe('Gatsby 옛 주소 → 현재 주소 합치기', () => {
   ];
 
   test(
-    'AC-10.4 옛 주소가 200으로 살아 있고 canonical이 현재 주소를 가리킨다',
-    { tag: ['@smoke', '@regression', '@e2e-mock'] },
+    '[AC-10.4] 옛 주소가 200으로 살아 있고 canonical이 현재 주소를 가리킨다',
+    { tag: ['@smoke', '@regression', '@nightly', '@e2e-mock'] },
     async ({ request }) => {
       const broken: string[] = [];
 
@@ -159,8 +159,8 @@ test.describe('Gatsby 옛 주소 → 현재 주소 합치기', () => {
   );
 
   test(
-    'AC-10.4 옛 주소에 noindex를 걸지 않는다',
-    { tag: ['@regression', '@e2e-mock'] },
+    '[AC-10.4] 옛 주소에 noindex를 걸지 않는다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
     async ({ request }) => {
       // noindex와 canonical을 함께 주면 noindex가 이겨서, 옛 주소에 쌓인 색인과
       // 백링크가 새 주소로 합쳐지지 않고 그대로 버려진다.
@@ -178,8 +178,8 @@ test.describe('Gatsby 옛 주소 → 현재 주소 합치기', () => {
   );
 
   test(
-    'AC-10.4 JS 없이도 이동하도록 meta refresh를 심는다',
-    { tag: ['@regression', '@e2e-mock'] },
+    '[AC-10.4] JS 없이도 이동하도록 meta refresh를 심는다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
     async ({ request }) => {
       for (const { from, to } of cases) {
         const { html } = await fetchPageHtml(request, `${SITE_ORIGIN}${from}`);
@@ -199,7 +199,7 @@ test.describe('Gatsby 옛 주소 → 현재 주소 합치기', () => {
 test.describe('로케일별 정적 HTML 신호', () => {
   test(
     '사이트맵의 모든 URL이 첫 HTML부터 자기 언어의 lang을 가진다',
-    { tag: ['@regression', '@e2e-mock'] },
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
     async ({ request }) => {
       const expected = { ko: 'ko-KR', en: 'en' } as const;
       const wrong: string[] = [];
@@ -217,7 +217,7 @@ test.describe('로케일별 정적 HTML 신호', () => {
 
   test(
     '로케일별 RSS 피드가 있고 페이지가 자동 발견 링크로 가리킨다',
-    { tag: ['@regression', '@e2e-mock'] },
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
     async ({ request }) => {
       for (const locale of ['ko', 'en']) {
         const feed = await request.get(`/${locale}/rss.xml`);
@@ -233,6 +233,142 @@ test.describe('로케일별 정적 HTML 신호', () => {
           `<link rel="alternate" type="application/rss+xml" href="${SITE_ORIGIN}/${locale}/rss.xml"/>`,
         );
       }
+    },
+  );
+});
+
+/** 사이트맵의 모든 페이지 HTML (로컬 산출물 기준). */
+async function allPageHtml(
+  request: APIRequestContext,
+): Promise<{ loc: string; html: string }[]> {
+  const pages = [];
+  for (const loc of await sitemapLocs(request)) {
+    const { status, html } = await fetchPageHtml(request, loc);
+    expect(status, loc).toBe(200);
+    pages.push({ loc, html });
+  }
+  return pages;
+}
+
+/** `<meta name|property="key" content="...">`의 content 값 목록. */
+function metaContents(html: string, key: string): string[] {
+  const pattern = new RegExp(
+    `<meta[^>]*(?:name|property)="${key}"[^>]*content="([^"]*)"`,
+    'g',
+  );
+  return [...html.matchAll(pattern)].map((match) => match[1]);
+}
+
+/**
+ * 배포 산출물 HTML이 지켜야 할 계약.
+ * 로컬 정적 서버로 out/을 검사하므로 "빌드 결과물에 실렸는가"까지만 본다.
+ * 운영 서버(GitHub Pages)가 실제로 서빙하는지는 live 영역이라 여기서 확인하지 않는다.
+ */
+test.describe('배포 산출물 HTML 계약', () => {
+  // 섹션 페이지는 로케일 기본 OG 이미지(/og/{ko|en}.png, 1200×630)를 쓰고,
+  // 글 상세는 썸네일을 쓴다(없으면 로케일 기본 이미지로 폴백).
+  test(
+    '[AC-10.5] 모든 페이지의 og:image가 산출물에서 200으로 응답하는 이미지다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
+    async ({ request }) => {
+      const images = new Set<string>();
+      for (const { loc, html } of await allPageHtml(request)) {
+        const [image] = metaContents(html, 'og:image');
+        expect(image, `${loc} og:image`).toBeTruthy();
+        const [, locale, section] = loc.replace(SITE_ORIGIN, '').split('/');
+        if (section !== 'posts' || loc.endsWith(`/${locale}/posts/`)) {
+          expect(image, loc).toBe(`${SITE_ORIGIN}/og/${locale}.png`);
+        }
+        images.add(image);
+      }
+
+      for (const image of images) {
+        expect(image.startsWith(`${SITE_ORIGIN}/`), image).toBe(true);
+        const response = await request.get(image.replace(SITE_ORIGIN, ''));
+        expect(response.status(), image).toBe(200);
+        expect(response.headers()['content-type'], image).toMatch(/^image\//);
+        if (/\/og\/(ko|en)\.png$/.test(image)) {
+          // PNG IHDR: 16~19바이트 = 너비, 20~23바이트 = 높이 (빅엔디언)
+          const png = await response.body();
+          expect(
+            { width: png.readUInt32BE(16), height: png.readUInt32BE(20) },
+            image,
+          ).toEqual({ width: 1200, height: 630 });
+        }
+      }
+    },
+  );
+
+  test(
+    '[AC-18.6] 모든 페이지에 검색엔진 소유권 확인 메타가 각 1개씩 값과 함께 있다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
+    async ({ request }) => {
+      const wrong: string[] = [];
+      for (const { loc, html } of await allPageHtml(request)) {
+        for (const key of [
+          'google-site-verification',
+          'naver-site-verification',
+        ]) {
+          const values = metaContents(html, key);
+          if (values.length !== 1 || values[0].trim() === '') {
+            wrong.push(`${loc} ${key} → ${JSON.stringify(values)}`);
+          }
+        }
+      }
+      expect(wrong).toEqual([]);
+    },
+  );
+
+  // 서버 렌더 HTML만 본다. 클라이언트에서 나중에 그리는 UI(검색 팔레트 등)는
+  // 이 검사 범위 밖이다 — 검색 입력은 질의일 뿐 수집 UI가 아니기도 하다.
+  test(
+    '[AC-20.1] 어느 페이지에도 댓글·구독·로그인 같은 입력 수집 UI가 없다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
+    async ({ request }) => {
+      const collecting =
+        /<form[\s>]|<textarea[\s>]|<input[^>]*type="(?:email|password)"/i;
+      const found = (await allPageHtml(request))
+        .filter(({ html }) => collecting.test(html))
+        .map(({ loc, html }) => `${loc} → ${html.match(collecting)?.[0]}`);
+      expect(found).toEqual([]);
+    },
+  );
+});
+
+/**
+ * AC-16.2 — 정적 호스팅(GitHub Pages)으로 그대로 올릴 수 있는 산출물인가.
+ * 서버 진입점이 섞이면 Pages가 서빙하지 못하므로 배포를 막는 smoke로 둔다.
+ * 글 첨부(zip·mp4 등)도 정적 자산이라 확장자 허용 목록이 아니라 "서버 코드가 없음"으로 판정한다.
+ */
+test.describe('정적 익스포트 산출물', () => {
+  test(
+    '[AC-16.2] out/은 서버 진입점 없이 정적 파일만 담고 .nojekyll을 포함한다',
+    { tag: ['@smoke', '@regression', '@nightly', '@e2e-mock'] },
+    async () => {
+      const files = fs
+        .readdirSync(OUT_DIR, { recursive: true, withFileTypes: true })
+        .filter((entry) => entry.isFile())
+        .map((entry) =>
+          path
+            .relative(OUT_DIR, path.join(entry.parentPath, entry.name))
+            .split(path.sep)
+            .join('/'),
+        );
+
+      expect(files).toContain('.nojekyll');
+      expect(files).toContain('index.html');
+      expect(files.filter((file) => /(^|\/)server\.js$/.test(file))).toEqual(
+        [],
+      );
+      expect(
+        files.filter((file) => /^(\.next|_next\/server)\//.test(file)),
+      ).toEqual([]);
+      // 실행되는 JS는 브라우저 번들(_next/static)뿐이어야 한다.
+      expect(
+        files.filter(
+          (file) => file.endsWith('.js') && !file.startsWith('_next/static/'),
+        ),
+      ).toEqual([]);
     },
   );
 });

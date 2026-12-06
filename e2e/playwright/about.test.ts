@@ -14,8 +14,8 @@ import { test, expect } from '@playwright/test';
 
 test.describe('about page', () => {
   test(
-    'AC-11.1 프로필 이미지·이름·소개가 보인다',
-    { tag: ['@regression', '@e2e-mock'] },
+    '[AC-11.1] 프로필 이미지·이름·소개가 보인다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
     async ({ page }) => {
       await page.goto('/ko/about/');
       await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
@@ -24,8 +24,8 @@ test.describe('about page', () => {
   );
 
   test(
-    'AC-11.2 기술 스택이 8개 그룹으로 나뉘어 있다',
-    { tag: ['@regression', '@e2e-mock'] },
+    '[AC-11.2] 기술 스택이 8개 그룹으로 나뉘어 있다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
     async ({ page }) => {
       await page.goto('/ko/about/');
       // 스킬 섹션은 h2(관심 기술) 아래 h3 그룹으로 구성된다.
@@ -38,8 +38,8 @@ test.describe('about page', () => {
   );
 
   test(
-    'AC-11.3 GitHub·Portfolio·LinkedIn·Notion·Email 5개 경로를 제공한다',
-    { tag: ['@regression', '@e2e-mock'] },
+    '[AC-11.3] GitHub·Portfolio·LinkedIn·Notion·Email 5개 경로를 제공한다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
     async ({ page }) => {
       await page.goto('/ko/about/');
 
@@ -64,8 +64,8 @@ test.describe('about page', () => {
   );
 
   test(
-    'AC-11.3 외부 링크는 새 탭으로 열린다',
-    { tag: ['@regression', '@e2e-mock'] },
+    '[AC-11.3] 외부 링크는 새 탭으로 열린다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
     async ({ page }) => {
       await page.goto('/ko/about/');
       const external = page.locator('a[href^="https://"]');
@@ -79,8 +79,8 @@ test.describe('about page', () => {
   );
 
   test(
-    'AC-11.4 FAQ 답변의 자리표시자가 실제 값으로 치환된다',
-    { tag: ['@regression', '@e2e-mock'] },
+    '[AC-11.4] FAQ 답변의 자리표시자가 실제 값으로 치환된다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
     async ({ page }) => {
       await page.goto('/ko/about/');
       const body = await page.locator('main').innerText();
@@ -95,8 +95,8 @@ test.describe('about page', () => {
   );
 
   test(
-    'AC-11.5 en 로케일에서 영어 라벨로 같은 구성을 보여준다',
-    { tag: ['@regression', '@e2e-mock'] },
+    '[AC-11.5] en 로케일에서 영어 라벨로 같은 구성을 보여준다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
     async ({ page }) => {
       await page.goto('/en/about/');
       for (const label of ['Intro', 'Skills', 'Links']) {

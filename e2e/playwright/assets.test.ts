@@ -33,8 +33,8 @@ async function findPostWithAssetImage(
 
 test.describe('content assets sync', () => {
   test(
-    'AC-19.5 이미지를 참조하는 글의 src가 /blog-assets/로 치환된다',
-    { tag: ['@regression', '@e2e-mock'] },
+    '[AC-19.5] 이미지를 참조하는 글의 src가 /blog-assets/로 치환된다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
     async ({ request, baseURL }) => {
       const found = await findPostWithAssetImage(request, baseURL!);
 
@@ -51,8 +51,8 @@ test.describe('content assets sync', () => {
   );
 
   test(
-    'AC-19.5 치환된 이미지가 실제로 200으로 로드된다',
-    { tag: ['@regression', '@e2e-mock'] },
+    '[AC-19.5] 치환된 이미지가 실제로 200으로 로드된다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
     async ({ request, baseURL }) => {
       const found = await findPostWithAssetImage(request, baseURL!);
       expect(found).not.toBeNull();
@@ -71,8 +71,8 @@ test.describe('content assets sync', () => {
   );
 
   test(
-    'AC-19.5 마크다운 원본의 상대 경로가 그대로 남아 있지 않다',
-    { tag: ['@regression', '@e2e-mock'] },
+    '[AC-19.5] 마크다운 원본의 상대 경로가 그대로 남아 있지 않다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
     async ({ request, baseURL }) => {
       // `./assets/x.png` 같은 원본 경로가 남으면 브라우저에서 404가 난다.
       const found = await findPostWithAssetImage(request, baseURL!);
