@@ -28,8 +28,6 @@ Meta-prompting here means **a prompt that makes prompts**. It has three steps.
 2. **Carve** — Fill the blanks with questions, set success and verification criteria, and shape the prompt for the tool it will run in.
 3. **Review, then inject into a fresh context** — After a human fixes it with domain knowledge, only the finished prompt goes into a new window to run.
 
-A different idea shares the name. Suzgun & Kalai's Meta-Prompting (2024) refers to a multi-agent setup where **one LLM acts as a conductor that spawns expert instances and integrates their results.** Its purpose differs from "a prompt that makes prompts," so it's best not to mix the two.
-
 ## Why it matters: in long tasks, the first prompt is almost everything
 
 Agents that loop on their own (`/goal`, loop) and multi-agent workflows can run for hours or days and burn many tokens. You can steer midway, but a vague first prompt means digging in the wrong place for a long time. Common failures look like this:
@@ -90,8 +88,6 @@ Tools change numbers like length limits often, so don't memorize them; check the
 
 When there is a length limit, a common recommendation is to **lay out the big picture first, then trim.** Don't start short: capture everything, then remove what the AI can decide while running (detailed data models, an overly specific tech stack, obvious login implementations). Keeping a note of what was cut and why lets you put it back later.
 
-To be honest, **no direct evidence was found** that either environment-specific adaptation or "expand then compress" improves quality. Treat them as common-sense practice.
-
 ### 4. A human makes the final edits
 
 Don't use the AI-carved prompt as-is; give it one more adversarial look.
@@ -115,7 +111,7 @@ The evidence is long-context degradation. Performance drops sharply when relevan
 
 That said, no study directly compares "only the finished prompt in a new window" with "continuing in the same window." It's a directional measure derived from "long context isn't free."
 
-### 6. It's not a silver bullet
+### 6. It doesn't solve every problem
 
 Anthropic's guide itself says not every problem is best solved with prompts. If latency or cost is the problem, for example, **choosing a different model may be easier** than refining the prompt. Add the instability of AI-optimized prompts (T1's limits below), and meta-prompting is best seen as "helpful, but limited and model-dependent."
 
@@ -135,14 +131,11 @@ Each technique was checked against 2023–2026 primary sources and sorted into t
 | T4 | Adapt to the execution environment | report-only | No direct evidence (indirectly plausible) | Common-sense usefulness only |
 | T5 | Only the finished prompt into a fresh context | STRONG (directional) | Lost in the Middle, Chroma Context Rot, NoLiMa | Certain up to "long context isn't free." No study directly compares this intervention |
 | T6 | Big picture first, then trim | report-only | No direct evidence (Self-Refine is only adjacent) | Practice for length-limited environments only |
-| T7 | Meta-prompting is not a silver bullet | STRONG | Anthropic (model choice may be easier for latency and cost) + T1's instability | — |
+| T7 | Meta-prompting doesn't solve every problem | STRONG | Anthropic (model choice may be easier for latency and cost) + T1's instability | — |
 
-Two claims were refuted.
+One claim was refuted.
 
-- **"Meta-prompting = a conductor LLM spawning expert instances"** — As noted above, that's a different concept and can't serve as evidence for "a prompt that makes prompts."
 - **"LLMs cannot identify and resolve ambiguity on their own"** — The reality is the opposite. It doesn't happen automatically, but prompting can draw it out — which is why principle 1 tells the model explicitly to ask.
-
-A note on timing: Orchid and ClarifyCodeBench are 2026 preprints, not yet peer-reviewed, and their numbers may change.
 
 ## What meta-prompting is not
 
