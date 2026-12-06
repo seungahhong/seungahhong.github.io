@@ -19,13 +19,13 @@ d:T6b4,{"@context":"https://schema.org","@type":"BlogPosting","headline":"typesc
 a:[["children",{"s":{"n":"slug","t":"d","k":"2022-01-16-typescript","s":[]},"h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
 2:[["children",{"s":"posts","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
 1:[["children",{"s":{"n":"lang","t":"d","k":"ko","s":["about","blog"]},"h":32,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"typescript · 홍승아 기술 블로그"}],["$","meta","1",{"name":"description","content":"Typescript는 코드를 보다 읽기 쉽게 만든다. - 변수,리턴,인터페이스 등등 타입을 명시함으로써 코드에 대한 이해가 쉬워진다. Typescript는 개발자의 실수를 줄여준다. - 코드 작성 중/컴파일 단계에서 에러 발견이 쉽다. - 에러에 대한 대응을 빠르게 가능하며, 사이드…"}],["$","link","2",{"rel":"author","href":"https://seungah-portfolio.vercel.app"}],["$","meta","3",{"name":"author","content":"홍승아"}],["$","meta","4",{"name":"keywords","content":"typescript"}],["$","meta","5",{"name":"creator","content":"홍승아"}],["$","meta","6",{"name":"publisher","content":"홍승아"}],["$","meta","7",{"name":"googlebot","content":"max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","link","8",{"rel":"canonical","href":"https://seungahhong.github.io/ko/posts/2022-01-16-typescript/"}],["$","link","9",{"rel":"alternate","hrefLang":"ko","href":"https://seungahhong.github.io/ko/posts/2022-01-16-typescript/"}],["$","link","10",{"rel":"alternate","hrefLang":"en","href":"https://seungahhong.github.io/en/posts/2022-01-16-typescript/"}],["$","link","11",{"rel":"alternate","hrefLang":"x-default","href":"https://seungahhong.github.io/ko/posts/2022-01-16-typescript/"}],["$","link","12",{"rel":"alternate","type":"application/rss+xml","href":"https://seungahhong.github.io/ko/rss.xml"}],["$","meta","13",{"name":"google-site-verification","content":"DafIPWtLpIjdEIuERhMFfutDl2IoaF8b6CQTBYF6qsQ"}],["$","meta","14",{"name":"naver-site-verification","content":"ab246841529a97bcf76ac7ed42d5a5c457a381bc"}],["$","meta","15",{"property":"og:title","content":"typescript"}],["$","meta","16",{"property":"og:description","content":"Typescript는 코드를 보다 읽기 쉽게 만든다. - 변수,리턴,인터페이스 등등 타입을 명시함으로써 코드에 대한 이해가 쉬워진다. Typescript는 개발자의 실수를 줄여준다. - 코드 작성 중/컴파일 단계에서 에러 발견이 쉽다. - 에러에 대한 대응을 빠르게 가능하며, 사이드…"}],["$","meta","17",{"property":"og:url","content":"https://seungahhong.github.io/ko/posts/2022-01-16-typescript/"}],["$","meta","18",{"property":"og:site_name","content":"홍승아 기술 블로그"}],["$","meta","19",{"property":"og:locale","content":"ko_KR"}],["$","meta","20",{"property":"og:image","content":"https://seungahhong.github.io/blog-assets/2022/01/assets/16/thumbnail.jpeg"}],["$","meta","21",{"property":"og:image:alt","content":"typescript"}],["$","meta","22",{"property":"og:locale:alternate","content":"en_US"}],["$","meta","23",{"property":"og:type","content":"article"}],["$","meta","24",{"property":"article:published_time","content":"2022-01-16T00:00:00+09:00"}],["$","meta","25",{"property":"article:modified_time","content":"2022-01-16T00:00:00+09:00"}],["$","meta","26",{"property":"article:author","content":"https://seungah-portfolio.vercel.app"}],["$","meta","27",{"property":"article:section","content":"JavaScript·웹"}],["$","meta","28",{"property":"article:tag","content":"typescript"}],["$","meta","29",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","30",{"name":"twitter:title","content":"typescript"}],["$","meta","31",{"name":"twitter:description","content":"Typescript는 코드를 보다 읽기 쉽게 만든다. - 변수,리턴,인터페이스 등등 타입을 명시함으로써 코드에 대한 이해가 쉬워진다. Typescript는 개발자의 실수를 줄여준다. - 코드 작성 중/컴파일 단계에서 에러 발견이 쉽다. - 에러에 대한 대응을 빠르게 가능하며, 사이드…"}],["$","meta","32",{"name":"twitter:image","content":"https://seungahhong.github.io/blog-assets/2022/01/assets/16/thumbnail.jpeg"}],["$","link","33",{"rel":"icon","href":"/favicon.svg","type":"image/svg+xml"}],["$","$L1f","34",{}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$9"}},"a":"$@21","u":"$@22","b":"DnbraYgehwNvbYGH1VnyQ"}
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"typescript · 홍승아 기술 블로그"}],["$","meta","1",{"name":"description","content":"Typescript는 코드를 보다 읽기 쉽게 만든다. - 변수,리턴,인터페이스 등등 타입을 명시함으로써 코드에 대한 이해가 쉬워진다. Typescript는 개발자의 실수를 줄여준다. - 코드 작성 중/컴파일 단계에서 에러 발견이 쉽다. - 에러에 대한 대응을 빠르게 가능하며, 사이드…"}],["$","link","2",{"rel":"author","href":"https://seungah-portfolio.vercel.app"}],["$","meta","3",{"name":"author","content":"홍승아"}],["$","meta","4",{"name":"keywords","content":"typescript"}],["$","meta","5",{"name":"creator","content":"홍승아"}],["$","meta","6",{"name":"publisher","content":"홍승아"}],["$","meta","7",{"name":"googlebot","content":"max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","link","8",{"rel":"canonical","href":"https://seungahhong.github.io/ko/posts/2022-01-16-typescript/"}],["$","link","9",{"rel":"alternate","hrefLang":"ko","href":"https://seungahhong.github.io/ko/posts/2022-01-16-typescript/"}],["$","link","10",{"rel":"alternate","hrefLang":"en","href":"https://seungahhong.github.io/en/posts/2022-01-16-typescript/"}],["$","link","11",{"rel":"alternate","hrefLang":"x-default","href":"https://seungahhong.github.io/ko/posts/2022-01-16-typescript/"}],["$","link","12",{"rel":"alternate","type":"application/rss+xml","href":"https://seungahhong.github.io/ko/rss.xml"}],["$","meta","13",{"name":"google-site-verification","content":"DafIPWtLpIjdEIuERhMFfutDl2IoaF8b6CQTBYF6qsQ"}],["$","meta","14",{"name":"naver-site-verification","content":"ab246841529a97bcf76ac7ed42d5a5c457a381bc"}],["$","meta","15",{"property":"og:title","content":"typescript"}],["$","meta","16",{"property":"og:description","content":"Typescript는 코드를 보다 읽기 쉽게 만든다. - 변수,리턴,인터페이스 등등 타입을 명시함으로써 코드에 대한 이해가 쉬워진다. Typescript는 개발자의 실수를 줄여준다. - 코드 작성 중/컴파일 단계에서 에러 발견이 쉽다. - 에러에 대한 대응을 빠르게 가능하며, 사이드…"}],["$","meta","17",{"property":"og:url","content":"https://seungahhong.github.io/ko/posts/2022-01-16-typescript/"}],["$","meta","18",{"property":"og:site_name","content":"홍승아 기술 블로그"}],["$","meta","19",{"property":"og:locale","content":"ko_KR"}],["$","meta","20",{"property":"og:image","content":"https://seungahhong.github.io/blog-assets/2022/01/assets/16/thumbnail.jpeg"}],["$","meta","21",{"property":"og:image:alt","content":"typescript"}],["$","meta","22",{"property":"og:locale:alternate","content":"en_US"}],["$","meta","23",{"property":"og:type","content":"article"}],["$","meta","24",{"property":"article:published_time","content":"2022-01-16T00:00:00+09:00"}],["$","meta","25",{"property":"article:modified_time","content":"2022-01-16T00:00:00+09:00"}],["$","meta","26",{"property":"article:author","content":"https://seungah-portfolio.vercel.app"}],["$","meta","27",{"property":"article:section","content":"JavaScript·웹"}],["$","meta","28",{"property":"article:tag","content":"typescript"}],["$","meta","29",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","30",{"name":"twitter:title","content":"typescript"}],["$","meta","31",{"name":"twitter:description","content":"Typescript는 코드를 보다 읽기 쉽게 만든다. - 변수,리턴,인터페이스 등등 타입을 명시함으로써 코드에 대한 이해가 쉬워진다. Typescript는 개발자의 실수를 줄여준다. - 코드 작성 중/컴파일 단계에서 에러 발견이 쉽다. - 에러에 대한 대응을 빠르게 가능하며, 사이드…"}],["$","meta","32",{"name":"twitter:image","content":"https://seungahhong.github.io/blog-assets/2022/01/assets/16/thumbnail.jpeg"}],["$","link","33",{"rel":"icon","href":"/favicon.svg","type":"image/svg+xml"}],["$","$L1f","34",{}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$9"}},"a":"$@21","u":"$@22","b":"7n_DnAlaHX12o6MAYRSFG"}
 24:I[25682,["$4","$e","$f"],"default"]
 25:I[27722,["$4","$e","$f"],"default"]
 26:I[21876,["$4"],"OutletBoundary"]
 12:["$","div",null,{"className":"flex flex-wrap items-center gap-2.5","children":[["$","span",null,{"className":"grid h-[26px] w-[26px] place-items-center rounded-full text-[11px] font-bold text-white","style":{"background":"linear-gradient(135deg, var(--signal), var(--accent))"},"aria-hidden":"true","children":"홍"}],["$","span",null,{"className":"text-ink text-[13.5px] font-semibold","children":"홍승아"}],["$","span",null,{"className":"text-line","aria-hidden":"true","children":"·"}],["$","time",null,{"dateTime":"2022-01-16","className":"meta-mono","children":"2022.01.16"}],["$","span",null,{"className":"text-line","aria-hidden":"true","children":"·"}],["$","span",null,{"className":"meta-mono","children":[5,"분"]}]]}]
 13:["$","ul",null,{"className":"mt-4 flex flex-wrap gap-1.5","children":[["$","li","typescript",{"children":["$","$L11",null,{"href":"/ko/tags?tag=typescript","className":"tag-pill","children":"typescript"}]}]]}]
-23:T14445,<h2 id="타입스크립트는-왜-사용해야하는-걸까">타입스크립트는 왜 사용해야하는 걸까??<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#타입스크립트는-왜-사용해야하는-걸까"><span class="icon icon-link"></span></a></h2>
+23:T144fb,<h2 id="타입스크립트는-왜-사용해야하는-걸까">타입스크립트는 왜 사용해야하는 걸까??<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#타입스크립트는-왜-사용해야하는-걸까"><span class="icon icon-link"></span></a></h2>
 <p><strong>Typescript는 코드를 보다 읽기 쉽게 만든다.</strong></p>
 <ul>
 <li>변수,리턴,인터페이스 등등 타입을 명시함으로써 코드에 대한 이해가 쉬워진다.
@@ -207,7 +207,7 @@ a:[["children",{"s":{"n":"slug","t":"d","k":"2022-01-16-typescript","s":[]},"h":
 </ul>
 </li>
 </ul>
-<pre><code>const Greetings: React.FC&#x3C;GreetingsProps> = ({ name, mark = '!' }) => (
+<pre tabindex="0"><code>const Greetings: React.FC&#x3C;GreetingsProps> = ({ name, mark = '!' }) => (
   &#x3C;div>
     Hello, {name} {mark}
   &#x3C;/div>
@@ -231,7 +231,7 @@ a:[["children",{"s":{"n":"slug","t":"d","k":"2022-01-16-typescript","s":[]},"h":
 </ul>
 </li>
 </ul>
-<pre><code>/* WRONG */
+<pre tabindex="0"><code>/* WRONG */
 function reverse(s: String): String;
 
 /* OK */
@@ -251,7 +251,7 @@ function reverse(s: string): string;
 </ul>
 </li>
 </ul>
-<pre><code>/* WRONG */
+<pre tabindex="0"><code>/* WRONG */
 function fn(x: () => any) {
   x();
 }
@@ -281,7 +281,7 @@ function fn(x: () => void) {
 </ul>
 </li>
 </ul>
-<pre><code>/* WRONG */
+<pre tabindex="0"><code>/* WRONG */
 declare function fn(x: unknown): unknown;
 declare function fn(x: HTMLElement): number;
 declare function fn(x: HTMLDivElement): string;
@@ -308,7 +308,7 @@ var x = fn(myElem); // x: string, :)
 </ul>
 </li>
 </ul>
-<pre><code>/* WRONG */
+<pre tabindex="0"><code>/* WRONG */
 interface Example {
   diff(one: string): number;
   diff(one: string, two: string): number;
@@ -334,7 +334,7 @@ interface Example {
 </ul>
 </li>
 </ul>
-<pre><code>/* WRONG */
+<pre tabindex="0"><code>/* WRONG */
 interface Moment {
   utcOffset(): number;
   utcOffset(b: number): Moment;
@@ -448,7 +448,7 @@ interface Moment {
 <span data-line=""><span style="--shiki-light:#0E1116;--shiki-dark:#F0F3F6">deathsList.innerHTML </span><span style="--shiki-light:#A0111F;--shiki-dark:#FF9492">=</span><span style="--shiki-light:#023B95;--shiki-dark:#91CBFF"> null</span><span style="--shiki-light:#0E1116;--shiki-dark:#F0F3F6">;</span></span></code></pre></figure>
 <h2 id="utility-type">utility type<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#utility-type"><span class="icon icon-link"></span></a></h2>
 <h3 id="partial">Partial<t></t><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#partial"><span class="icon icon-link"></span></a></h3>
-<pre><code>특정 타입의 부분 집합을 만족하는 타입을 정의할 수 있습니다.
+<pre tabindex="0"><code>특정 타입의 부분 집합을 만족하는 타입을 정의할 수 있습니다.
 
 ```tsx
 interface Address {
@@ -463,7 +463,7 @@ const all: MyEmail = { email: 'gmm117@naver.com', address: 'seoul' }; // 가능
 ```
 </code></pre>
 <h3 id="excludet-u">Exclude&#x3C;T, U><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#excludet-u"><span class="icon icon-link"></span></a></h3>
-<pre><code>T에서 U에 할당할 수 있는 교집합 속성을 제외한 타입을 구성합니다.
+<pre tabindex="0"><code>T에서 U에 할당할 수 있는 교집합 속성을 제외한 타입을 구성합니다.
 ```tsx
 type T0 = Exclude&#x3C;'a' | 'b' | 'c', 'a'>; // "b" | "c"
 type T1 = Exclude&#x3C;'a' | 'b' | 'c', 'a' | 'b'>; // "c"
@@ -471,21 +471,21 @@ type T2 = Exclude&#x3C;string | number | (() => void), Function>; // string | nu
 ```
 </code></pre>
 <h3 id="extractt-u">Extract&#x3C;T, U><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#extractt-u"><span class="icon icon-link"></span></a></h3>
-<pre><code>T에서 U에 할당 할 수 있는 교집합 속성을 추출하여 타입을 구성합니다.
+<pre tabindex="0"><code>T에서 U에 할당 할 수 있는 교집합 속성을 추출하여 타입을 구성합니다.
 ```tsx
 type T0 = Extract&#x3C;'a' | 'b' | 'c', 'a' | 'f'>; // "a"
 type T1 = Extract&#x3C;string | number | (() => void), Function>; // () => void
 ```
 </code></pre>
 <h3 id="nonnullable">NonNullable<t></t><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#nonnullable"><span class="icon icon-link"></span></a></h3>
-<pre><code>T에서 null 과 undefined를 제외한 타입을 구성합니다.
+<pre tabindex="0"><code>T에서 null 과 undefined를 제외한 타입을 구성합니다.
 ```tsx
 type T0 = NonNullable&#x3C;string | number | undefined>; // string | number
 type T1 = NonNullable&#x3C;string[] | null | undefined>; // string[]
 ```
 </code></pre>
 <h3 id="readonly">Readonly<t></t><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#readonly"><span class="icon icon-link"></span></a></h3>
-<pre><code>T의 모든 프로퍼티를 읽기 전용(readonly)으로 설정한 타입을 구성합니다, 즉 생성된 타입의 프로퍼티는 재할당할 수 없습니다.
+<pre tabindex="0"><code>T의 모든 프로퍼티를 읽기 전용(readonly)으로 설정한 타입을 구성합니다, 즉 생성된 타입의 프로퍼티는 재할당할 수 없습니다.
 
 ```tsx
 interface Todo {
@@ -500,7 +500,7 @@ todo.title = 'Hello'; // 오류: 읽기 전용 프로퍼티에 재할당할 수 
 ```
 </code></pre>
 <h3 id="pick">Pick<t></t><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#pick"><span class="icon icon-link"></span></a></h3>
-<pre><code>특정 타입에서 몇 개의 속성을 선택하여 타입을 정의합니다
+<pre tabindex="0"><code>특정 타입에서 몇 개의 속성을 선택하여 타입을 정의합니다
 
 ```tsx
 interface Address {
@@ -513,7 +513,7 @@ type MyEmail = Pick&#x3C;Address, 'email'>;
 ```
 </code></pre>
 <h3 id="omit">Omit<t></t><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#omit"><span class="icon icon-link"></span></a></h3>
-<pre><code>특정 속성만 제거한 타입을 정의(pick 반대)
+<pre tabindex="0"><code>특정 속성만 제거한 타입을 정의(pick 반대)
 
 ```tsx
 interface Address {
@@ -526,7 +526,7 @@ type MyEmail = Omit&#x3C;Address, 'address'>;
 ```
 </code></pre>
 <h3 id="returntype">ReturnType<t></t><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#returntype"><span class="icon icon-link"></span></a></h3>
-<pre><code>함수 T의 반환 타입으로 구성된 타입을 만듭니다.
+<pre tabindex="0"><code>함수 T의 반환 타입으로 구성된 타입을 만듭니다.
 ```tsx
 declare function f1(): { a: number; b: string };
 type T0 = ReturnType&#x3C;() => string>; // string

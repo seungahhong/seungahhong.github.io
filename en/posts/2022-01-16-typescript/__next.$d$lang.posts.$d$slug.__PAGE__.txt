@@ -19,13 +19,13 @@ d:T5f3,{"@context":"https://schema.org","@type":"BlogPosting","headline":"typesc
 a:[["children",{"s":{"n":"slug","t":"d","k":"2022-01-16-typescript","s":[]},"h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
 2:[["children",{"s":"posts","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
 1:[["children",{"s":{"n":"lang","t":"d","k":"en","s":["about","blog"]},"h":32,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"typescript · SeungAh Hong · Tech Blog"}],["$","meta","1",{"name":"description","content":"TypeScript makes code easier to read. - By explicitly annotating types for variables, return values, interfaces, and so on, the code becomes easier to…"}],["$","link","2",{"rel":"author","href":"https://seungah-portfolio.vercel.app"}],["$","meta","3",{"name":"author","content":"SeungAh Hong"}],["$","meta","4",{"name":"keywords","content":"typescript"}],["$","meta","5",{"name":"creator","content":"홍승아"}],["$","meta","6",{"name":"publisher","content":"홍승아"}],["$","meta","7",{"name":"googlebot","content":"max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","link","8",{"rel":"canonical","href":"https://seungahhong.github.io/en/posts/2022-01-16-typescript/"}],["$","link","9",{"rel":"alternate","hrefLang":"ko","href":"https://seungahhong.github.io/ko/posts/2022-01-16-typescript/"}],["$","link","10",{"rel":"alternate","hrefLang":"en","href":"https://seungahhong.github.io/en/posts/2022-01-16-typescript/"}],["$","link","11",{"rel":"alternate","hrefLang":"x-default","href":"https://seungahhong.github.io/ko/posts/2022-01-16-typescript/"}],["$","link","12",{"rel":"alternate","type":"application/rss+xml","href":"https://seungahhong.github.io/en/rss.xml"}],["$","meta","13",{"name":"google-site-verification","content":"DafIPWtLpIjdEIuERhMFfutDl2IoaF8b6CQTBYF6qsQ"}],["$","meta","14",{"name":"naver-site-verification","content":"ab246841529a97bcf76ac7ed42d5a5c457a381bc"}],["$","meta","15",{"property":"og:title","content":"typescript"}],["$","meta","16",{"property":"og:description","content":"TypeScript makes code easier to read. - By explicitly annotating types for variables, return values, interfaces, and so on, the code becomes easier to…"}],["$","meta","17",{"property":"og:url","content":"https://seungahhong.github.io/en/posts/2022-01-16-typescript/"}],["$","meta","18",{"property":"og:site_name","content":"SeungAh Hong · Tech Blog"}],["$","meta","19",{"property":"og:locale","content":"en_US"}],["$","meta","20",{"property":"og:image","content":"https://seungahhong.github.io/blog-assets/2022/01/assets/16/thumbnail.jpeg"}],["$","meta","21",{"property":"og:image:alt","content":"typescript"}],["$","meta","22",{"property":"og:locale:alternate","content":"ko_KR"}],["$","meta","23",{"property":"og:type","content":"article"}],["$","meta","24",{"property":"article:published_time","content":"2022-01-16T00:00:00+09:00"}],["$","meta","25",{"property":"article:modified_time","content":"2022-01-16T00:00:00+09:00"}],["$","meta","26",{"property":"article:author","content":"https://seungah-portfolio.vercel.app"}],["$","meta","27",{"property":"article:section","content":"JavaScript & Web"}],["$","meta","28",{"property":"article:tag","content":"typescript"}],["$","meta","29",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","30",{"name":"twitter:title","content":"typescript"}],["$","meta","31",{"name":"twitter:description","content":"TypeScript makes code easier to read. - By explicitly annotating types for variables, return values, interfaces, and so on, the code becomes easier to…"}],["$","meta","32",{"name":"twitter:image","content":"https://seungahhong.github.io/blog-assets/2022/01/assets/16/thumbnail.jpeg"}],["$","link","33",{"rel":"icon","href":"/favicon.svg","type":"image/svg+xml"}],["$","$L1f","34",{}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$9"}},"a":"$@21","u":"$@22","b":"DnbraYgehwNvbYGH1VnyQ"}
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"typescript · SeungAh Hong · Tech Blog"}],["$","meta","1",{"name":"description","content":"TypeScript makes code easier to read. - By explicitly annotating types for variables, return values, interfaces, and so on, the code becomes easier to…"}],["$","link","2",{"rel":"author","href":"https://seungah-portfolio.vercel.app"}],["$","meta","3",{"name":"author","content":"SeungAh Hong"}],["$","meta","4",{"name":"keywords","content":"typescript"}],["$","meta","5",{"name":"creator","content":"홍승아"}],["$","meta","6",{"name":"publisher","content":"홍승아"}],["$","meta","7",{"name":"googlebot","content":"max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","link","8",{"rel":"canonical","href":"https://seungahhong.github.io/en/posts/2022-01-16-typescript/"}],["$","link","9",{"rel":"alternate","hrefLang":"ko","href":"https://seungahhong.github.io/ko/posts/2022-01-16-typescript/"}],["$","link","10",{"rel":"alternate","hrefLang":"en","href":"https://seungahhong.github.io/en/posts/2022-01-16-typescript/"}],["$","link","11",{"rel":"alternate","hrefLang":"x-default","href":"https://seungahhong.github.io/ko/posts/2022-01-16-typescript/"}],["$","link","12",{"rel":"alternate","type":"application/rss+xml","href":"https://seungahhong.github.io/en/rss.xml"}],["$","meta","13",{"name":"google-site-verification","content":"DafIPWtLpIjdEIuERhMFfutDl2IoaF8b6CQTBYF6qsQ"}],["$","meta","14",{"name":"naver-site-verification","content":"ab246841529a97bcf76ac7ed42d5a5c457a381bc"}],["$","meta","15",{"property":"og:title","content":"typescript"}],["$","meta","16",{"property":"og:description","content":"TypeScript makes code easier to read. - By explicitly annotating types for variables, return values, interfaces, and so on, the code becomes easier to…"}],["$","meta","17",{"property":"og:url","content":"https://seungahhong.github.io/en/posts/2022-01-16-typescript/"}],["$","meta","18",{"property":"og:site_name","content":"SeungAh Hong · Tech Blog"}],["$","meta","19",{"property":"og:locale","content":"en_US"}],["$","meta","20",{"property":"og:image","content":"https://seungahhong.github.io/blog-assets/2022/01/assets/16/thumbnail.jpeg"}],["$","meta","21",{"property":"og:image:alt","content":"typescript"}],["$","meta","22",{"property":"og:locale:alternate","content":"ko_KR"}],["$","meta","23",{"property":"og:type","content":"article"}],["$","meta","24",{"property":"article:published_time","content":"2022-01-16T00:00:00+09:00"}],["$","meta","25",{"property":"article:modified_time","content":"2022-01-16T00:00:00+09:00"}],["$","meta","26",{"property":"article:author","content":"https://seungah-portfolio.vercel.app"}],["$","meta","27",{"property":"article:section","content":"JavaScript & Web"}],["$","meta","28",{"property":"article:tag","content":"typescript"}],["$","meta","29",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","30",{"name":"twitter:title","content":"typescript"}],["$","meta","31",{"name":"twitter:description","content":"TypeScript makes code easier to read. - By explicitly annotating types for variables, return values, interfaces, and so on, the code becomes easier to…"}],["$","meta","32",{"name":"twitter:image","content":"https://seungahhong.github.io/blog-assets/2022/01/assets/16/thumbnail.jpeg"}],["$","link","33",{"rel":"icon","href":"/favicon.svg","type":"image/svg+xml"}],["$","$L1f","34",{}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$9"}},"a":"$@21","u":"$@22","b":"7n_DnAlaHX12o6MAYRSFG"}
 24:I[25682,["$4","$e","$f"],"default"]
 25:I[27722,["$4","$e","$f"],"default"]
 26:I[21876,["$4"],"OutletBoundary"]
 12:["$","div",null,{"className":"flex flex-wrap items-center gap-2.5","children":[["$","span",null,{"className":"grid h-[26px] w-[26px] place-items-center rounded-full text-[11px] font-bold text-white","style":{"background":"linear-gradient(135deg, var(--signal), var(--accent))"},"aria-hidden":"true","children":"S"}],["$","span",null,{"className":"text-ink text-[13.5px] font-semibold","children":"SeungAh Hong"}],["$","span",null,{"className":"text-line","aria-hidden":"true","children":"·"}],["$","time",null,{"dateTime":"2022-01-16","className":"meta-mono","children":"01/16/2022"}],["$","span",null,{"className":"text-line","aria-hidden":"true","children":"·"}],["$","span",null,{"className":"meta-mono","children":[5,"min read"]}]]}]
 13:["$","ul",null,{"className":"mt-4 flex flex-wrap gap-1.5","children":[["$","li","typescript",{"children":["$","$L11",null,{"href":"/en/tags?tag=typescript","className":"tag-pill","children":"typescript"}]}]]}]
-23:T13beb,<h2 id="why-should-we-use-typescript">Why should we use TypeScript?<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#why-should-we-use-typescript"><span class="icon icon-link"></span></a></h2>
+23:T13ca1,<h2 id="why-should-we-use-typescript">Why should we use TypeScript?<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#why-should-we-use-typescript"><span class="icon icon-link"></span></a></h2>
 <p><strong>TypeScript makes code easier to read.</strong></p>
 <ul>
 <li>By explicitly annotating types for variables, return values, interfaces, and so on, the code becomes easier to understand.
@@ -207,7 +207,7 @@ a:[["children",{"s":{"n":"slug","t":"d","k":"2022-01-16-typescript","s":[]},"h":
 </ul>
 </li>
 </ul>
-<pre><code>const Greetings: React.FC&#x3C;GreetingsProps> = ({ name, mark = '!' }) => (
+<pre tabindex="0"><code>const Greetings: React.FC&#x3C;GreetingsProps> = ({ name, mark = '!' }) => (
   &#x3C;div>
     Hello, {name} {mark}
   &#x3C;/div>
@@ -231,7 +231,7 @@ a:[["children",{"s":{"n":"slug","t":"d","k":"2022-01-16-typescript","s":[]},"h":
 </ul>
 </li>
 </ul>
-<pre><code>/* WRONG */
+<pre tabindex="0"><code>/* WRONG */
 function reverse(s: String): String;
 
 /* OK */
@@ -251,7 +251,7 @@ function reverse(s: string): string;
 </ul>
 </li>
 </ul>
-<pre><code>/* WRONG */
+<pre tabindex="0"><code>/* WRONG */
 function fn(x: () => any) {
   x();
 }
@@ -281,7 +281,7 @@ function fn(x: () => void) {
 </ul>
 </li>
 </ul>
-<pre><code>/* WRONG */
+<pre tabindex="0"><code>/* WRONG */
 declare function fn(x: unknown): unknown;
 declare function fn(x: HTMLElement): number;
 declare function fn(x: HTMLDivElement): string;
@@ -308,7 +308,7 @@ var x = fn(myElem); // x: string, :)
 </ul>
 </li>
 </ul>
-<pre><code>/* WRONG */
+<pre tabindex="0"><code>/* WRONG */
 interface Example {
   diff(one: string): number;
   diff(one: string, two: string): number;
@@ -334,7 +334,7 @@ interface Example {
 </ul>
 </li>
 </ul>
-<pre><code>/* WRONG */
+<pre tabindex="0"><code>/* WRONG */
 interface Moment {
   utcOffset(): number;
   utcOffset(b: number): Moment;
@@ -448,7 +448,7 @@ Extension</p>
 <span data-line=""><span style="--shiki-light:#0E1116;--shiki-dark:#F0F3F6">deathsList.innerHTML </span><span style="--shiki-light:#A0111F;--shiki-dark:#FF9492">=</span><span style="--shiki-light:#023B95;--shiki-dark:#91CBFF"> null</span><span style="--shiki-light:#0E1116;--shiki-dark:#F0F3F6">;</span></span></code></pre></figure>
 <h2 id="utility-type">utility type<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#utility-type"><span class="icon icon-link"></span></a></h2>
 <h3 id="partial">Partial<t></t><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#partial"><span class="icon icon-link"></span></a></h3>
-<pre><code>Lets you define a type that satisfies a subset of a specific type.
+<pre tabindex="0"><code>Lets you define a type that satisfies a subset of a specific type.
 
 ```tsx
 interface Address {
@@ -463,7 +463,7 @@ const all: MyEmail = { email: 'gmm117@naver.com', address: 'seoul' }; // allowed
 ```
 </code></pre>
 <h3 id="excludet-u">Exclude&#x3C;T, U><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#excludet-u"><span class="icon icon-link"></span></a></h3>
-<pre><code>Constructs a type by excluding from T the intersecting properties that are assignable to U.
+<pre tabindex="0"><code>Constructs a type by excluding from T the intersecting properties that are assignable to U.
 ```tsx
 type T0 = Exclude&#x3C;'a' | 'b' | 'c', 'a'>; // "b" | "c"
 type T1 = Exclude&#x3C;'a' | 'b' | 'c', 'a' | 'b'>; // "c"
@@ -471,21 +471,21 @@ type T2 = Exclude&#x3C;string | number | (() => void), Function>; // string | nu
 ```
 </code></pre>
 <h3 id="extractt-u">Extract&#x3C;T, U><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#extractt-u"><span class="icon icon-link"></span></a></h3>
-<pre><code>Constructs a type by extracting from T the intersecting properties that are assignable to U.
+<pre tabindex="0"><code>Constructs a type by extracting from T the intersecting properties that are assignable to U.
 ```tsx
 type T0 = Extract&#x3C;'a' | 'b' | 'c', 'a' | 'f'>; // "a"
 type T1 = Extract&#x3C;string | number | (() => void), Function>; // () => void
 ```
 </code></pre>
 <h3 id="nonnullable">NonNullable<t></t><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#nonnullable"><span class="icon icon-link"></span></a></h3>
-<pre><code>Constructs a type by excluding null and undefined from T.
+<pre tabindex="0"><code>Constructs a type by excluding null and undefined from T.
 ```tsx
 type T0 = NonNullable&#x3C;string | number | undefined>; // string | number
 type T1 = NonNullable&#x3C;string[] | null | undefined>; // string[]
 ```
 </code></pre>
 <h3 id="readonly">Readonly<t></t><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#readonly"><span class="icon icon-link"></span></a></h3>
-<pre><code>Constructs a type with all properties of T set to readonly, meaning the properties of the resulting type cannot be reassigned.
+<pre tabindex="0"><code>Constructs a type with all properties of T set to readonly, meaning the properties of the resulting type cannot be reassigned.
 
 ```tsx
 interface Todo {
@@ -500,7 +500,7 @@ todo.title = 'Hello'; // error: cannot reassign a read-only property
 ```
 </code></pre>
 <h3 id="pick">Pick<t></t><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#pick"><span class="icon icon-link"></span></a></h3>
-<pre><code>Defines a type by selecting a few properties from a specific type
+<pre tabindex="0"><code>Defines a type by selecting a few properties from a specific type
 
 ```tsx
 interface Address {
@@ -513,7 +513,7 @@ type MyEmail = Pick&#x3C;Address, 'email'>;
 ```
 </code></pre>
 <h3 id="omit">Omit<t></t><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#omit"><span class="icon icon-link"></span></a></h3>
-<pre><code>Defines a type with certain properties removed (the opposite of pick)
+<pre tabindex="0"><code>Defines a type with certain properties removed (the opposite of pick)
 
 ```tsx
 interface Address {
@@ -526,7 +526,7 @@ type MyEmail = Omit&#x3C;Address, 'address'>;
 ```
 </code></pre>
 <h3 id="returntype">ReturnType<t></t><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#returntype"><span class="icon icon-link"></span></a></h3>
-<pre><code>Constructs a type consisting of the return type of function T.
+<pre tabindex="0"><code>Constructs a type consisting of the return type of function T.
 ```tsx
 declare function f1(): { a: number; b: string };
 type T0 = ReturnType&#x3C;() => string>; // string

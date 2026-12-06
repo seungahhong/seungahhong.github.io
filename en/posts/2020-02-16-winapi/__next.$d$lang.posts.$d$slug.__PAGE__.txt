@@ -19,13 +19,13 @@ d:T5ec,{"@context":"https://schema.org","@type":"BlogPosting","headline":"Window
 a:[["children",{"s":{"n":"slug","t":"d","k":"2020-02-16-winapi","s":[]},"h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
 2:[["children",{"s":"posts","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
 1:[["children",{"s":{"n":"lang","t":"d","k":"en","s":["about","blog"]},"h":32,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Windows API · SeungAh Hong · Tech Blog"}],["$","meta","1",{"name":"description","content":"- Advantages of Windows 1. A graphics-based operating system - The screen is handled in pixels, the smallest unit of digital representation, rather than in…"}],["$","link","2",{"rel":"author","href":"https://seungah-portfolio.vercel.app"}],["$","meta","3",{"name":"author","content":"SeungAh Hong"}],["$","meta","4",{"name":"keywords","content":"windows"}],["$","meta","5",{"name":"creator","content":"홍승아"}],["$","meta","6",{"name":"publisher","content":"홍승아"}],["$","meta","7",{"name":"googlebot","content":"max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","link","8",{"rel":"canonical","href":"https://seungahhong.github.io/en/posts/2020-02-16-winapi/"}],["$","link","9",{"rel":"alternate","hrefLang":"ko","href":"https://seungahhong.github.io/ko/posts/2020-02-16-winapi/"}],["$","link","10",{"rel":"alternate","hrefLang":"en","href":"https://seungahhong.github.io/en/posts/2020-02-16-winapi/"}],["$","link","11",{"rel":"alternate","hrefLang":"x-default","href":"https://seungahhong.github.io/ko/posts/2020-02-16-winapi/"}],["$","link","12",{"rel":"alternate","type":"application/rss+xml","href":"https://seungahhong.github.io/en/rss.xml"}],["$","meta","13",{"name":"google-site-verification","content":"DafIPWtLpIjdEIuERhMFfutDl2IoaF8b6CQTBYF6qsQ"}],["$","meta","14",{"name":"naver-site-verification","content":"ab246841529a97bcf76ac7ed42d5a5c457a381bc"}],["$","meta","15",{"property":"og:title","content":"Windows API"}],["$","meta","16",{"property":"og:description","content":"- Advantages of Windows 1. A graphics-based operating system - The screen is handled in pixels, the smallest unit of digital representation, rather than in…"}],["$","meta","17",{"property":"og:url","content":"https://seungahhong.github.io/en/posts/2020-02-16-winapi/"}],["$","meta","18",{"property":"og:site_name","content":"SeungAh Hong · Tech Blog"}],["$","meta","19",{"property":"og:locale","content":"en_US"}],["$","meta","20",{"property":"og:image","content":"https://seungahhong.github.io/blog-assets/2020/02/images/16/thumbnail.png"}],["$","meta","21",{"property":"og:image:alt","content":"Windows API"}],["$","meta","22",{"property":"og:locale:alternate","content":"ko_KR"}],["$","meta","23",{"property":"og:type","content":"article"}],["$","meta","24",{"property":"article:published_time","content":"2020-02-16T00:00:00+09:00"}],["$","meta","25",{"property":"article:modified_time","content":"2020-02-16T00:00:00+09:00"}],["$","meta","26",{"property":"article:author","content":"https://seungah-portfolio.vercel.app"}],["$","meta","27",{"property":"article:section","content":"CS & Systems"}],["$","meta","28",{"property":"article:tag","content":"windows"}],["$","meta","29",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","30",{"name":"twitter:title","content":"Windows API"}],["$","meta","31",{"name":"twitter:description","content":"- Advantages of Windows 1. A graphics-based operating system - The screen is handled in pixels, the smallest unit of digital representation, rather than in…"}],["$","meta","32",{"name":"twitter:image","content":"https://seungahhong.github.io/blog-assets/2020/02/images/16/thumbnail.png"}],["$","link","33",{"rel":"icon","href":"/favicon.svg","type":"image/svg+xml"}],["$","$L1f","34",{}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$9"}},"a":"$@21","u":"$@22","b":"DnbraYgehwNvbYGH1VnyQ"}
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Windows API · SeungAh Hong · Tech Blog"}],["$","meta","1",{"name":"description","content":"- Advantages of Windows 1. A graphics-based operating system - The screen is handled in pixels, the smallest unit of digital representation, rather than in…"}],["$","link","2",{"rel":"author","href":"https://seungah-portfolio.vercel.app"}],["$","meta","3",{"name":"author","content":"SeungAh Hong"}],["$","meta","4",{"name":"keywords","content":"windows"}],["$","meta","5",{"name":"creator","content":"홍승아"}],["$","meta","6",{"name":"publisher","content":"홍승아"}],["$","meta","7",{"name":"googlebot","content":"max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","link","8",{"rel":"canonical","href":"https://seungahhong.github.io/en/posts/2020-02-16-winapi/"}],["$","link","9",{"rel":"alternate","hrefLang":"ko","href":"https://seungahhong.github.io/ko/posts/2020-02-16-winapi/"}],["$","link","10",{"rel":"alternate","hrefLang":"en","href":"https://seungahhong.github.io/en/posts/2020-02-16-winapi/"}],["$","link","11",{"rel":"alternate","hrefLang":"x-default","href":"https://seungahhong.github.io/ko/posts/2020-02-16-winapi/"}],["$","link","12",{"rel":"alternate","type":"application/rss+xml","href":"https://seungahhong.github.io/en/rss.xml"}],["$","meta","13",{"name":"google-site-verification","content":"DafIPWtLpIjdEIuERhMFfutDl2IoaF8b6CQTBYF6qsQ"}],["$","meta","14",{"name":"naver-site-verification","content":"ab246841529a97bcf76ac7ed42d5a5c457a381bc"}],["$","meta","15",{"property":"og:title","content":"Windows API"}],["$","meta","16",{"property":"og:description","content":"- Advantages of Windows 1. A graphics-based operating system - The screen is handled in pixels, the smallest unit of digital representation, rather than in…"}],["$","meta","17",{"property":"og:url","content":"https://seungahhong.github.io/en/posts/2020-02-16-winapi/"}],["$","meta","18",{"property":"og:site_name","content":"SeungAh Hong · Tech Blog"}],["$","meta","19",{"property":"og:locale","content":"en_US"}],["$","meta","20",{"property":"og:image","content":"https://seungahhong.github.io/blog-assets/2020/02/images/16/thumbnail.png"}],["$","meta","21",{"property":"og:image:alt","content":"Windows API"}],["$","meta","22",{"property":"og:locale:alternate","content":"ko_KR"}],["$","meta","23",{"property":"og:type","content":"article"}],["$","meta","24",{"property":"article:published_time","content":"2020-02-16T00:00:00+09:00"}],["$","meta","25",{"property":"article:modified_time","content":"2020-02-16T00:00:00+09:00"}],["$","meta","26",{"property":"article:author","content":"https://seungah-portfolio.vercel.app"}],["$","meta","27",{"property":"article:section","content":"CS & Systems"}],["$","meta","28",{"property":"article:tag","content":"windows"}],["$","meta","29",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","30",{"name":"twitter:title","content":"Windows API"}],["$","meta","31",{"name":"twitter:description","content":"- Advantages of Windows 1. A graphics-based operating system - The screen is handled in pixels, the smallest unit of digital representation, rather than in…"}],["$","meta","32",{"name":"twitter:image","content":"https://seungahhong.github.io/blog-assets/2020/02/images/16/thumbnail.png"}],["$","link","33",{"rel":"icon","href":"/favicon.svg","type":"image/svg+xml"}],["$","$L1f","34",{}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$9"}},"a":"$@21","u":"$@22","b":"7n_DnAlaHX12o6MAYRSFG"}
 24:I[25682,["$4","$e","$f"],"default"]
 25:I[27722,["$4","$e","$f"],"default"]
 26:I[21876,["$4"],"OutletBoundary"]
 12:["$","div",null,{"className":"flex flex-wrap items-center gap-2.5","children":[["$","span",null,{"className":"grid h-[26px] w-[26px] place-items-center rounded-full text-[11px] font-bold text-white","style":{"background":"linear-gradient(135deg, var(--signal), var(--accent))"},"aria-hidden":"true","children":"S"}],["$","span",null,{"className":"text-ink text-[13.5px] font-semibold","children":"SeungAh Hong"}],["$","span",null,{"className":"text-line","aria-hidden":"true","children":"·"}],["$","time",null,{"dateTime":"2020-02-16","className":"meta-mono","children":"02/16/2020"}],["$","span",null,{"className":"text-line","aria-hidden":"true","children":"·"}],["$","span",null,{"className":"meta-mono","children":[82,"min read"]}]]}]
 13:["$","ul",null,{"className":"mt-4 flex flex-wrap gap-1.5","children":[["$","li","windows",{"children":["$","$L11",null,{"href":"/en/tags?tag=windows","className":"tag-pill","children":"windows"}]}]]}]
-23:T25c5c,<h2 id="windows-programming">windows programming<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#windows-programming"><span class="icon icon-link"></span></a></h2>
+23:T25fdd,<h2 id="windows-programming">windows programming<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#windows-programming"><span class="icon icon-link"></span></a></h2>
 <ul>
 <li>
 <p>Advantages of Windows</p>
@@ -278,7 +278,7 @@ return(DefWindowProc(hWnd,iMessage,wParam,lParam));
 TranslateMessage(&#x26;msg);
 DispatchMessage(&#x26;msg);
 }</p>
-<pre><code>- Message handler : handles the program's response when a message occurs, and exists separately from the WinMain function under the name WndProc.
+<pre tabindex="0"><code>- Message handler : handles the program's response when a message occurs, and exists separately from the WinMain function under the name WndProc.
 
 - WndProc is not called by WinMain but by Windows.
 
@@ -424,7 +424,7 @@ LPCSTR lpszClassName;
 <li>The difference between a window and a window class</li>
 </ul>
 <p>e.g.) The push-button window's common window class and the associated window procedure exist inside Windows.</p>
-<pre><code>    The definition of common behavior : the window procedure / characteristics such as the string and changing the screen position are set as part of the window definition.
+<pre tabindex="0"><code>    The definition of common behavior : the window procedure / characteristics such as the string and changing the screen position are set as part of the window definition.
 </code></pre>
 <figure data-rehype-pretty-code-figure=""><pre tabindex="0" data-language="c++" data-theme="github-light-high-contrast github-dark-high-contrast"><code data-language="c++" data-theme="github-light-high-contrast github-dark-high-contrast" style="display: grid;"><span data-line=""><span style="--shiki-light:#0E1116;--shiki-dark:#F0F3F6">hwnd </span><span style="--shiki-light:#A0111F;--shiki-dark:#FF9492">=</span><span style="--shiki-light:#622CBC;--shiki-dark:#DBB7FF"> CreateWindow</span><span style="--shiki-light:#0E1116;--shiki-dark:#F0F3F6">(szAppName,</span><span style="--shiki-light:#66707B;--shiki-dark:#BDC4CC"> //the string specifying the class of the window to create</span></span>
 <span data-line=""><span style="--shiki-light:#622CBC;--shiki-dark:#DBB7FF">  TEXT</span><span style="--shiki-light:#0E1116;--shiki-dark:#F0F3F6">(</span><span style="--shiki-light:#032563;--shiki-dark:#ADDCFF">"The Hello Program"</span><span style="--shiki-light:#0E1116;--shiki-dark:#F0F3F6">),</span></span>
@@ -462,7 +462,7 @@ LPCSTR lpszClassName;
 </li>
 <li>
 <p>The difference : UpdateWindow sends the message directly to the window procedure without storing it in the message queue, so the window is drawn on screen quickly.</p>
-<pre><code>        In the past, computers were slow, so with ShowWindow alone there was a problem of slow rendering, which is why UpdateWindow was used;
+<pre tabindex="0"><code>        In the past, computers were slow, so with ShowWindow alone there was a problem of slow rendering, which is why UpdateWindow was used;
 
         today, computers are fast enough that it no longer matters much whether you use it.
 </code></pre>
@@ -488,7 +488,7 @@ LPCSTR lpszClassName;
 <ol start="2">
 <li>
 <p>GetMessage(&#x26;msg, NULL, 0, 0) : returns a nonzero value if the message field is not WM_QUIT. If it is, it returns 0 to stop message</p>
-<pre><code>                                            reception.
+<pre tabindex="0"><code>                                            reception.
 </code></pre>
 </li>
 </ol>
@@ -573,7 +573,7 @@ LPCSTR lpszClassName;
 </li>
 </ul>
 <p>e.g.) hdc = BeginPaint(hwnd, &#x26;ps);</p>
-<pre><code>  EndPaint(hwnd, &#x26;ps);
+<pre tabindex="0"><code>  EndPaint(hwnd, &#x26;ps);
 </code></pre>
 <ul>
 <li>
@@ -614,12 +614,12 @@ LPCSTR lpszClassName;
 <ol>
 <li>
 <p>WM_SYSCOMMAND : the window user (also called the System menu or Control menu) receives this message when a command is selected from the window menu, or</p>
-<pre><code>                            when the maximize button, minimize button, restore button, or close button is selected -when SC_CLOSE is passed in the parameter
+<pre tabindex="0"><code>                            when the maximize button, minimize button, restore button, or close button is selected -when SC_CLOSE is passed in the parameter
 </code></pre>
 </li>
 <li>
 <p>WM_CLOSE : the message is delivered before the window is closed. Since the window has not yet been destroyed, you can intercept the destruction of the window</p>
-<pre><code>                 in the middle. -calls DestroyWindow() (window procedure : calls WM_DESTROY)
+<pre tabindex="0"><code>                 in the middle. -calls DestroyWindow() (window procedure : calls WM_DESTROY)
 </code></pre>
 </li>
 <li>
@@ -707,7 +707,7 @@ LPCSTR lpszClassName;
 </li>
 </ul>
 <p>case WM_PAINT:</p>
-<pre><code> BeginPaint(hwnd, &#x26;ps);
+<pre tabindex="0"><code> BeginPaint(hwnd, &#x26;ps);
 
  EndPaint(hwnd, &#x26;ps);
 
@@ -741,7 +741,7 @@ LPCSTR lpszClassName;
 <li>
 <p>Difference between GetDC() and GetWindowDC()</p>
 <p>● GetDC() returns a device context that can output to the window's client area / GetWindowDC() returns a</p>
-<pre><code>                device context handle that can output to the entire window - can output to the window title bar
+<pre tabindex="0"><code>                device context handle that can output to the entire window - can output to the window title bar
 </code></pre>
 </li>
 </ul>
@@ -751,7 +751,7 @@ LPCSTR lpszClassName;
 <ol>
 <li>
 <p>BeginPaint, EndPaint are used when processing a WM_Paint message. / GetDC, ReleaseDC are for processing other than WM_Paint messages,</p>
-<pre><code>                                                                                       for drawing a portion of the client area
+<pre tabindex="0"><code>                                                                                       for drawing a portion of the client area
 </code></pre>
 </li>
 <li>
@@ -760,7 +760,7 @@ LPCSTR lpszClassName;
 </li>
 <li>
 <p>Calling BeginPaint, EndPaint validates the invalid region / GetDC, ReleaseDC do not validate the invalid region;</p>
-<pre><code>                                                                        to do so you call ValidateRect(hwnd, NULL) to validate the entire region
+<pre tabindex="0"><code>                                                                        to do so you call ValidateRect(hwnd, NULL) to validate the entire region
 </code></pre>
 </li>
 <li>
@@ -780,7 +780,7 @@ LPCSTR lpszClassName;
 </li>
 <li>
 <p>2nd~3rd are the coordinates where the string will be output, 4th is the string, 5th is the length of the string -the TextOut function does not use a null-terminated string.</p>
-<pre><code>                                                                                              Using ASCII control characters (\n, \0, etc.) outputs a box or filled block shape
+<pre tabindex="0"><code>                                                                                              Using ASCII control characters (\n, \0, etc.) outputs a box or filled block shape
 </code></pre>
 </li>
 </ol>
@@ -932,7 +932,7 @@ int y = GetSystemMetrics(SM_CYSCREEN); Height of screen</p>
 <li>
 <p>GetDeviceCaps : used to obtain information about a physical display device (video display, printer, etc.).</p>
 <p>GetDeviceCap(hdc, iIndex) - if hdc is a screen device context handle, the information is the same as GetSystemMetrics</p>
-<pre><code>iIndex - specified in the WINGDI.H file
+<pre tabindex="0"><code>iIndex - specified in the WINGDI.H file
 </code></pre>
 <ol>
 <li>
@@ -1145,7 +1145,7 @@ int y = GetSystemMetrics(SM_CYSCREEN); Height of screen</p>
 <ul>
 <li>
 <p>Windows defines six built-in brushes (WHITE_BRUSH, BLACK_BRUSH, NULL_BRUSH, LTGRAY_BRUSH, DKGRAY_BRUSH,</p>
-<pre><code>                                                       GRAY_BRUSH)
+<pre tabindex="0"><code>                                                       GRAY_BRUSH)
 </code></pre>
 </li>
 <li>
@@ -1358,7 +1358,7 @@ LONG lbHatch;
 <p>CombineRgn(hDestRgn, hSrcRgn1, hSrcRgn2, iCombine)</p>
 <p>Combines the two regions hSrcRgn1 and hSrcRgn2 into a new region hDestRgn. iCombine specifies the combination method.</p>
 <p>The return value is one of four (NULLREGION : empty / SIMPLEREGION : a region composed of a single rectangle</p>
-<pre><code>                            / COMPLEXREGION : a region composed of multiple rectangles or curves / ERROR : an error occurred)
+<pre tabindex="0"><code>                            / COMPLEXREGION : a region composed of multiple rectangles or curves / ERROR : an error occurred)
 </code></pre>
 </li>
 </ul>
@@ -1407,7 +1407,7 @@ LONG lbHatch;
 </li>
 <li>
 <p>WM_SYSKEYDOWN, WM_SYSKEYUP : keyboard messages pressed together with the Alt key, used when the system uses them for internal purposes</p>
-<pre><code>                                                    When you process these messages, you must always send them to DefWindowProc.
+<pre tabindex="0"><code>                                                    When you process these messages, you must always send them to DefWindowProc.
 </code></pre>
 </li>
 <li>
@@ -1485,7 +1485,7 @@ LONG lbHatch;
 <ol>
 <li>
 <p>Character message via GetMessage - TranslateMessage : key-press messages (WM_KEYDOWN, WM_SYSKEYDOWN),</p>
-<pre><code>                                                                   Shift key (Shift, Ctrl, Alt), toggle keys (Caps Lock, Num Lock, Scroll Lock)
+<pre tabindex="0"><code>                                                                   Shift key (Shift, Ctrl, Alt), toggle keys (Caps Lock, Num Lock, Scroll Lock)
 </code></pre>
 <p>=Puts WM_CHAR (a character message) into the message queue</p>
 </li>
@@ -1840,7 +1840,7 @@ WORD wMilliseconds;
 </li>
 </ul>
 <p>CreateWindow { TEXT("button), //class name</p>
-<pre><code>         TEXT("PUSHBUTTON);               // window text
+<pre tabindex="0"><code>         TEXT("PUSHBUTTON);               // window text
 
                    WS_CHILD|WM_VISIBLE             // window style
 
@@ -1892,7 +1892,7 @@ WORD wMilliseconds;
 <li>
 <p>Control ID</p>
 <p>-Since a control's ID is used to distinguish between controls, it only needs to be unique among controls under a single parent.</p>
-<pre><code> It is managed as an internal resource.
+<pre tabindex="0"><code> It is managed as an internal resource.
 </code></pre>
 </li>
 </ol>
@@ -2013,22 +2013,22 @@ WORD wMilliseconds;
 <li>When moving focus from the parent window to a child window</li>
 </ol>
 <p>case WM_KILLFOCUS : ( on KILLFOCUS in the parent -wParam contains the handle of the child window that gained the input focus</p>
-<pre><code>for( i=0; i&#x3C; NUM; i++)
+<pre tabindex="0"><code>for( i=0; i&#x3C; NUM; i++)
 </code></pre>
 <p>{</p>
-<pre><code>    if(hwndChild[i] == (HWND)wParam)
+<pre tabindex="0"><code>    if(hwndChild[i] == (HWND)wParam)
 
     {
 </code></pre>
 <p>SetFocus(hwnd)</p>
 <p>break;</p>
-<pre><code>    }
+<pre tabindex="0"><code>    }
 </code></pre>
 <p>}</p>
 <ol start="2">
 <li>
 <p>When moving focus from a child window to the parent window</p>
-<pre><code>  case WM_KILLFOCUS:
+<pre tabindex="0"><code>  case WM_KILLFOCUS:
 
   if(hwnd == GetParent((HWND)wParam)
 
@@ -2083,7 +2083,7 @@ WORD wMilliseconds;
 </li>
 </ul>
 <p>LRESULT CALLBACK WinProc(HWND hwnd, UINT msg, WPARAM wParam, LPARAM lParam) {</p>
-<pre><code>switch (msg) {
+<pre tabindex="0"><code>switch (msg) {
     case WM_CTLCOLORSTATIC: {
         if ((HWND)lParam == filterNameOff) {
         static HBRUSH hBrushColor;
@@ -2195,7 +2195,7 @@ WORD wMilliseconds;
 <li>Edit class styles</li>
 </ol>
 <p>hwndEdit = CreateWindow(TEXT("edit"), NULL, WS_CHILD|WS_VISIBLE|WS_HSCROLL|WS_VSCROLL|</p>
-<pre><code>                                    WS_BORDER|ES_LEFT|ES_MULTILINE|ES_AUTOHSCROLL|ES_AUTOVSCROLL,
+<pre tabindex="0"><code>                                    WS_BORDER|ES_LEFT|ES_MULTILINE|ES_AUTOHSCROLL|ES_AUTOVSCROLL,
 
                                     0, 0, 0, 0, hwnd, (HMENU) 1, ((LPCTREAESTRUCT)lParam)->hInstance, NULL);
 </code></pre>
@@ -2257,7 +2257,7 @@ WS_CHILD | WS_VISIBLE | WS_BORDER| WS_VSCROLL | LBS_NOTIFY,
 10, 20, 200, 300,
 hwnd, (HMENU) 2,
 (HINSTANCE) GetWindowLong (hwnd, GWL_HINSTANCE), NULL) ;</p>
-<pre><code>1) LBS_NOTIFY : the list box does not send notification messages no matter what happens, so you must add this when you want to use notification messages.
+<pre tabindex="0"><code>1) LBS_NOTIFY : the list box does not send notification messages no matter what happens, so you must add this when you want to use notification messages.
 
                         Reason it was used - it was used to make things a bit faster back when computers were slow (received via WM_COMMAND)
 
@@ -2291,7 +2291,7 @@ hwnd, (HMENU) 2,
 <li>
 <p>SendMessage(hwndList, LB_ADDSTRING, 0, (LPARAM)szString);</p>
 <p>=The 4th argument is a pointer to a null-terminated string</p>
-<pre><code>  When using LBS_SORT, set the 3rd argument to 0; otherwise you must specify the index value.
+<pre tabindex="0"><code>  When using LBS_SORT, set the 3rd argument to 0; otherwise you must specify the index value.
 </code></pre>
 </li>
 </ul>
@@ -2315,7 +2315,7 @@ hwnd, (HMENU) 2,
 </li>
 </ul>
 <p>=The list box window procedure refreshes the screen when items are added or removed. If there are many strings to add or remove,</p>
-<pre><code> you can temporarily disable the refresh behavior by turning off the control's redraw flag and then turn it back on afterward.
+<pre tabindex="0"><code> you can temporarily disable the refresh behavior by turning off the control's redraw flag and then turn it back on afterward.
 
  Also, if you add the LBS_NOREDRAW style, you can start with the screen refresh flag turned off.
 </code></pre>
@@ -2424,7 +2424,7 @@ hwnd, (HMENU) 2,
 <li>
 <p>Resource.h : uses the Defined values specified in the RC file, and the Resource.h file assigns an ID value to that resource.</p>
 <p>e.g.) *.rc : MENUITEM "&#x26;New", ID_MENUITEM40020</p>
-<pre><code>  Resource.h  : #define ID_MENUITEM40020                40020
+<pre tabindex="0"><code>  Resource.h  : #define ID_MENUITEM40020                40020
 </code></pre>
 </li>
 </ol>
@@ -2446,7 +2446,7 @@ hwnd, (HMENU) 2,
 </li>
 </ul>
 <p>-*.rc : IDI_ICON&#x3C;IDICON DISCARDABLE "icondemo.ico"<filename></filename></p>
-<pre><code>  *.h :  #define IDI_ICON                        101
+<pre tabindex="0"><code>  *.h :  #define IDI_ICON                        101
 </code></pre>
 <ul>
 <li>
@@ -2469,7 +2469,7 @@ hwnd, (HMENU) 2,
 </li>
 </ul>
 <p>● LoadIcon(NULL, IDI_APPLICATION) - since hInstance is NULL, this tells Windows it is a predefined icon.</p>
-<pre><code>                                                      IDI_APPLICATION is predefined in WINUSER.H.
+<pre tabindex="0"><code>                                                      IDI_APPLICATION is predefined in WINUSER.H.
 
                                                       #define IDI_APPLICAION MAKEINTRESOURCE(32512)
 </code></pre>
@@ -2562,7 +2562,7 @@ hwnd, (HMENU) 2,
 </li>
 </ol>
 <p>● What I learned</p>
-<pre><code>  - HMENU GetMenu(hwnd) - obtains the menu handle
+<pre tabindex="0"><code>  - HMENU GetMenu(hwnd) - obtains the menu handle
 
   - CheckMenuItem(hMenu, menuID, uCheck)
 
@@ -2600,7 +2600,7 @@ hwnd, (HMENU) 2,
 </li>
 <li>
 <p>Properties of a keyboard accelerator - ID : the accelerator's ID, KEY : the key the accelerator uses, Modifiers : the combination key pressed together with Key</p>
-<pre><code>                             Type : ASCII code, virtual key code
+<pre tabindex="0"><code>                             Type : ASCII code, virtual key code
 </code></pre>
 </li>
 <li>
@@ -2741,7 +2741,7 @@ return(DefWindowProc(hWnd,iMessage,wParam,lParam));
 </li>
 <li>
 <p>Window : WM_CREATE / Dialog box : WM_INITDIALOG is called &#x3C; initialization ></p>
-<pre><code>                               -Does not process WM_PAINT, WM_DESTROY messages.
+<pre tabindex="0"><code>                               -Does not process WM_PAINT, WM_DESTROY messages.
 </code></pre>
 </li>
 <li>
@@ -2787,7 +2787,7 @@ return(DefWindowProc(hWnd,iMessage,wParam,lParam));
 </ol>
 <p>int GetDlgCtrlID(HWND hwndCtl)</p>
 <p>id = GetWindowLong(HWND, GWL_ID);</p>
-<pre><code>= Used to obtain the ID value from a window handle.
+<pre tabindex="0"><code>= Used to obtain the ID value from a window handle.
 </code></pre>
 <p>SendDlgItemMessage(HWND, hDlg, int nID, UNIT MSG, WPARAM wParam, LPARAM lPrame)</p>
 <p>=Provides an API that combines the two functions SendMessage(GetDlgItem(hDlg, ID) ~</p>
@@ -2812,7 +2812,7 @@ return(DefWindowProc(hWnd,iMessage,wParam,lParam));
 <li>
 <p>BOOL SetDlgItemInt( HWND hDlg, int nIDDlgItem, UINT uValue, BOOL bSigned );
 =If the fourth argument bSigned is TRUE, it reads a signed integer value; if FALSE, it ignores the sign and always reads it as a positive number</p>
-<pre><code>The third argument assigns whether there was an error to the specified BOOL pointer (pass NULL if error checking is not needed)
+<pre tabindex="0"><code>The third argument assigns whether there was an error to the specified BOOL pointer (pass NULL if error checking is not needed)
 </code></pre>
 </li>
 </ul>
@@ -2880,7 +2880,7 @@ return(DefWindowProc(hWnd,iMessage,wParam,lParam));
 </li>
 </ol>
 <p>e.g.) hDlgModaless = CreateDialog(...);</p>
-<pre><code>   ShowWindow(hDlgModaless, SW_SHOW);
+<pre tabindex="0"><code>   ShowWindow(hDlgModaless, SW_SHOW);
 </code></pre>
 <p>2. Modeless implementation details</p>
 <p>hDlgModaless = CreateDialog(hInstance, lpTemplate, hWndParent, lpDialogFunc);</p>
@@ -2888,7 +2888,7 @@ return(DefWindowProc(hWnd,iMessage,wParam,lParam));
 <p>while(GetMessage(&#x26;msg, NULL, 0, 0)){</p>
 <p>if(!IsWindow(hDlgModaless) || !IsDialogMessage(hDlgModaless, &#x26;msg)) // when using a modeless dialog box</p>
 <p>{</p>
-<pre><code>   if(!TranslateAccelerator(hwnd, hAccel, &#x26;msg)) //when using keyboard accelerators
+<pre tabindex="0"><code>   if(!TranslateAccelerator(hwnd, hAccel, &#x26;msg)) //when using keyboard accelerators
 
    {
 
@@ -3096,7 +3096,7 @@ StartDoc(hPrtdc, &#x26;doc);</p>
 <ul>
 <li>
 <p>int StartPage(HDC hdc)</p>
-<pre><code> StartPage(hPrtdc);
+<pre tabindex="0"><code> StartPage(hPrtdc);
 </code></pre>
 </li>
 </ul>
@@ -3124,7 +3124,7 @@ Rectangle(hPrtdc,0,0,xpage,ypage);</p>
 <p>dpiY = GetDeviceCaps(hPrtdc, LOGPIXELSY); // the number of pixels per inch</p>
 <p>// Because the screen resolution and the printer resolution are high, the calculation below is needed.</p>
 <p>// 1 inch = 72 point = the number of pixels per inch obtained (pixel)</p>
-<pre><code> point = n*1/72*dpiY
+<pre tabindex="0"><code> point = n*1/72*dpiY
 </code></pre>
 <p>MyFont = CreateFont(20*dpiY/72, 0,0,0,FW_NORMAL, FALSE,FALSE,FALSE,HANGEUL_CHARSET,3,2,1,
 VARIABLE_PITCH|FF_ROMAN,TEXT("궁서"));</p>
@@ -3185,7 +3185,7 @@ nFinalPage=pd.nMaxPage;
 <li>Printing from the start page to the end page (must loop with a for statement to print)</li>
 </ol>
 <p>for(nPage = nFirstPage; nPage &#x3C;= nFinalPage; nPage++)</p>
-<pre><code> {
+<pre tabindex="0"><code> {
 
       StartPage()
 
@@ -3243,7 +3243,7 @@ DispatchMessage(&#x26;msg);
 </li>
 <li>
 <p>BOOL EnumPrint(DWORD Flags, LPTSTR Name, DWORD Level, LPBYTE pPrinterEnum, DWORD cbBuf, LPDWORD pcbNeeded,</p>
-<pre><code>                   LPDWORD pcReturnd);
+<pre tabindex="0"><code>                   LPDWORD pcReturnd);
 </code></pre>
 <ol>
 <li>
@@ -3324,7 +3324,7 @@ free(pi4);</p>
 <li>
 <p>Enlargement and reduction possible during bitmap transfer</p>
 <p>BOOL StretchBlt(hdcDest, xOriginDest, YOriginDest, nWidthDest, nHeightDest, hdcSrc, nXOriginSrc, nYOriginSrc, nWidthSrc,</p>
-<pre><code>                   nHeightSrc, dwRop) - raster operations : 256 kinds
+<pre tabindex="0"><code>                   nHeightSrc, dwRop) - raster operations : 256 kinds
 </code></pre>
 <ul>
 <li>
@@ -3421,14 +3421,14 @@ free(pi4);</p>
 <ul>
 <li>
 <p>DDB (Device Dependent Bitmap) : a bitmap that is output according to the device settings (32bit -32bit, monochrome -monochrome)</p>
-<pre><code>                                            Advantage : since the information matches, images are output at high speed
+<pre tabindex="0"><code>                                            Advantage : since the information matches, images are output at high speed
 
                                             Disadvantage : since it depends on the device, it is not output correctly on other devices.
 </code></pre>
 </li>
 <li>
 <p>DIB (Device Independent Bitmap) : a bitmap that is output according to the settings in the header regardless of the device</p>
-<pre><code>                                             Advantage : outputs the same image information on any device with any settings
+<pre tabindex="0"><code>                                             Advantage : outputs the same image information on any device with any settings
 
                                              Disadvantage : bitmap output speed may drop (conversion work is needed if the bitmap configuration differs)
 </code></pre>
@@ -3495,7 +3495,7 @@ BYTE rgbReserved;
 </ol>
 <p>BYTE* pRaster;</p>
 <p>int SetDIBitsToDevice(HDC hdc,int xDest,int yDest,DWORD dwWidth,DWORD dwHeight,int xSrc,int ySrc,UINT uStartScan</p>
-<pre><code>                           UINT cScanLines,CONST VOID *lpvBits,CONST BITMAPINFO *lpbmi,UINT fuColorUse);
+<pre tabindex="0"><code>                           UINT cScanLines,CONST VOID *lpvBits,CONST BITMAPINFO *lpbmi,UINT fuColorUse);
 </code></pre>
 <ul>
 <li>
@@ -3503,7 +3503,7 @@ BYTE rgbReserved;
 </li>
 <li>
 <p>9th argument (cScanLines) : the number of scan lines = the height of the bitmap</p>
-<pre><code>               &#x3C; bitmap >
+<pre tabindex="0"><code>               &#x3C; bitmap >
 </code></pre>
 <p>BITMAPFILEHEADER *fh = NULL;</p>
 <p>fh = (BITMAPFILEHEADER*)malloc(GetFileSize(hFile, NULL));</p>
@@ -3520,7 +3520,7 @@ BYTE rgbReserved;
 </li>
 </ul>
 <p>int StretchDIBits(HDC hdc,int XDest,int YDest,int nDestWidth,int nDestHeight,int XSrc, int YSrc,int nSrcWidth,int nSrcHeight</p>
-<pre><code>                   CONST VOID *lpvBits,CONST BITMAPINFO *lpbmi,UINT iUsage,DWORD dwRop);
+<pre tabindex="0"><code>                   CONST VOID *lpvBits,CONST BITMAPINFO *lpbmi,UINT iUsage,DWORD dwRop);
 </code></pre>
 <ul>
 <li>
@@ -3537,7 +3537,7 @@ BYTE rgbReserved;
 <li>DDB conversion</li>
 </ol>
 <p>HBITMAP CreateBitmap(HDC hdc, CONST BITMAPINFOHEADER *lpbmih, DWORD fdwInit, CONST VOID *lpbInit</p>
-<pre><code>                               CONST BITMAPINFO* lpbmi, UINT fuUsage)'
+<pre tabindex="0"><code>                               CONST BITMAPINFO* lpbmi, UINT fuUsage)'
 </code></pre>
 <p>{</p>
 <p>if(hdc)</p>
@@ -3565,7 +3565,7 @@ BYTE rgbReserved;
 </li>
 <li>
 <p>HBITMAP CreateDIBSection(HDC hdc, CONST BITMAPINFO *pbmi, UINT iUsage, VOID **ppvBits,</p>
-<pre><code>                                    HANDLE hSection, DWORD dwOffset);
+<pre tabindex="0"><code>                                    HANDLE hSection, DWORD dwOffset);
 </code></pre>
 </li>
 </ul>
@@ -3601,7 +3601,7 @@ BYTE rgbReserved;
 </li>
 </ul>
 <p>e.g.) int tabstop[4] = {8,16,24,32}</p>
-<pre><code>  wsprintf(temp, "tabbedTextOut\t를\t이용한\t출력");
+<pre tabindex="0"><code>  wsprintf(temp, "tabbedTextOut\t를\t이용한\t출력");
 
   1) TabbedTextOut(hdc,0,20,temp,strlen(temp),4,tabstop,0);
 
@@ -3614,12 +3614,12 @@ BYTE rgbReserved;
   =Each time a tab key is encountered, it spaces uniformly by the first value of tabstop, that is, 8.
 </code></pre>
 <p>3.  ExtTextOut(hdc, x, y,</p>
-<pre><code>                 fuOptions, - text output options
+<pre tabindex="0"><code>                 fuOptions, - text output options
 
                  &#x26;rect  - the rectangular region
 </code></pre>
 <p>lpString,</p>
-<pre><code>                   cbCount,
+<pre tabindex="0"><code>                   cbCount,
 
                    lpDx ) - a pointer to an array of spacing values between characters (int pDx[]={5,6~~} pDx[i] is the spacing between a character and the character to its right
 
@@ -3634,7 +3634,7 @@ BYTE rgbReserved;
   ● ETO_OPAQUE : a background rectangle to be filled with the current background color
 </code></pre>
 <p>4.  DrawText(hdc, pString, iCount, &#x26;rect, iFormat);</p>
-<pre><code>- Setting iFormat to 0 : Windows interprets the text as a series of lines separated by carriage return characters ('\r') and line feeds ('\n')
+<pre tabindex="0"><code>- Setting iFormat to 0 : Windows interprets the text as a series of lines separated by carriage return characters ('\r') and line feeds ('\n')
 
                                   DT_WORDBREAK : automatically wraps at the right edge of the rectangular region.
 
@@ -3719,7 +3719,7 @@ WCHAR lfFaceName[LF_FACESIZE]; //typeface : the name of the font
 <ol>
 <li>
 <p>BOOL GetTextMetrics(HDC hdc, LPTEXTMETRIC lptm) : used when you want to obtain information about the width or height of individual characters and then space them appropriately.</p>
-<pre><code>                                                                            ( various information about the physical font currently selected into the hdc)
+<pre tabindex="0"><code>                                                                            ( various information about the physical font currently selected into the hdc)
 </code></pre>
 <ul>
 <li>
@@ -3732,7 +3732,7 @@ WCHAR lfFaceName[LF_FACESIZE]; //typeface : the name of the font
 </li>
 <li>
 <p>BOOL GetTextExtentPoint32(HDC hdc, LPCTSTR lpString, int cbString, LPSIZE lpSize) : used to obtain the size of a string.</p>
-<pre><code> - "ijl" and "BMW" are both three characters but their overall widths differ. This is used in that case.
+<pre tabindex="0"><code> - "ijl" and "BMW" are both three characters but their overall widths differ. This is used in that case.
 
  - e.g.) GetTextExtentPoint32(hdc, str, lstrlen(str), &#x26;sz)
 
@@ -3750,7 +3750,7 @@ WCHAR lfFaceName[LF_FACESIZE]; //typeface : the name of the font
 <li>
 <p>int AddFontRsource( LPCTSTR lpszFilename)</p>
 <p>● Installation process</p>
-<pre><code>1. Copy the font file to the Font folder
+<pre tabindex="0"><code>1. Copy the font file to the Font folder
 
 2. Register the font : AddFontResource
 
@@ -3769,7 +3769,7 @@ WCHAR lfFaceName[LF_FACESIZE]; //typeface : the name of the font
 <li>
 <p>BOOL RemoveFontResource(LPCTSTR lpFileName)</p>
 <p>● Process</p>
-<pre><code>Cancel the registered font : RemoveFontResource - broadcast WM_FONTCHANGE - remove the font name from the registry - delete the font file
+<pre tabindex="0"><code>Cancel the registered font : RemoveFontResource - broadcast WM_FONTCHANGE - remove the font name from the registry - delete the font file
 </code></pre>
 </li>
 </ul>
@@ -3782,7 +3782,7 @@ WCHAR lfFaceName[LF_FACESIZE]; //typeface : the name of the font
 <ol>
 <li>
 <p>OSVERSIONINFO</p>
-<pre><code> typedef struct _OSVERSIONINFOW {
+<pre tabindex="0"><code> typedef struct _OSVERSIONINFOW {
 DWORD dwOSVersionInfoSize; //Version Info size
 DWORD dwMajorVersion;        // OS Version 2.1 -2
 DWORD dwMinorVersion;        //OS Version 2.1 -1
@@ -3849,7 +3849,7 @@ WCHAR  szCSDVersion[ 128 ];     // additional information about the OS
 </li>
 </ul>
 <p>e.g.) DWORD Style[] = {5,5,4,4,3,3,2,2,1,1};</p>
-<pre><code> hGeo = ExtCreatePen(PS_USERSTYLE|PS_GEOMETRIC, 1, &#x26;logBrush, 10, Style)
+<pre tabindex="0"><code> hGeo = ExtCreatePen(PS_USERSTYLE|PS_GEOMETRIC, 1, &#x26;logBrush, 10, Style)
 </code></pre>
 </li>
 </ol>
@@ -3924,7 +3924,7 @@ WCHAR  szCSDVersion[ 128 ];     // additional information about the OS
 </ul>
 <p>ccs.hWindowMenu = GetSubMenu(GetMenu(hwnd), WINDOWMENU)
 ccs.idFirstChild = IDM_WINDOWCHILD; // 9 consecutive IDs after the first child item in the menu must be empty.</p>
-<pre><code>                                                          So you must #define them as a range of consecutive values.
+<pre tabindex="0"><code>                                                          So you must #define them as a range of consecutive values.
 </code></pre>
 </li>
 </ul>
@@ -3994,7 +3994,7 @@ LPARAM lParam;</p>
 </li>
 </ul>
 <p>} MDICREATESTRUCT, *LPMDICREATESTRUCT;</p>
-<pre><code> 3) HWND CreateMDIWindow(LPTSTR lpClassName, LPTSTR lpWindowName, DWORD dwStyle, int X, int Y, int nWidth,
+<pre tabindex="0"><code> 3) HWND CreateMDIWindow(LPTSTR lpClassName, LPTSTR lpWindowName, DWORD dwStyle, int X, int Y, int nWidth,
 
      int nHeight, HWND hWndParent, HINSTANCE hInstacne, LPARAM lParam);
 </code></pre>
@@ -4071,7 +4071,7 @@ LPARAM lParam;</p>
 <p>5th argument : specifies thread characteristics (when the CREATE_SUSPENDED flag is specified, the thread is created but does not run - you must call the ResumeThread function)</p>
 <p>6th argument : the thread ID</p>
 <p>2 Thread characteristics</p>
-<pre><code>- Threads within the same process share the address space, global variables, and code.
+<pre tabindex="0"><code>- Threads within the same process share the address space, global variables, and code.
 </code></pre>
 <p>3. Checking thread status</p>
 <ul>
@@ -4140,7 +4140,7 @@ a memory leak occurs; therefore you should avoid using it as much as possible an
 <p>RegisterClass(~)</p>
 <p>DWORD WINAPI ThreadFunc(LPVOID temp)</p>
 <p>{</p>
-<pre><code>  CreateWindow(~);
+<pre tabindex="0"><code>  CreateWindow(~);
 </code></pre>
 <p>while(GetMessage(~))</p>
 <p>{</p>
@@ -4246,17 +4246,17 @@ a memory leak occurs; therefore you should avoid using it as much as possible an
 <ol>
 <li>
 <p>Critical section : a user-mode object, lightweight and fast.</p>
-<pre><code>                   Supports thread synchronization within the same process
+<pre tabindex="0"><code>                   Supports thread synchronization within the same process
 </code></pre>
 </li>
 <li>
 <p>Mutex, semaphore : kernel-mode objects, relatively heavy and slow</p>
-<pre><code>                       Support synchronization between threads of multiple processes
+<pre tabindex="0"><code>                       Support synchronization between threads of multiple processes
 </code></pre>
 </li>
 <li>
 <p>Difference between mutex and semaphore : a mutex allows only one thread to access the critical region</p>
-<pre><code>                                 a semaphore controls the number of threads accessing the critical region
+<pre tabindex="0"><code>                                 a semaphore controls the number of threads accessing the critical region
 </code></pre>
 </li>
 </ol>
@@ -4371,7 +4371,7 @@ TRUE : creates the event and simultaneously puts it in the signaled state.</li>
 <li>
 <p>Order in which DLL files are searched</p>
 <p>=1. The directory containing the client program</p>
-<pre><code> 2. The program's current directory
+<pre tabindex="0"><code> 2. The program's current directory
 
  3. The Windows system directory
 
@@ -4420,7 +4420,7 @@ TRUE : creates the event and simultaneously puts it in the signaled state.</li>
 <p>DllMain function</p>
 <p>BOOL WINAPI DllMain(HINSTANCE hInst, DWORD fdwReason, LPVOID lpRes);</p>
 <p>-The above function is called when the DLL is first loaded into memory and when it is removed.</p>
-<pre><code>fdwReason : the reason the function was called
+<pre tabindex="0"><code>fdwReason : the reason the function was called
 
 1) DLL_PROCESS_ATTACH / DLL_PROCESS_DETACH
 
