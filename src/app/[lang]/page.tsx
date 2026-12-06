@@ -56,12 +56,13 @@ export default async function HomePage({ params }: { params: LangParams }) {
             </Link>
           </div>
           <div className="flex flex-col">
-            {recent.map((post) => (
+            {recent.map((post, index) => (
               <PostCard
                 key={post.slug}
                 post={post}
                 locale={locale}
                 dict={dict}
+                eager={index === 0}
               />
             ))}
           </div>

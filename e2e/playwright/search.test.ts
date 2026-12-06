@@ -32,8 +32,8 @@ async function openWithShortcut(page: Page) {
 
 test.describe('search command palette (surface)', () => {
   test(
-    'AC-3.1 ⌘K로 팔레트가 열린다',
-    { tag: ['@smoke', '@regression', '@e2e-mock'] },
+    '[AC-3.1] ⌘K로 팔레트가 열린다',
+    { tag: ['@smoke', '@regression', '@nightly', '@e2e-mock'] },
     async ({ page }) => {
       await page.goto('/ko/');
       await openWithShortcut(page);
@@ -41,8 +41,8 @@ test.describe('search command palette (surface)', () => {
   );
 
   test(
-    'AC-3.1 검색해서 실제 글로 이동한다',
-    { tag: ['@smoke', '@regression', '@e2e-mock'] },
+    '[AC-3.1] 검색해서 실제 글로 이동한다',
+    { tag: ['@smoke', '@regression', '@nightly', '@e2e-mock'] },
     async ({ page }) => {
       await page.goto('/ko/');
       const dialog = await openWithShortcut(page);
@@ -56,8 +56,8 @@ test.describe('search command palette (surface)', () => {
   );
 
   test(
-    'AC-3.10 헤더 검색 버튼으로도 열리고 Escape로 닫힌다',
-    { tag: ['@regression', '@e2e-mock'] },
+    '[AC-3.10] 헤더 검색 버튼으로도 열리고 Escape로 닫힌다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
     async ({ page }) => {
       await page.goto('/ko/');
       await page
@@ -74,8 +74,8 @@ test.describe('search command palette (surface)', () => {
   );
 
   test(
-    'AC-3.9 매칭이 없으면 결과 없음 문구를 보여준다',
-    { tag: ['@regression', '@e2e-mock'] },
+    '[AC-3.9] 매칭이 없으면 결과 없음 문구를 보여준다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
     async ({ page }) => {
       await page.goto('/ko/');
       const dialog = await openWithShortcut(page);

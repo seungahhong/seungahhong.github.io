@@ -15,8 +15,8 @@ const KNOWN_POST = '/ko/posts/2026-07-05-meta-harness/';
 
 test.describe('post detail', () => {
   test(
-    'AC-2.1 본문과 코드블록이 렌더된다',
-    { tag: ['@smoke', '@regression', '@e2e-mock'] },
+    '[AC-2.1] 본문과 코드블록이 렌더된다',
+    { tag: ['@smoke', '@regression', '@nightly', '@e2e-mock'] },
     async ({ page }) => {
       await page.goto(KNOWN_POST);
       await expect(page.getByRole('heading', { level: 1 })).toContainText(
@@ -28,8 +28,8 @@ test.describe('post detail', () => {
   );
 
   test(
-    'AC-2.1 코드블록에 구문 강조가 적용된다',
-    { tag: ['@regression', '@e2e-mock'] },
+    '[AC-2.1] 코드블록에 구문 강조가 적용된다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
     async ({ page }) => {
       await page.goto(KNOWN_POST);
       // 단색 텍스트가 아니라 토큰별로 색이 갈린 상태여야 한다.
@@ -47,8 +47,8 @@ test.describe('post detail', () => {
   );
 
   test(
-    'AC-2.3 heading에 앵커가 생기고 클릭하면 URL에 반영된다',
-    { tag: ['@regression', '@e2e-mock'] },
+    '[AC-2.3] heading에 앵커가 생기고 클릭하면 URL에 반영된다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
     async ({ page }) => {
       await page.goto(KNOWN_POST);
       const firstTocLink = page.locator('.toc-list a').first();
@@ -61,8 +61,8 @@ test.describe('post detail', () => {
   );
 
   test(
-    'AC-2.4 heading id가 문서 안에서 중복되지 않는다',
-    { tag: ['@regression', '@e2e-mock'] },
+    '[AC-2.4] heading id가 문서 안에서 중복되지 않는다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
     async ({ page }) => {
       // 같은 제목이 두 번 나오면 접미사로 갈라야 앵커가 서로 다른 곳을 가리킨다.
       await page.goto(KNOWN_POST);
@@ -75,8 +75,8 @@ test.describe('post detail', () => {
   );
 
   test(
-    'AC-7.5 AC-7.8 브레드크럼과 이전/다음 글이 있다',
-    { tag: ['@regression', '@e2e-mock'] },
+    '[AC-7.5] AC-7.8 브레드크럼과 이전/다음 글이 있다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
     async ({ page }) => {
       await page.goto(KNOWN_POST);
       await expect(
@@ -89,8 +89,8 @@ test.describe('post detail', () => {
   );
 
   test(
-    'AC-7.8 브레드크럼 마지막 항목에 aria-current=page 가 붙는다',
-    { tag: ['@regression', '@e2e-mock'] },
+    '[AC-7.8] 브레드크럼 마지막 항목에 aria-current=page 가 붙는다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
     async ({ page }) => {
       await page.goto(KNOWN_POST);
       const crumb = page.getByRole('navigation', { name: 'breadcrumb' });
@@ -99,8 +99,8 @@ test.describe('post detail', () => {
   );
 
   test(
-    'AC-7.9 작성자·게시일·예상 읽기 시간이 함께 보인다',
-    { tag: ['@regression', '@e2e-mock'] },
+    '[AC-7.9] 작성자·게시일·예상 읽기 시간이 함께 보인다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
     async ({ page }) => {
       await page.goto(KNOWN_POST);
       await expect(page.locator('main')).toContainText(/\d+분/);
@@ -109,8 +109,8 @@ test.describe('post detail', () => {
   );
 
   test(
-    'AC-7.1 데스크톱에서 목차가 보인다',
-    { tag: ['@regression', '@e2e-mock'] },
+    '[AC-7.1] 데스크톱에서 목차가 보인다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
     async ({ page }) => {
       await page.goto(KNOWN_POST);
       await expect(

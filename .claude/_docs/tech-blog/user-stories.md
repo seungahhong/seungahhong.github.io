@@ -74,6 +74,7 @@
   - Given 언어를 전환한 직후 When 뒤로가기를 누른다 Then 전환 전 언어의 같은 경로로 돌아간다.
   - **(경계 — 관측된 갭)** Given `/ko/tags/?tag=React` When `EN`을 클릭한다 Then `/en/tags/`로 이동하며 `?tag=` 필터가 유지되지 않는다.
   - **(경계 — 관측된 갭)** Given `/ko/posts/{slug}/#어떤섹션` When `EN`을 클릭한다 Then 해시가 유지되지 않고 글 최상단이 표시된다.
+  - Given 로케일을 바꾸는 클라이언트 내비게이션 When 전환이 끝난다 Then `<html lang>`이 새 로케일 값(`ko-KR` 또는 `en`)으로 바뀐다. <sup>2026-12-06 신설(AC-5.7) — 현재 동작 기준.</sup>
 - **INVEST**: I=O / N=O / V=O / E=O / S=O / T=O
 
 ### S6 (covers: R6, NFR6)
@@ -135,10 +136,11 @@
   - **(D4 — HEAD 신규 불변식)** Given `/sitemap.xml` When 모든 `<loc>`을 수집한다 Then 전부 `/`로 끝난다.
   - **(D4 — HEAD 신규 불변식)** Given 사이트맵의 각 URL When 해당 페이지의 canonical `href`를 본다 Then 절대 URL이며 사이트맵의 대응 `<loc>`과 **문자 단위로 동일하다**. <sup>기존의 "canonical이 존재한다" AC만으로는 값이 상대 경로로 되돌아가 사이트맵과 어긋나도 전부 합격한다. `seo.test.ts`가 이 불변식의 게이트다.</sup>
   - Given `/ko/posts/{slug}/`의 HTML When `<head>`를 본다 Then canonical 링크와 `hreflang="ko"`·`"en"`·`"x-default"` 대체 링크가 존재한다.
-  - **(D23)** Given 임의 페이지의 HTML When Open Graph 메타를 본다 Then `og:image`가 로케일별 이미지(`/og/ko.png` 또는 `/og/en.png`, **실측 1200×630**)를 가리키고 `twitter:card`가 `summary_large_image`이며, **해당 이미지 URL이 200으로 응답한다**. <sup>"가리킨다"까지만 요구하면 파일이 삭제돼도 합격한다.</sup>
+  - **(D23)** Given 임의 페이지의 HTML When Open Graph 메타를 본다 Then 섹션 페이지(홈·`/posts`·`/tags`·`/about`)의 `og:image`는 로케일별 이미지(`/og/ko.png` 또는 `/og/en.png`, **실측 1200×630**)를, 글 상세는 글 썸네일(없으면 로케일별 이미지)을 가리키고 `twitter:card`가 `summary_large_image`이며, **모든 `og:image` URL이 200 이미지로 응답한다**. <sup>2026-12-06 정정 — 글 상세의 썸네일 사용이 의도된 구현이다.</sup> <sup>"가리킨다"까지만 요구하면 파일이 삭제돼도 합격한다.</sup>
   - Given 각 화면의 HTML When `application/ld+json` 블록을 수집한다 Then 홈에 `WebSite`·`Blog`, `/posts`와 `/tags`에 `CollectionPage`, `/about`에 `ProfilePage`·`FAQPage`, 글 상세에 `BlogPosting`이 있고, 글 상세·섹션 페이지 모두에 `BreadcrumbList`가 있어 **최상위 `@type` 기준 7종**이 모두 관측된다. <sup>중첩 타입(`Person`·`ItemList`·`ListItem`·`Question`·`Answer`)은 계수에서 제외한다 — 전수로 읽으면 판정이 갈린다.</sup>
   - Given 배포된 사이트 When `/robots.txt`를 연다 Then `User-agent: *`에 대한 `Allow: /`가 있고, AI 크롤러 22종(GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-User, Claude-SearchBot, anthropic-ai, PerplexityBot, Perplexity-User, Google-Extended, Googlebot, Bingbot, Applebot, Applebot-Extended, meta-externalagent, Amazonbot, DuckAssistBot, YouBot, cohere-ai, CCBot, Diffbot, Timpibot)이 명시 허용되며 `Disallow` 규칙은 없다.
   - Given `/robots.txt` When 파일 끝을 본다 Then `Sitemap:` 줄이 사이트의 `/sitemap.xml` 절대 URL을 가리킨다.
+  - Given 배포된 사이트 When `/ko/rss.xml` 또는 `/en/rss.xml`을 연다 Then `application/rss+xml`로 응답하고 그 로케일의 전체 글이 최신순으로 담기며, 지원하지 않는 로케일 경로는 404다. <sup>2026-12-06 신설(AC-10.9) — 현재 동작 기준.</sup>
 - **INVEST**: I=O / N=O / V=O / E=O / **S=X**(covers 2개 + 관심사 다수: sitemap·canonical 불변식 / hreflang / OG / JSON-LD / robots) / T=O
 
 ## D. 채용·협업 접점
@@ -152,6 +154,7 @@
   - Given `/ko/about/` When `링크`(en: `Links`) 섹션을 본다 Then GitHub·Portfolio·LinkedIn·Notion·Email 5개 경로가 표시되고, Email은 `mailto:` 링크이며 나머지는 새 탭으로 열린다.
   - **(D13 치환 값 확정)** Given `/ko/about/` When `자주 묻는 질문` 섹션을 본다 Then 글 편수 자리에 **71**이, 시작 연도 자리에 **2020**이 표시된다. <sup>"실제 값으로 치환"만으로는 판정 불가였다 — 문서 안에 71(한국어 원문)과 142(원문+번역)가 공존하기 때문이다. 이 AC는 71이 정답임을 확정한다.</sup>
   - Given `/en/about/` When 화면을 본다 Then 동일 구성이 영어 라벨(`Intro` / `Skills` / `Links` / `Frequently asked questions`)로 표시된다.
+  - Given 임의 페이지 When 공통 푸터를 본다 Then GitHub·LinkedIn·Notion 아이콘 링크가 이름과 함께 새 탭(opener 없음)으로 열리고, 저작권 연도는 `2020–{올해}`다. <sup>2026-12-06 신설(AC-11.6) — 현재 동작 기준.</sup>
 - **INVEST**: I=O / N=O / V=O / E=O / S=O / T=O
 
 ## E. 접근성·진입 경로
@@ -175,6 +178,7 @@
   - **(JS 비활성 경계)** Given JavaScript가 비활성화된 브라우저 When `/`에 진입한다 Then `<meta http-equiv="refresh" content="0; url=/ko/">`에 의해 `/ko/`로 이동한다.
   - **(폴백 경계)** Given 자동 이동이 동작하지 않는 환경 When `/`의 화면을 본다 Then `/ko/`로 가는 텍스트 링크가 표시되어 수동으로 이동할 수 있다.
   - Given `/`의 HTML When robots 메타를 본다 Then `noindex, nofollow`가 지정되어 있다.
+  - Given Gatsby 시절 글 주소 `/blog/{연}/{월}/{슬러그}/` When 진입한다 Then canonical이 현재 글 주소(`/ko/posts/{슬러그}/`)이고 noindex가 없으며, 현재 글로 자동 이동하고 누를 수 있는 링크가 남는다. 연/월이 글과 맞지 않으면 404다. <sup>2026-12-06 신설(AC-13.5) — 현재 동작 기준.</sup>
 - **INVEST**: I=O / N=O / V=O / E=O / S=O / T=O
 
 ### S14 (covers: R15)

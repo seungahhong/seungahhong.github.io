@@ -21,8 +21,8 @@ const reactChip = (page: import('@playwright/test').Page) =>
 
 test.describe('tag filter', () => {
   test(
-    'AC-4.1 태그 칩을 누르면 URL에 ?tag= 가 남는다',
-    { tag: ['@smoke', '@regression', '@e2e-mock'] },
+    '[AC-4.1] 태그 칩을 누르면 URL에 ?tag= 가 남는다',
+    { tag: ['@smoke', '@regression', '@nightly', '@e2e-mock'] },
     async ({ page }) => {
       await page.goto('/ko/tags/');
       await reactChip(page).click();
@@ -32,8 +32,8 @@ test.describe('tag filter', () => {
   );
 
   test(
-    'AC-4.1 ?tag= 로 진입하면 해당 칩이 선택된 채로 복원된다',
-    { tag: ['@regression', '@e2e-mock'] },
+    '[AC-4.1] ?tag= 로 진입하면 해당 칩이 선택된 채로 복원된다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
     async ({ page }) => {
       await page.goto('/ko/tags/?tag=react');
       await expect(reactChip(page)).toHaveAttribute('aria-pressed', 'true');
@@ -41,8 +41,8 @@ test.describe('tag filter', () => {
   );
 
   test(
-    'AC-4.1 글 카드의 태그 링크가 필터된 태그 페이지로 간다',
-    { tag: ['@regression', '@e2e-mock'] },
+    '[AC-4.1] 글 카드의 태그 링크가 필터된 태그 페이지로 간다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
     async ({ page }) => {
       await page.goto('/ko/');
       await page.locator('a[href*="/tags/?tag="]').first().click();
@@ -51,8 +51,8 @@ test.describe('tag filter', () => {
   );
 
   test(
-    'NFR3 / AC-4.6 per-tag 정적 경로는 존재하지 않는다',
-    { tag: ['@regression', '@e2e-mock'] },
+    '[AC-4.6] NFR3 per-tag 정적 경로는 존재하지 않는다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
     async ({ page }) => {
       // 한글 디렉토리 익스포트 리스크를 피하려 쿼리 기반으로만 제공한다.
       await page.goto('/ko/tags/react/');
@@ -63,8 +63,8 @@ test.describe('tag filter', () => {
 
 test.describe('category filter', () => {
   test(
-    'AC-4.5 칩을 누르면 ?category= 가 URL에 남고 전체로 해제된다',
-    { tag: ['@smoke', '@regression', '@e2e-mock'] },
+    '[AC-4.5] 칩을 누르면 ?category= 가 URL에 남고 전체로 해제된다',
+    { tag: ['@smoke', '@regression', '@nightly', '@e2e-mock'] },
     async ({ page }) => {
       await page.goto('/ko/posts/');
 
@@ -82,8 +82,8 @@ test.describe('category filter', () => {
   );
 
   test(
-    'AC-4.5 ?category= 로 진입하면 해당 칩이 선택된 채로 복원된다',
-    { tag: ['@regression', '@e2e-mock'] },
+    '[AC-4.5] ?category= 로 진입하면 해당 칩이 선택된 채로 복원된다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
     async ({ page }) => {
       await page.goto('/ko/posts/?category=테스트');
 
@@ -98,8 +98,8 @@ test.describe('category filter', () => {
   );
 
   test(
-    'AC-4.5 사이드바 카테고리 링크가 필터된 목록으로 간다',
-    { tag: ['@regression', '@e2e-mock'] },
+    '[AC-4.5] 사이드바 카테고리 링크가 필터된 목록으로 간다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
     async ({ page }) => {
       await page.goto('/ko/');
       // 한글 카테고리라 href가 퍼센트 인코딩된다.

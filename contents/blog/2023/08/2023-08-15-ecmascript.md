@@ -3,6 +3,7 @@ layout: post
 title: ecmascript
 date: 2023-08-15
 published: 2023-08-15
+updated: 2026-12-06
 category: JavaScript·웹
 tags: ['javascript']
 comments: true,
@@ -887,10 +888,10 @@ _/
 
 - 참고사이트
 
-<a href="https://gomugom.github.io/ecmascript-proposals-1-intro/" target="_blank" style="font-size=30px; color: #4dabf7; text-decoration:underline;">https://gomugom.github.io/ecmascript-proposals-1-intro/</a>
-<a href="https://junhobaik.github.io/es2016-es2020/" target="_blank" style="font-size=30px; color: #4dabf7; text-decoration:underline;">https://junhobaik.github.io/es2016-es2020/</a>
-<a href="https://ui.toast.com/fe-guide/ko_ES5-TO-ES6/" target="_blank" style="font-size=30px; color: #4dabf7; text-decoration:underline;">https://ui.toast.com/fe-guide/ko_ES5-TO-ES6/</a>
-<a href="https://www.zerocho.com/category/ECMAScript/post/5eae7480e70c21001f3e7956" target="_blank" style="font-size=30px; color: #4dabf7; text-decoration:underline;">https://www.zerocho.com/category/ECMAScript/post/5eae7480e70c21001f3e7956</a>
+[https://gomugom.github.io/ecmascript-proposals-1-intro/](https://gomugom.github.io/ecmascript-proposals-1-intro/)
+[https://junhobaik.github.io/es2016-es2020/](https://junhobaik.github.io/es2016-es2020/)
+[https://ui.toast.com/fe-guide/ko_ES5-TO-ES6/](https://ui.toast.com/fe-guide/ko_ES5-TO-ES6/)
+[https://www.zerocho.com/category/ECMAScript/post/5eae7480e70c21001f3e7956](https://www.zerocho.com/category/ECMAScript/post/5eae7480e70c21001f3e7956)
 
 # ES2019(ES10)
 

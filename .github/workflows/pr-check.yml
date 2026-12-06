@@ -7,7 +7,7 @@ name: pr check
 # branch protection에서 이 두 체크를 required로 지정해야 한다.
 #
 # sanity의 PR 배치·차단성과 E2E smoke를 mock으로 PR에서 돌리는 것은 표준이 아니라 운영 결정이다
-# (ISTQB상 smoke와 sanity는 동의어). 대상 산정 규칙은 sanity job 주석 참고.
+# (ISTQB상 smoke와 sanity는 동의어). 대상 산정 규칙은 .github/scripts/sanity.sh 주석 참고.
 
 on:
   pull_request:
@@ -44,47 +44,12 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
-      # 대상 산정(test-layering-harness sanity 레인, principles §3.5.3)
-      #  1) 변경 파일: origin/<PR base>...HEAD (three-dot = PR 분기점 이후 변경)
-      #  2) 역참조: `vitest related`가 모듈 그래프로 그 파일을 import하는
-      #     상위 페이지·컴포넌트의 테스트까지 고른다
-      #  3) 그래프로 좁힐 수 없는 변경은 좁히지 않고 전체 실행
-      #     - fs로 읽는 contents/·data/, 의존성·설정, CSS 등 src·scripts 밖/비코드 파일
-      #     - 삭제된 파일(그래프에 없어 related가 0개를 돌려준다)
-      #  E2E·CI·문서만 바뀌었으면 유닛/통합 대상이 없어 건너뛴다.
-      # `@sanity` 태그는 쓰지 않는다 — 대상은 매 실행마다 변경에서 새로 산정한다.
+      # 대상 산정 규칙(변경 파일 + 역참조, 좁힐 수 없으면 전체, 문서·CI만이면 건너뜀)은
+      # .github/scripts/sanity.sh 주석 참고. 로컬에서도 같은 스크립트로 재현할 수 있다.
       - name: Sanity tests (Vitest, changed + reverse deps)
         env:
           BASE_REF: origin/${{ github.base_ref }}
-        run: |
-          related=()
-          untrackable=()
-          total=0
-          while IFS= read -r file; do
-            total=$((total + 1))
-            case "$file" in
-              e2e/* | .github/* | .claude/* | .husky/* | playwright.config.ts | README.md | CLAUDE.md)
-                continue ;;
-            esac
-            if [[ "$file" =~ ^(src|scripts)/.+\.(tsx?|jsx?|mjs|cjs|json)$ && -f "$file" ]]; then
-              related+=("$file")
-            else
-              untrackable+=("$file")
-            fi
-          done < <(git diff --name-only "$BASE_REF...HEAD")
-          echo "base: $BASE_REF · 변경 파일 ${total}개"
-
-          if (( ${#untrackable[@]} > 0 )); then
-            echo "모듈 그래프로 좁힐 수 없는 변경 — 전체를 실행합니다:"
-            printf '  %s\n' "${untrackable[@]}"
-            pnpm exec vitest run
-          elif (( ${#related[@]} > 0 )); then
-            echo "변경 파일과 그 상위 페이지·컴포넌트의 테스트를 고릅니다:"
-            printf '  %s\n' "${related[@]}"
-            pnpm exec vitest related --run --passWithNoTests "${related[@]}"
-          else
-            echo "유닛/통합 테스트에 영향을 주는 변경이 없습니다 — 건너뜁니다."
-          fi
+        run: bash .github/scripts/sanity.sh
 
   e2e-smoke:
     name: Smoke — E2E (mock, PR build)

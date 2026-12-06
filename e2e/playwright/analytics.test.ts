@@ -17,8 +17,8 @@ async function waitForGtagScripts(page: Page) {
 
 test.describe('google analytics (gtag.js)', () => {
   test(
-    'AC-18.1 모든 페이지에서 GA4 스크립트를 싣는다',
-    { tag: ['@smoke', '@regression', '@e2e-mock'] },
+    '[AC-18.1] 모든 페이지에서 GA4 스크립트를 싣는다',
+    { tag: ['@smoke', '@regression', '@nightly', '@e2e-mock'] },
     async ({ page }) => {
       await page.goto('/ko/');
 
@@ -29,8 +29,8 @@ test.describe('google analytics (gtag.js)', () => {
   );
 
   test(
-    'AC-18.5 비프로덕션 호스트에서는 히트를 보내지 않는다',
-    { tag: ['@regression', '@e2e-mock'] },
+    '[AC-18.5] 비프로덕션 호스트에서는 히트를 보내지 않는다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
     async ({ page }) => {
       await page.goto('/ko/');
       // 초기화 스크립트가 실행된 뒤에 봐야 한다. 주입 전에 읽으면 dataLayer가 비어 있어
@@ -65,8 +65,8 @@ test.describe('google analytics (gtag.js)', () => {
   // 기존 `pnpm e2e` 경로에서 계속 돌게 둔다. 외부 장애 시 skip되는
   // 현 구현(AC-18.4)이 이 선택의 리스크를 부분적으로 완화한다.
   test(
-    'AC-18.2 AC-18.3 설정된 GA4 측정 ID가 살아 있다',
-    { tag: ['@regression', '@e2e-mock', '@e2e-live'] },
+    '[AC-18.2] AC-18.3 설정된 GA4 측정 ID가 살아 있다',
+    { tag: ['@regression', '@nightly', '@e2e-mock', '@e2e-live'] },
     async ({ page, request }) => {
       await page.goto('/ko/');
       await waitForGtagScripts(page);

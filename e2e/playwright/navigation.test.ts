@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 
 /**
- * AC-1.1 ~ AC-1.5, AC-12.1 ~ AC-12.2, AC-14.1 ~ AC-14.2
+ * AC-1.1 ~ AC-1.5, AC-12.1 ~ AC-12.3, AC-14.1 ~ AC-14.2
  * — 목록 열람·내비게이션·스킵 링크·404.
  *
  * 재작성 노트: 이전 판은 AC 번호를 다른 체계(AC-3.2 등)로 참조하고 있어
@@ -13,8 +13,8 @@ import { test, expect } from '@playwright/test';
 
 test.describe('navigation & layout', () => {
   test(
-    'AC-1.4 홈에 히어로·최근 글·사이드바 위젯이 보인다',
-    { tag: ['@smoke', '@regression', '@e2e-mock'] },
+    '[AC-1.4] 홈에 히어로·최근 글·사이드바 위젯이 보인다',
+    { tag: ['@smoke', '@regression', '@nightly', '@e2e-mock'] },
     async ({ page }) => {
       await page.goto('/ko/');
       await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
@@ -29,8 +29,8 @@ test.describe('navigation & layout', () => {
   );
 
   test(
-    'AC-1.4 상단 내비게이션이 이동하고 현재 페이지를 표시한다',
-    { tag: ['@regression', '@e2e-mock'] },
+    '[AC-1.4] 상단 내비게이션이 이동하고 현재 페이지를 표시한다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
     async ({ page }) => {
       await page.goto('/ko/');
       await page.getByRole('link', { name: '포스트', exact: true }).click();
@@ -42,8 +42,8 @@ test.describe('navigation & layout', () => {
   );
 
   test(
-    'AC-1.1 목록이 게시일 내림차순으로 나열된다',
-    { tag: ['@regression', '@e2e-mock'] },
+    '[AC-1.1] 목록이 게시일 내림차순으로 나열된다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
     async ({ page }) => {
       await page.goto('/ko/posts/');
       // 카드의 날짜 표기(YYYY.MM.DD)만 뽑아 정렬이 유지되는지 본다.
@@ -59,8 +59,8 @@ test.describe('navigation & layout', () => {
   );
 
   test(
-    'AC-1.2 목록 카드에 제목과 예상 읽기 시간이 함께 보인다',
-    { tag: ['@regression', '@e2e-mock'] },
+    '[AC-1.2] 목록 카드에 제목과 예상 읽기 시간이 함께 보인다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
     async ({ page }) => {
       await page.goto('/ko/posts/');
       const card = page.locator('article').first();
@@ -70,8 +70,8 @@ test.describe('navigation & layout', () => {
   );
 
   test(
-    'AC-1.5 카드를 클릭하면 글 상세로 이동한다',
-    { tag: ['@smoke', '@regression', '@e2e-mock'] },
+    '[AC-1.5] 카드를 클릭하면 글 상세로 이동한다',
+    { tag: ['@smoke', '@regression', '@nightly', '@e2e-mock'] },
     async ({ page }) => {
       await page.goto('/ko/posts/');
       await page.locator('article a').first().click();
@@ -82,7 +82,7 @@ test.describe('navigation & layout', () => {
 
   test(
     '모바일 버거 메뉴가 열리고 닫힌다',
-    { tag: ['@regression', '@e2e-mock'] },
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
     async ({ page }) => {
       await page.setViewportSize({ width: 390, height: 820 });
       await page.goto('/ko/');
@@ -100,8 +100,8 @@ test.describe('navigation & layout', () => {
   );
 
   test(
-    'AC-12.1 첫 Tab에 본문 건너뛰기 링크가 포커스를 받는다',
-    { tag: ['@smoke', '@regression', '@e2e-mock'] },
+    '[AC-12.1] 첫 Tab에 본문 건너뛰기 링크가 포커스를 받는다',
+    { tag: ['@smoke', '@regression', '@nightly', '@e2e-mock'] },
     async ({ page }) => {
       await page.goto('/ko/');
       await page.keyboard.press('Tab');
@@ -112,8 +112,8 @@ test.describe('navigation & layout', () => {
   );
 
   test(
-    'AC-12.2 건너뛰기 링크가 본문 위치로 이동시킨다',
-    { tag: ['@regression', '@e2e-mock'] },
+    '[AC-12.2] 건너뛰기 링크가 본문 위치로 이동시킨다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
     async ({ page }) => {
       await page.goto('/ko/');
       await page.keyboard.press('Tab');
@@ -124,8 +124,33 @@ test.describe('navigation & layout', () => {
   );
 
   test(
-    'AC-14.1 없는 경로는 404 화면을 보여준다',
-    { tag: ['@regression', '@e2e-mock'] },
+    '[AC-12.3] 포커스가 건너뛰기 링크를 벗어나면 링크가 다시 숨는다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
+    async ({ page }) => {
+      const skipLink = page.getByRole('link', { name: '본문으로 건너뛰기' });
+      // sr-only는 요소를 1px로 잘라 화면에서 감춘다. Playwright의 toBeVisible은
+      // 1px 상자도 "보임"으로 치므로 실제 상자 크기로 숨김을 판정한다.
+      const size = async () => {
+        const box = await skipLink.boundingBox();
+        return { width: box?.width ?? 0, height: box?.height ?? 0 };
+      };
+
+      await page.goto('/ko/');
+      await page.keyboard.press('Tab');
+      await expect(skipLink).toBeFocused();
+      const shown = await size();
+      expect(shown.width).toBeGreaterThan(1);
+      expect(shown.height).toBeGreaterThan(1);
+
+      await page.keyboard.press('Tab');
+      await expect(skipLink).not.toBeFocused();
+      await expect.poll(size).toEqual({ width: 1, height: 1 });
+    },
+  );
+
+  test(
+    '[AC-14.1] 없는 경로는 404 화면을 보여준다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
     async ({ page }) => {
       await page.goto('/ko/posts/does-not-exist-slug/');
       await expect(page.getByText('404')).toBeVisible();
@@ -134,8 +159,8 @@ test.describe('navigation & layout', () => {
   );
 
   test(
-    'AC-14.2 404에서 홈으로 돌아가는 링크가 동작한다',
-    { tag: ['@regression', '@e2e-mock'] },
+    '[AC-14.2] 404에서 홈으로 돌아가는 링크가 동작한다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
     async ({ page }) => {
       await page.goto('/ko/posts/does-not-exist-slug/');
       await page.getByRole('link', { name: /홈으로 돌아가기/ }).click();

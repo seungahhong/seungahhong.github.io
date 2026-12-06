@@ -27,67 +27,95 @@ function renderProvider() {
   );
 }
 
-describe('SearchProvider 단축키 @regression', () => {
-  it('AC-3.1 ⌘K로 팔레트가 열린다 @smoke', async () => {
-    const user = userEvent.setup();
-    renderProvider();
-    expect(screen.queryByRole('dialog')).toBeNull();
+describe('SearchProvider 단축키', () => {
+  it(
+    '[AC-3.1] ⌘K로 팔레트가 열린다',
+    { tags: ['smoke', 'regression', 'nightly'] },
+    async () => {
+      const user = userEvent.setup();
+      renderProvider();
+      expect(screen.queryByRole('dialog')).toBeNull();
 
-    await user.keyboard('{Meta>}k{/Meta}');
-    expect(screen.getByRole('dialog')).toBeInTheDocument();
-  });
+      await user.keyboard('{Meta>}k{/Meta}');
+      expect(screen.getByRole('dialog')).toBeInTheDocument();
+    },
+  );
 
-  it('AC-3.1 Ctrl+K로도 열린다(비 macOS)', async () => {
-    const user = userEvent.setup();
-    renderProvider();
-    await user.keyboard('{Control>}k{/Control}');
-    expect(screen.getByRole('dialog')).toBeInTheDocument();
-  });
+  it(
+    '[AC-3.1] Ctrl+K로도 열린다(비 macOS)',
+    { tags: ['regression', 'nightly'] },
+    async () => {
+      const user = userEvent.setup();
+      renderProvider();
+      await user.keyboard('{Control>}k{/Control}');
+      expect(screen.getByRole('dialog')).toBeInTheDocument();
+    },
+  );
 
-  it('AC-3.1 대문자 K(Shift 동반)로도 열린다', async () => {
-    const user = userEvent.setup();
-    renderProvider();
-    await user.keyboard('{Meta>}{Shift>}K{/Shift}{/Meta}');
-    expect(screen.getByRole('dialog')).toBeInTheDocument();
-  });
+  it(
+    '[AC-3.1] 대문자 K(Shift 동반)로도 열린다',
+    { tags: ['regression', 'nightly'] },
+    async () => {
+      const user = userEvent.setup();
+      renderProvider();
+      await user.keyboard('{Meta>}{Shift>}K{/Shift}{/Meta}');
+      expect(screen.getByRole('dialog')).toBeInTheDocument();
+    },
+  );
 
-  it('AC-3.2 열린 상태에서 다시 누르면 닫힌다', async () => {
-    const user = userEvent.setup();
-    renderProvider();
+  it(
+    '[AC-3.2] 열린 상태에서 다시 누르면 닫힌다',
+    { tags: ['regression', 'nightly'] },
+    async () => {
+      const user = userEvent.setup();
+      renderProvider();
 
-    await user.keyboard('{Meta>}k{/Meta}');
-    expect(screen.getByRole('dialog')).toBeInTheDocument();
+      await user.keyboard('{Meta>}k{/Meta}');
+      expect(screen.getByRole('dialog')).toBeInTheDocument();
 
-    await user.keyboard('{Meta>}k{/Meta}');
-    expect(screen.queryByRole('dialog')).toBeNull();
-  });
+      await user.keyboard('{Meta>}k{/Meta}');
+      expect(screen.queryByRole('dialog')).toBeNull();
+    },
+  );
 
-  it('수식키 없는 k는 팔레트를 열지 않는다', async () => {
-    // 본문에서 그냥 k를 타이핑했다고 팔레트가 뜨면 안 된다.
-    const user = userEvent.setup();
-    renderProvider();
-    await user.keyboard('k');
-    expect(screen.queryByRole('dialog')).toBeNull();
-  });
+  it(
+    '수식키 없는 k는 팔레트를 열지 않는다',
+    { tags: ['regression', 'nightly'] },
+    async () => {
+      // 본문에서 그냥 k를 타이핑했다고 팔레트가 뜨면 안 된다.
+      const user = userEvent.setup();
+      renderProvider();
+      await user.keyboard('k');
+      expect(screen.queryByRole('dialog')).toBeNull();
+    },
+  );
 
-  it('자식은 팔레트 상태와 무관하게 항상 렌더된다', async () => {
-    const user = userEvent.setup();
-    renderProvider();
-    expect(screen.getByText('children')).toBeInTheDocument();
-    await user.keyboard('{Meta>}k{/Meta}');
-    expect(screen.getByText('children')).toBeInTheDocument();
-  });
+  it(
+    '자식은 팔레트 상태와 무관하게 항상 렌더된다',
+    { tags: ['regression', 'nightly'] },
+    async () => {
+      const user = userEvent.setup();
+      renderProvider();
+      expect(screen.getByText('children')).toBeInTheDocument();
+      await user.keyboard('{Meta>}k{/Meta}');
+      expect(screen.getByText('children')).toBeInTheDocument();
+    },
+  );
 
-  it('언마운트되면 전역 keydown 리스너를 제거한다', async () => {
-    // 리스너가 남으면 라우트 이동마다 누적돼 ⌘K가 여러 번 토글된다.
-    const removeSpy = vi.spyOn(window, 'removeEventListener');
-    const { unmount } = render(
-      <SearchProvider index={scoringDocs} locale="ko" dict={dict}>
-        <div />
-      </SearchProvider>,
-    );
-    unmount();
-    expect(removeSpy).toHaveBeenCalledWith('keydown', expect.any(Function));
-    removeSpy.mockRestore();
-  });
+  it(
+    '언마운트되면 전역 keydown 리스너를 제거한다',
+    { tags: ['regression', 'nightly'] },
+    async () => {
+      // 리스너가 남으면 라우트 이동마다 누적돼 ⌘K가 여러 번 토글된다.
+      const removeSpy = vi.spyOn(window, 'removeEventListener');
+      const { unmount } = render(
+        <SearchProvider index={scoringDocs} locale="ko" dict={dict}>
+          <div />
+        </SearchProvider>,
+      );
+      unmount();
+      expect(removeSpy).toHaveBeenCalledWith('keydown', expect.any(Function));
+      removeSpy.mockRestore();
+    },
+  );
 });

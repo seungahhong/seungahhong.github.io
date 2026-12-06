@@ -3,6 +3,7 @@ layout: post
 title: Front-End Performance
 date: 2020-09-12
 published: 2020-09-12
+updated: 2026-12-06
 category: Performance
 tags: ['browser', 'javascript']
 comments: true
@@ -86,10 +87,10 @@ function removeButton() {
 
 <h1 style="font-weight:bold">Front-End Performance Optimization</h1>
 
-<h2 style="color:#ff6b6b">Rendering Optimization - Reducing Reflow and Repaint</h2>
+<h2>Rendering Optimization - Reducing Reflow and Repaint</h2>
 So far we have looked at how a web page is rendered. So how can we optimize web performance? To understand this, we first need to cover Reflow and Repaint.
 
-<h2 style="color:#ff6b6b">Reflow (Layout)</h2>
+<h2>Reflow (Layout)</h2>
 Just because the page is finally drawn after going through the rendering process described above does not mean that the rendering process is entirely finished. When some action or event modifies layout values such as the size or position of an HTML element, the Layout process is performed again, including the affected child nodes and parent nodes. When this happens, the Render Tree and the size and position of each element are recalculated. This process is called Reflow.
 
 ```javascript
@@ -99,30 +100,30 @@ function reflow() {
 }
 ```
 
-<h3 style="color:#ff6b6b">Typical cases where Reflow occurs are as follows.</h3>
+<h3>Typical cases where Reflow occurs are as follows.</h3>
 - On the initial page rendering (the first Layout process)
 - On window resizing (when the Viewport size changes)
 - Adding or removing a node
 - Changing an element's position or size (left, top, margin, padding, border, width, height, etc.)
 - Font changes (text content) and image size changes (when switching to an image of a different size)
 
-<h2 style="color:#ff6b6b">Repaint (Paint)</h2>
+<h2>Repaint (Paint)</h2>
 
 Performing only Reflow does not reflect the changes on the actual screen. Just like the rendering process described above, a process to draw the Render Tree back onto the screen is required. Ultimately, the Paint step is performed again, and this is called Repaint.
 
 However, Repaint does not always require Reflow to occur first. When style properties that do not affect the layout, such as background-color or visibility, are changed, there is no need to perform Reflow, so only Repaint is performed.
 
-<h2 style="color:#ff6b6b">Reducing Reflow and Repaint</h2>
+<h2>Reducing Reflow and Repaint</h2>
 
 The performance optimization covered in this post is simply about introducing ways to reduce Reflow and Repaint operations. The content below only covers what has been researched so far. In addition, since this is theoretical content and excerpted material rather than something actually tested, it needs verification. The content below will be continuously updated.
 
-<h2 style="color:#ff6b6b">Use display: none instead of visibility: invisible for unused nodes</h2>
+<h2>Use display: none instead of visibility: invisible for unused nodes</h2>
 Since visibility: invisible still occupies layout space, it becomes a target for reflow. However, display: none does not occupy Layout space, so it is completely excluded from the Render Tree.
 
-<h2 style="color:#ff6b6b">Avoid using properties that trigger Reflow and Repaint</h2>
+<h2>Avoid using properties that trigger Reflow and Repaint</h2>
 Below are the CSS properties that trigger Reflow and Repaint respectively. Since Repaint inevitably occurs when Reflow occurs, it is better to use properties that only trigger Repaint rather than properties that trigger Reflow whenever possible.
 
-<h3 style="color:#ff6b6b">Typical properties that trigger Reflow</h3>
+<h3>Typical properties that trigger Reflow</h3>
 <table>
     <tbody>
         <tr>
@@ -162,7 +163,7 @@ Below are the CSS properties that trigger Reflow and Repaint respectively. Since
     </tbody>
 </table>
 
-<h3 style="color:#ff6b6b">Typical properties that trigger Repaint</h3>
+<h3>Typical properties that trigger Repaint</h3>
 <table>
     <tbody>
         <tr>
@@ -193,17 +194,17 @@ Below are the CSS properties that trigger Reflow and Repaint respectively. Since
     </tbody>
 </table>
 
-- <a href="https://csstriggers.com/" target="_blank" style="font-size=30px; color: #4dabf7; text-decoration:underline;">CSS Trigger</a>
-- <a href="https://docs.google.com/spreadsheets/u/0/d/1Hvi0nu2wG3oQ51XRHtMv-A_ZlidnwUYwgQsPQUg1R2s/pub?single=true&gid=0&output=html"  target="_blank" style="font-size=30px; color: #4dabf7; text-decoration:underline;">Reflow & Repaint</a>
+- [CSS Trigger](https://csstriggers.com/)
+- [Reflow & Repaint](https://docs.google.com/spreadsheets/u/0/d/1Hvi0nu2wG3oQ51XRHtMv-A_ZlidnwUYwgQsPQUg1R2s/pub?single=true&gid=0&output=html)
 
 There are also properties such as transform and opacity that trigger neither Reflow nor Repaint. Therefore, using transform instead of left, right, width, height, and using opacity instead of visibility/display, helps improve performance.
 
-<h2 style="color:#ff6b6b">Reducing the number of affected nodes</h2>
+<h2>Reducing the number of affected nodes</h2>
 For elements that have a lot of animation or frequent layout changes by combining JavaScript and CSS, you can reduce the number of affected surrounding nodes by using position: absolute or fixed. When there are no affected nodes at all, as with fixed, the Reflow process is not needed at all, so only the Repaint operation cost is incurred.
 
 Another approach is to change the element to absolute or fixed when the animation starts and restore it to its original state when the animation ends, which also helps reduce Reflow and Repaint operations.
 
-<h2 style="color:#ff6b6b">Reducing frames</h2>
+<h2>Reducing frames</h2>
 Simply put, an element that moves 3px every 0.1 seconds reduces the Reflow and Repaint operation cost by a factor of three compared to an element that moves 1px every 0.1 seconds. Therefore, you can improve performance by slightly reducing the smoothness of the effect.
 
 # Ways to avoid or minimize reflow
@@ -386,117 +387,117 @@ Fourth situation: 127ms
 
 <h1 style="font-weight:bold">References</h1>
 
-- <a href="https://mohwaproject.tistory.com/entry/ReflowLayout-%EA%B3%BC-Repaint-%EA%B3%BC%EC%A0%95-%EB%B0%8F-%EC%B5%9C%EC%A0%81%ED%99%94" target="_blank" style="font-size=30px; color: #4dabf7; text-decoration:underline;">https://mohwaproject.tistory.com/entry/ReflowLayout-%EA%B3%BC-Repaint-%EA%B3%BC%EC%A0%95-%EB%B0%8F-%EC%B5%9C%EC%A0%81%ED%99%94</a>
-- <a href="https://wit.nts-corp.com/2017/06/05/4571" target="_blank" style="font-size=30px; color: #4dabf7; text-decoration:underline;">https://wit.nts-corp.com/2017/06/05/4571</a>
-- <a href="https://mohwaproject.tistory.com/entry/DOM-%EC%82%AC%EC%9A%A9-%EC%B5%9C%EC%86%8C%ED%99%94-%ED%95%98%EA%B8%B0" target="_blank" style="font-size=30px; color: #4dabf7; text-decoration:underline;">https://mohwaproject.tistory.com/entry/DOM-%EC%82%AC%EC%9A%A9-%EC%B5%9C%EC%86%8C%ED%99%94-%ED%95%98%EA%B8%B0</a>
+- [https://mohwaproject.tistory.com/entry/ReflowLayout-%EA%B3%BC-Repaint-%EA%B3%BC%EC%A0%95-%EB%B0%8F-%EC%B5%9C%EC%A0%81%ED%99%94](https://mohwaproject.tistory.com/entry/ReflowLayout-%EA%B3%BC-Repaint-%EA%B3%BC%EC%A0%95-%EB%B0%8F-%EC%B5%9C%EC%A0%81%ED%99%94)
+- [https://wit.nts-corp.com/2017/06/05/4571](https://wit.nts-corp.com/2017/06/05/4571)
+- [https://mohwaproject.tistory.com/entry/DOM-%EC%82%AC%EC%9A%A9-%EC%B5%9C%EC%86%8C%ED%99%94-%ED%95%98%EA%B8%B0](https://mohwaproject.tistory.com/entry/DOM-%EC%82%AC%EC%9A%A9-%EC%B5%9C%EC%86%8C%ED%99%94-%ED%95%98%EA%B8%B0)
 
 <h1 style="font-weight:bold">Coding techniques that improve front-end performance</h1>
 
 - Use an object/Map instead of an array
-  - <a href="https://jsperf.com/finding-element-object-vs-map-vs-array/1" target="_blank" style="font-size=30px; color: #4dabf7; text-decoration:underline;">Reference site</a>
+  - [Reference site](https://jsperf.com/finding-element-object-vs-map-vs-array/1)
 
 ![Use an object/Map instead of an array](./images/12/performance1.png)
 
 - Use an IF statement instead of handling exceptions first
-  - <a href="https://jsperf.com/try-catch-vs-conditions/1" target="_blank" style="font-size=30px; color: #4dabf7; text-decoration:underline;">Reference site</a>
+  - [Reference site](https://jsperf.com/try-catch-vs-conditions/1)
 
 ![Use an IF statement instead of handling exceptions first](./images/12/performance2.png)
 
 - Use as few loops as possible
-  - <a href="https://jsperf.com/array-function-chains-vs-single-loop-filter-map/1" target="_blank" style="font-size=30px; color: #4dabf7; text-decoration:underline;">Reference site</a>
+  - [Reference site](https://jsperf.com/array-function-chains-vs-single-loop-filter-map/1)
 
 ![Use as few loops as possible](./images/12/performance3.png)
 
 - Use a basic loop
-  - <a href="https://jsperf.com/for-loops-in-few-different-ways/" target="_blank" style="font-size=30px; color: #4dabf7; text-decoration:underline;">Reference site</a>
+  - [Reference site](https://jsperf.com/for-loops-in-few-different-ways/)
 
 ![Use a basic loop](./images/12/performance4.png)
 
 - Use built-in DOM methods
-  - <a href="https://jsperf.com/native-dom-functions-vs-jquery/1" target="_blank" style="font-size=30px; color: #4dabf7; text-decoration:underline;">Reference site</a>
+  - [Reference site](https://jsperf.com/native-dom-functions-vs-jquery/1)
 
 ![Use built-in DOM methods](./images/12/performance5.png)
 
 <h1 style="font-weight:bold">References</h1>
 
-- <a href="https://gloriajun.github.io/frontend/2018/10/23/frontend-reflow-repaint.html" target="_blank" style="font-size=30px; color: #4dabf7; text-decoration:underline;">https://gloriajun.github.io/frontend/2018/10/23/frontend-reflow-repaint.html</a>
-- <a href="https://junwoo45.github.io/2019-10-05-frontend-performance/" target="_blank" style="font-size=30px; color: #4dabf7; text-decoration:underline;">https://junwoo45.github.io/2019-10-05-frontend-performance/</a>
-- <a href="https://www.slideshare.net/NHNFORWARD/2018-130108045" target="_blank" style="font-size=30px; color: #4dabf7; text-decoration:underline;">https://www.slideshare.net/NHNFORWARD/2018-130108045</a>
-- <a href="https://ideveloper2.dev/blog/2019-05-18--front-end-%EC%84%B1%EB%8A%A5%EC%B5%9C%EC%A0%81%ED%99%94-%EA%B8%B0%EB%B3%B8/" target="_blank" style="font-size=30px; color: #4dabf7; text-decoration:underline;">https://ideveloper2.dev/blog/2019-05-18--front-end-%EC%84%B1%EB%8A%A5%EC%B5%9C%EC%A0%81%ED%99%94-%EA%B8%B0%EB%B3%B8/</a>
-- <a href="https://ui.toast.com/fe-guide/ko_PERFORMANCE/#%EB%A0%88%EC%9D%B4%EC%95%84%EC%9B%83%EA%B3%BC-%EB%A6%AC%ED%8E%98%EC%9D%B8%ED%8A%B8" target="_blank" style="font-size=30px; color: #4dabf7; text-decoration:underline;">https://ui.toast.com/fe-guide/ko_PERFORMANCE/#%EB%A0%88%EC%9D%B4%EC%95%84%EC%9B%83%EA%B3%BC-%EB%A6%AC%ED%8E%98%EC%9D%B8%ED%8A%B8</a>
-- <a href="https://boxfoxs.tistory.com/408" target="_blank" style="font-size=30px; color: #4dabf7; text-decoration:underline;">https://boxfoxs.tistory.com/408</a>
-- <a href="http://bit.ly/2SQXLzY" target="_blank" style="font-size=30px; color: #4dabf7; text-decoration:underline;">http://bit.ly/2SQXLzY</a>
-- <a href="https://github.com/wonism/TIL/blob/master/front-end/browser/reflow-repaint.md" target="_blank" style="font-size=30px; color: #4dabf7; text-decoration:underline;">https://github.com/wonism/TIL/blob/master/front-end/browser/reflow-repaint.md</a>
-- <a href="https://gist.github.com/faressoft/36cdd64faae21ed22948b458e6bf04d5" target="_blank" style="font-size=30px; color: #4dabf7; text-decoration:underline;">https://gist.github.com/faressoft/36cdd64faae21ed22948b458e6bf04d5</a>
+- [https://gloriajun.github.io/frontend/2018/10/23/frontend-reflow-repaint.html](https://gloriajun.github.io/frontend/2018/10/23/frontend-reflow-repaint.html)
+- [https://junwoo45.github.io/2019-10-05-frontend-performance/](https://junwoo45.github.io/2019-10-05-frontend-performance/)
+- [https://www.slideshare.net/NHNFORWARD/2018-130108045](https://www.slideshare.net/NHNFORWARD/2018-130108045)
+- [https://ideveloper2.dev/blog/2019-05-18--front-end-%EC%84%B1%EB%8A%A5%EC%B5%9C%EC%A0%81%ED%99%94-%EA%B8%B0%EB%B3%B8/](https://ideveloper2.dev/blog/2019-05-18--front-end-%EC%84%B1%EB%8A%A5%EC%B5%9C%EC%A0%81%ED%99%94-%EA%B8%B0%EB%B3%B8/)
+- [https://ui.toast.com/fe-guide/ko_PERFORMANCE/#%EB%A0%88%EC%9D%B4%EC%95%84%EC%9B%83%EA%B3%BC-%EB%A6%AC%ED%8E%98%EC%9D%B8%ED%8A%B8](https://ui.toast.com/fe-guide/ko_PERFORMANCE/#%EB%A0%88%EC%9D%B4%EC%95%84%EC%9B%83%EA%B3%BC-%EB%A6%AC%ED%8E%98%EC%9D%B8%ED%8A%B8)
+- [https://boxfoxs.tistory.com/408](https://boxfoxs.tistory.com/408)
+- [http://bit.ly/2SQXLzY](http://bit.ly/2SQXLzY)
+- [https://github.com/wonism/TIL/blob/master/front-end/browser/reflow-repaint.md](https://github.com/wonism/TIL/blob/master/front-end/browser/reflow-repaint.md)
+- [https://gist.github.com/faressoft/36cdd64faae21ed22948b458e6bf04d5](https://gist.github.com/faressoft/36cdd64faae21ed22948b458e6bf04d5)
 
 <h1 style="font-weight:bold">Improving Canvas Performance</h1>
 
-<h2 style="color:#ff6b6b">Pre-render with an offscreen canvas</h2>
+<h2>Pre-render with an offscreen canvas</h2>
 Anyone who has done image processing programming already knows this, but instead of rendering to the canvas immediately, render using RequestAnimationFrame, following a principle similar to an image buffer or double buffering.
 
-<h2 style="color:#ff6b6b">Batch drawing operations into a single call</h2>
+<h2>Batch drawing operations into a single call</h2>
 For example, when drawing lines such as a rectangle on the canvas, rather than calling beginPath() and stroke() for each line, call beginPath() once, finish all the drawing operations using moveTo and lineTo, and then call stroke(). This will make immediate sense when you look at the sample code.
 
-<h2 style="color:#ff6b6b">Avoid unnecessary canvas state changes</h2>
+<h2>Avoid unnecessary canvas state changes</h2>
 This is similar to the point above about avoiding unnecessary operations.
 
-<h2 style="color:#ff6b6b">Render only the changed part of the canvas state</h2>
+<h2>Render only the changed part of the canvas state</h2>
 This means finding the bounding box of the part of the image that changed and rendering only that part.
 
-<h2 style="color:#ff6b6b">Compose the canvas in layers for complex scenes</h2>
+<h2>Compose the canvas in layers for complex scenes</h2>
 This is similar to the offscreen canvas point mentioned at the beginning. Additionally, even if you compose canvases by stacking them and render them, the GPU renders them all at once through alpha compositing, so it is beneficial.
 
-<h2 style="color:#ff6b6b">Avoid shadow blur effects</h2>
+<h2>Avoid shadow blur effects</h2>
 Obviously, this means turning off blur or shadow effects. By the way, I didn't know the canvas supported this out of the box.
 
-<h2 style="color:#ff6b6b">Learn the various ways to clear the canvas</h2>
+<h2>Learn the various ways to clear the canvas</h2>
 HTML5's canvas uses what is called Immediate mode, outputting directly to the display without image buffering. When you make something like an animation, you need to clear the previous frame in order to draw the next one. In this case, instead of clearing the entire canvas, track the bounding box of the part of the image that changed, as mentioned above, and use something like clearRect.
 
-<h2 style="color:#ff6b6b">Avoid floating-point coordinates</h2>
+<h2>Avoid floating-point coordinates</h2>
 When you place an image, if the coordinates are floating-point, anti-aliasing is applied automatically. Since we said to avoid blur effects above, it is best for coordinates to always land on integers.
 
-<h2 style="color:#ff6b6b">Optimize using RequestAnimationFrame</h2>
+<h2>Optimize using RequestAnimationFrame</h2>
 If you have done Windows programming, you may have noticed that you can think of it as the UIThread. Unfortunately, however, not all browsers support it.
 
-<h2 style="color:#ff6b6b">Creating the DOM (Document Object Model) and CSSOM (CSS Object Model)</h2>
+<h2>Creating the DOM (Document Object Model) and CSSOM (CSS Object Model)</h2>
 The very first step is downloading the HTML and CSS received from the server. And since HTML and CSS files are just plain text, they are turned into an Object Model for easier computation and management. The HTML and CSS files are turned into the DOM Tree and CSSOM respectively.
 
-- <a href="https://kuimoani.tistory.com/entry/HTML5-Canvas-%EC%84%B1%EB%8A%A5-%ED%96%A5%EC%83%81" target="_blank" style="font-size=30px; color: #4dabf7; text-decoration:underline;">https://kuimoani.tistory.com/entry/HTML5-Canvas-%EC%84%B1%EB%8A%A5-%ED%96%A5%EC%83%81</a>
+- [https://kuimoani.tistory.com/entry/HTML5-Canvas-%EC%84%B1%EB%8A%A5-%ED%96%A5%EC%83%81](https://kuimoani.tistory.com/entry/HTML5-Canvas-%EC%84%B1%EB%8A%A5-%ED%96%A5%EC%83%81)
 
 <h1 style="font-weight:bold">The Rendering Process</h1>
 
-<h2 style="color:#ff6b6b">Creating the DOM (Document Object Model) and CSSOM (CSS Object Model)</h2>
+<h2>Creating the DOM (Document Object Model) and CSSOM (CSS Object Model)</h2>
 The very first step is downloading the HTML and CSS received from the server. And since HTML and CSS files are just plain text, they are turned into an Object Model for easier computation and management. The HTML and CSS files are turned into the DOM Tree and CSSOM respectively.
 
 ![The rendering process](./images/12/rendering_dom.png)
 
-- <a href="http://bit.ly/3137pmh" target="_blank" style="font-size=30px; color: #4dabf7; text-decoration:underline;">A visualization of the DOM (left) and CSSOM (right) (source: http://bit.ly/3137pmh)</a>
+- [A visualization of the DOM (left) and CSSOM (right) (source: http://bit.ly/3137pmh)](http://bit.ly/3137pmh)
 
 You can find the detailed process of how each document (HTML, CSS) is parsed and how the DOM Tree is formed in Google's developer documentation.
 
 To add a bit more TMI here, the rendering engine is built to display content as quickly as possible for a better user experience. Therefore, even before all HTML parsing is finished, it performs the subsequent steps to output some content that can be shown to the user in advance.
 
-<h2 style="color:#ff6b6b">Creating the Render Tree</h2>
+<h2>Creating the Render Tree</h2>
 Once the DOM Tree and CSSOM Tree are built, the Render Tree is then created using the two. Unlike the DOM Tree, which contains only the structure and text of pure elements, the Render Tree has style information set on it and consists only of the nodes that are actually rendered on the screen.
 
 ![Render Tree diagram](./images/12/rendering_rendertree.png)
 
-- <a href="http://bit.ly/2Okn0fG" target="_blank" style="font-size=30px; color: #4dabf7; text-decoration:underline;">Render Tree diagram (source: http://bit.ly/2Okn0fG)</a>
+- [Render Tree diagram (source: http://bit.ly/2Okn0fG)](http://bit.ly/2Okn0fG)
 
 So while you can understand that style information is set on each element here, you might question the statement that it consists only of the nodes actually rendered on the screen, thinking "Aren't all elements rendered on the screen?"
 
 To get to the point: yes, they are not. As a simple example, a node with the display: none property set does not occupy any space on the screen, so it is excluded from the process of building the Render Tree. To give a bit more of a tip here, visibility: invisible behaves similarly to display: none, but since it occupies space and only makes the element invisible, it is included in the Render Tree.
 
-<h2 style="color:#ff6b6b">Layout</h2>
+<h2>Layout</h2>
 The Layout step calculates the exact position and size of each node within the browser's Viewport. To put it plainly, it is the step that calculates at what position and what size each node of the generated Render Tree will be output on the browser screen, according to the styles and properties it holds. Through the Layout step, relative position and size properties such as %, vh, and vw are converted into pixel units that are actually drawn on the screen.
 
 ![Render Tree diagram](./images/12/rendering_layout.png)
 
-- <a href="http://bit.ly/3137pmh" target="_blank" style="font-size=30px; color: #4dabf7; text-decoration:underline;">Computation of elements relative to the Viewport (source: http://bit.ly/3137pmh)</a>
+- [Computation of elements relative to the Viewport (source: http://bit.ly/3137pmh)](http://bit.ly/3137pmh)
 
 Here, the Viewport refers to the area and size of the browser in which graphics are displayed. The viewport varies depending on the display size for mobile and the browser window size for PC. And since the size and position of each element drawn on the screen are often computed relatively using %, vh, vw, etc., the calculation must be redone every time the viewport size changes.
 
-<h2 style="color:#ff6b6b">Paint</h2>
+<h2>Paint</h2>
 Once the Layout calculation is complete, the elements are now drawn on the actual screen. Using the Render Tree, for which the position, size, and style calculations of the elements were already completed in the previous step, the actual pixel values are filled in. At this time, text, color, images, shadow effects, and so on are all processed and drawn.
 
 At this point, the more complex the styles that need to be processed, the more time the Paint step takes. As a simple example, a plain solid background-color paints quickly, whereas gradients and shadow effects take comparatively longer to paint.

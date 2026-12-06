@@ -10,10 +10,16 @@ export default function PostCard({
   post,
   locale,
   dict,
+  eager = false,
 }: {
   post: PostMeta;
   locale: Locale;
   dict: Dictionary;
+  /**
+   * 목록 첫 카드의 썸네일은 첫 화면의 가장 큰 요소(LCP)라, 지연 로딩하면 늦게 그려진다.
+   * 첫 카드에만 켜서 바로 받아 오게 하고 나머지는 기본값(lazy)으로 둔다.
+   */
+  eager?: boolean;
 }) {
   const href = postPath(locale, post.slug);
   const cover = `cover cover${coverVariant(post.slug)}`;
@@ -33,6 +39,8 @@ export default function PostCard({
             fill
             sizes="(max-width: 640px) 100vw, 176px"
             className="object-cover"
+            loading={eager ? 'eager' : undefined}
+            fetchPriority={eager ? 'high' : undefined}
           />
         ) : (
           <span className="cover-glyph">{coverGlyph(post.slug)}</span>
