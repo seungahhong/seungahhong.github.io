@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "rangeDays": 90,
   "items": [
     {
@@ -8,7 +8,7 @@
     },
     {
       "slug": "2026-06-04-fe-harness",
-      "views": 87
+      "views": 88
     },
     {
       "slug": "2026-09-19-react-router-v8",
@@ -32,35 +32,39 @@
     },
     {
       "slug": "2026-11-14-package-release-weekly",
-      "views": 22
+      "views": 23
     },
     {
       "slug": "2026-06-01-RAG",
+      "views": 22
+    },
+    {
+      "slug": "2026-11-05-claude-code-team-code-review",
       "views": 21
+    },
+    {
+      "slug": "2026-06-03-claude-marketplace",
+      "views": 20
+    },
+    {
+      "slug": "2026-07-14-typescript7.0",
+      "views": 20
     },
     {
       "slug": "2026-10-11-brownfield-agentic-engineering",
       "views": 20
     },
     {
-      "slug": "2026-11-05-claude-code-team-code-review",
-      "views": 20
-    },
-    {
-      "slug": "2026-07-14-typescript7.0",
-      "views": 19
-    },
-    {
       "slug": "2026-09-15-vitest5",
       "views": 19
     },
     {
-      "slug": "2026-06-03-claude-marketplace",
-      "views": 18
-    },
-    {
       "slug": "2026-10-22-tanstack-start",
       "views": 17
+    },
+    {
+      "slug": "2025-09-07-vite7.0",
+      "views": 16
     },
     {
       "slug": "2022-07-25-msw",
@@ -68,10 +72,6 @@
     },
     {
       "slug": "2024-11-23-nextjs-v15-migration",
-      "views": 15
-    },
-    {
-      "slug": "2025-09-07-vite7.0",
       "views": 15
     },
     {
@@ -83,10 +83,6 @@
       "views": 14
     },
     {
-      "slug": "2026-09-06-skills-governance",
-      "views": 14
-    },
-    {
       "slug": "2026-09-14-securing-ai-generated-code",
       "views": 14
     },
@@ -95,7 +91,15 @@
       "views": 13
     },
     {
+      "slug": "2022-08-07-cypress",
+      "views": 12
+    },
+    {
       "slug": "2024-04-28-esbuild",
+      "views": 12
+    },
+    {
+      "slug": "2026-09-06-skills-governance",
       "views": 12
     },
     {
@@ -107,11 +111,15 @@
       "views": 12
     },
     {
-      "slug": "2022-08-07-cypress",
-      "views": 11
+      "slug": "2026-11-21-product-spec-harness",
+      "views": 12
     },
     {
       "slug": "2023-07-23-react-query-v5",
+      "views": 11
+    },
+    {
+      "slug": "2024-12-05-react-v19",
       "views": 11
     },
     {
@@ -143,7 +151,7 @@
       "views": 10
     },
     {
-      "slug": "2024-12-05-react-v19",
+      "slug": "2026-07-05-meta-harness",
       "views": 10
     },
     {
@@ -151,7 +159,7 @@
       "views": 10
     },
     {
-      "slug": "2026-11-21-product-spec-harness",
+      "slug": "2026-11-22-test-layering-harness",
       "views": 10
     },
     {
@@ -164,10 +172,6 @@
     },
     {
       "slug": "2025-06-28-figma-mcp-link",
-      "views": 9
-    },
-    {
-      "slug": "2026-07-05-meta-harness",
       "views": 9
     },
     {
@@ -199,6 +203,10 @@
       "views": 8
     },
     {
+      "slug": "2023-07-22-zustand",
+      "views": 8
+    },
+    {
       "slug": "2023-08-26-react-hook-form-v7",
       "views": 8
     },
@@ -215,15 +223,7 @@
       "views": 8
     },
     {
-      "slug": "2026-08-26-agent-skills",
-      "views": 8
-    },
-    {
       "slug": "2026-09-17-ai-native-revenue-org",
-      "views": 8
-    },
-    {
-      "slug": "2026-11-22-test-layering-harness",
       "views": 8
     },
     {
@@ -239,11 +239,11 @@
       "views": 7
     },
     {
-      "slug": "2023-07-22-zustand",
+      "slug": "2023-08-25-nodejs",
       "views": 7
     },
     {
-      "slug": "2023-08-25-nodejs",
+      "slug": "2026-08-26-agent-skills",
       "views": 7
     },
     {
@@ -315,6 +315,10 @@
       "views": 5
     },
     {
+      "slug": "2026-11-23-package-release-weekly",
+      "views": 5
+    },
+    {
       "slug": "2022-01-09-graphql",
       "views": 4
     },
@@ -324,6 +328,10 @@
     },
     {
       "slug": "2022-01-16-typescript",
+      "views": 4
+    },
+    {
+      "slug": "2022-03-07-redux-saga",
       "views": 4
     },
     {
@@ -343,10 +351,6 @@
       "views": 4
     },
     {
-      "slug": "2026-11-23-package-release-weekly",
-      "views": 4
-    },
-    {
       "slug": "2020-02-14-mssql",
       "views": 3
     },
@@ -356,10 +360,6 @@
     },
     {
       "slug": "2021-12-01-deno",
-      "views": 3
-    },
-    {
-      "slug": "2022-03-07-redux-saga",
       "views": 3
     },
     {
