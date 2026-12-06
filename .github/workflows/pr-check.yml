@@ -3,8 +3,10 @@ name: pr check
 # master로 가는 PR(develop → master)에서 머지 전에 돈다.
 #   sanity    — 이번 PR이 건드린 파일과 그 상위 페이지·컴포넌트의 유닛/통합 테스트(Vitest)
 #   e2e-smoke — PR 코드로 빌드한 out/을 로컬에서 서빙해 @smoke ∧ @e2e-mock E2E(Playwright)
-# 둘 다 실패하면 PR 체크가 빨갛게 남는다. 머지 차단까지 하려면 저장소 설정의
-# branch protection에서 이 두 체크를 required로 지정해야 한다.
+# 저장소 ruleset "master: pr-check 통과 후 머지"가 두 job을 required status check로 지정해,
+# 둘 다 통과해야 머지 버튼이 열린다. 그래서 job의 name:을 바꾸면 ruleset의 체크 이름도
+# 같이 고쳐야 한다(안 고치면 체크가 영영 "Expected"로 남아 머지가 막힌다).
+# 관리자 역할은 우회 가능 — refresh-popular.yml이 관리자 PAT로 master에 직접 푸시하기 때문이다.
 #
 # sanity의 PR 배치·차단성과 E2E smoke를 mock으로 PR에서 돌리는 것은 표준이 아니라 운영 결정이다
 # (ISTQB상 smoke와 sanity는 동의어). 대상 산정 규칙은 .github/scripts/sanity.sh 주석 참고.
