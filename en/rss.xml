@@ -6,7 +6,20 @@
     <description>SeungAh Hong&apos;s Tech Blog — notes on what I learn and think about while building, sharing hands-on experience and technical knowledge.</description>
     <language>en</language>
     <atom:link href="https://seungahhong.github.io/en/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 04 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>A Prompt That Carves Prompts — Principles and Evidence of Meta-Prompting</title>
+      <link>https://seungahhong.github.io/en/posts/2026-12-06-meta-prompting-harness/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2026-12-06-meta-prompting-harness/</guid>
+      <pubDate>Sat, 05 Dec 2026 15:00:00 GMT</pubDate>
+      <description>Meta-prompting means that instead of telling an AI &quot;build X&quot; directly, you ask it &quot;first, help me write a good prompt for building X,&quot; refine that prompt…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>AI Engineering</category>
+      <category>harness</category>
+      <category>LLM</category>
+      <category>context-engineering</category>
+      <category>Claude</category>
+    </item>
     <item>
       <title>RAG vs CAG vs KAG — Three Ways to Give an LLM Knowledge It Never Saw, and When to Use Each</title>
       <link>https://seungahhong.github.io/en/posts/2026-12-05-rag-cag-kag/</link>

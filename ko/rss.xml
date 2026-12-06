@@ -6,7 +6,20 @@
     <description>홍승아 기술 블로그 — 개발하며 배우고 고민한 내용을 정리하고, 실무 경험과 기술 지식을 공유합니다.</description>
     <language>ko-KR</language>
     <atom:link href="https://seungahhong.github.io/ko/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 04 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>프롬프트를 깎는 프롬프트 — 메타 프롬프팅의 원칙과 근거</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-12-06-meta-prompting-harness/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-12-06-meta-prompting-harness/</guid>
+      <pubDate>Sat, 05 Dec 2026 15:00:00 GMT</pubDate>
+      <description>메타 프롬프팅 (meta-prompting)은 AI에게 &quot;X 만들어줘&quot;라고 바로 지시하는 대신, &quot; X를 만들 좋은 프롬프트를 먼저 만들어줘 &quot;라고 요청해 AI와 함께 프롬프트를 다듬고, 완성된 프롬프트를 새 컨텍스트에 넣어 실제 작업을 돌리는 방법입니다. 이 글은 메타 프롬프팅을…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>AI 엔지니어링</category>
+      <category>하네스</category>
+      <category>LLM</category>
+      <category>컨텍스트엔지니어링</category>
+      <category>Claude</category>
+    </item>
     <item>
       <title>RAG vs CAG vs KAG — LLM이 모르는 지식을 쓰게 하는 세 가지 방법, 언제 무엇을 쓸까</title>
       <link>https://seungahhong.github.io/ko/posts/2026-12-05-rag-cag-kag/</link>

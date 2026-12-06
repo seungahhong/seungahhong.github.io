@@ -1,0 +1,319 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/1kp1oeb8_fly1.js"
+5:I[20884,["$4"],"default"]
+6:I[92766,["$4"],"default"]
+e:"/_next/static/chunks/2dd595mbgv4py.js"
+f:"/_next/static/chunks/43zhedf-8k_d8.js"
+10:I[53403,["$4","$e","$f"],"default"]
+11:I[89861,["$4","$e","$f"],""]
+1b:"ViewportBoundary"
+1c:I[21876,["$4"],"$1b"]
+1d:"MetadataBoundary"
+1e:I[21876,["$4"],"$1d"]
+1f:"$Sreact.suspense"
+20:I[54903,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+d:T743,{"@context":"https://schema.org","@type":"BlogPosting","headline":"프롬프트를 깎는 프롬프트 — 메타 프롬프팅의 원칙과 근거","description":"메타 프롬프팅 (meta-prompting)은 AI에게 \"X 만들어줘\"라고 바로 지시하는 대신, \" X를 만들 좋은 프롬프트를 먼저 만들어줘 \"라고 요청해 AI와 함께 프롬프트를 다듬고, 완성된 프롬프트를 새 컨텍스트에 넣어 실제 작업을 돌리는 방법입니다. 이 글은 메타 프롬프팅을…","datePublished":"2026-12-06T00:00:00+09:00","dateModified":"2026-12-06T00:00:00+09:00","inLanguage":"ko-KR","url":"https://seungahhong.github.io/ko/posts/2026-12-06-meta-prompting-harness/","mainEntityOfPage":{"@type":"WebPage","@id":"https://seungahhong.github.io/ko/posts/2026-12-06-meta-prompting-harness/"},"image":"https://seungahhong.github.io/blog-assets/2026/12/assets/06/thumbnail.png","keywords":["하네스","LLM","컨텍스트엔지니어링","Claude"],"articleSection":"AI 엔지니어링","wordCount":4911,"timeRequired":"PT11M","isPartOf":{"@id":"https://seungahhong.github.io/ko/#blog"},"author":{"@type":"Person","@id":"https://seungahhong.github.io/#person","name":"홍승아","url":"https://seungah-portfolio.vercel.app","jobTitle":"Frontend Engineer","sameAs":["https://github.com/seungahhong","https://www.linkedin.com/in/seungahhong/","https://seungah-portfolio.vercel.app","https://material-debt-c1c.notion.site/39b2a3cc75bb80b1a4c0cacbf6af8cd1"]},"publisher":{"@type":"Person","@id":"https://seungahhong.github.io/#person","name":"홍승아","url":"https://seungah-portfolio.vercel.app","jobTitle":"Frontend Engineer","sameAs":["https://github.com/seungahhong","https://www.linkedin.com/in/seungahhong/","https://seungah-portfolio.vercel.app","https://material-debt-c1c.notion.site/39b2a3cc75bb80b1a4c0cacbf6af8cd1"]}}c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$d"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"홈\",\"item\":\"https://seungahhong.github.io/ko/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"포스트\",\"item\":\"https://seungahhong.github.io/ko/posts/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"프롬프트를 깎는 프롬프트 — 메타 프롬프팅의 원칙과 근거\",\"item\":\"https://seungahhong.github.io/ko/posts/2026-12-06-meta-prompting-harness/\"}]}"}}],["$","$L10",null,{}],["$","div",null,{"className":"max-w-deck mx-auto px-[18px] pb-10 md:px-[34px]","children":["$","div",null,{"className":"grid grid-cols-1 gap-12 lg:grid-cols-[minmax(0,1fr)_236px]","children":[["$","article",null,{"className":"max-w-article min-w-0","children":[["$","header",null,{"className":"border-line border-b pt-10 pb-7","children":[["$","nav",null,{"aria-label":"breadcrumb","className":"text-faint font-mono text-[12px]","children":["$","ol",null,{"className":"flex flex-wrap items-center gap-1.5","children":[["$","li",null,{"children":["$","$L11",null,{"href":"/ko","className":"text-muted hover:text-accent","children":"홈"}]}],["$","li",null,{"aria-hidden":"true","children":"/"}],["$","li",null,{"children":["$","$L11",null,{"href":"/ko/posts","className":"text-muted hover:text-accent","children":"포스트"}]}],["$","li",null,{"aria-hidden":"true","children":"/"}],["$","li",null,{"children":["$","span",null,{"className":"text-accent","children":"AI 엔지니어링"}]}],["$","li",null,{"aria-hidden":"true","children":"/"}],["$","li",null,{"aria-current":"page","className":"text-muted max-w-[40ch] truncate","children":"프롬프트를 깎는 프롬프트 — 메타 프롬프팅의 원칙과 근거"}]]}]}],"$L12","$L13",false,"$L14"]}],"$L15","$L16"]}],"$L17"]}]}]],["$L18"],"$L19"]}],"p":"$@1a","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"2026-12-06-meta-prompting-harness","s":[]},"h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"posts","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":{"n":"lang","t":"d","k":"ko","s":["about","blog"]},"h":32,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"프롬프트를 깎는 프롬프트 — 메타 프롬프팅의 원칙과 근거 · 홍승아 기술 블로그"}],["$","meta","1",{"name":"description","content":"메타 프롬프팅 (meta-prompting)은 AI에게 \"X 만들어줘\"라고 바로 지시하는 대신, \" X를 만들 좋은 프롬프트를 먼저 만들어줘 \"라고 요청해 AI와 함께 프롬프트를 다듬고, 완성된 프롬프트를 새 컨텍스트에 넣어 실제 작업을 돌리는 방법입니다. 이 글은 메타 프롬프팅을…"}],["$","link","2",{"rel":"author","href":"https://seungah-portfolio.vercel.app"}],["$","meta","3",{"name":"author","content":"홍승아"}],["$","meta","4",{"name":"keywords","content":"하네스,LLM,컨텍스트엔지니어링,Claude"}],["$","meta","5",{"name":"creator","content":"홍승아"}],["$","meta","6",{"name":"publisher","content":"홍승아"}],["$","meta","7",{"name":"googlebot","content":"max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","link","8",{"rel":"canonical","href":"https://seungahhong.github.io/ko/posts/2026-12-06-meta-prompting-harness/"}],["$","link","9",{"rel":"alternate","hrefLang":"ko","href":"https://seungahhong.github.io/ko/posts/2026-12-06-meta-prompting-harness/"}],["$","link","10",{"rel":"alternate","hrefLang":"en","href":"https://seungahhong.github.io/en/posts/2026-12-06-meta-prompting-harness/"}],["$","link","11",{"rel":"alternate","hrefLang":"x-default","href":"https://seungahhong.github.io/ko/posts/2026-12-06-meta-prompting-harness/"}],["$","link","12",{"rel":"alternate","type":"application/rss+xml","href":"https://seungahhong.github.io/ko/rss.xml"}],["$","meta","13",{"name":"google-site-verification","content":"DafIPWtLpIjdEIuERhMFfutDl2IoaF8b6CQTBYF6qsQ"}],["$","meta","14",{"name":"naver-site-verification","content":"ab246841529a97bcf76ac7ed42d5a5c457a381bc"}],["$","meta","15",{"property":"og:title","content":"프롬프트를 깎는 프롬프트 — 메타 프롬프팅의 원칙과 근거"}],["$","meta","16",{"property":"og:description","content":"메타 프롬프팅 (meta-prompting)은 AI에게 \"X 만들어줘\"라고 바로 지시하는 대신, \" X를 만들 좋은 프롬프트를 먼저 만들어줘 \"라고 요청해 AI와 함께 프롬프트를 다듬고, 완성된 프롬프트를 새 컨텍스트에 넣어 실제 작업을 돌리는 방법입니다. 이 글은 메타 프롬프팅을…"}],["$","meta","17",{"property":"og:url","content":"https://seungahhong.github.io/ko/posts/2026-12-06-meta-prompting-harness/"}],["$","meta","18",{"property":"og:site_name","content":"홍승아 기술 블로그"}],["$","meta","19",{"property":"og:locale","content":"ko_KR"}],["$","meta","20",{"property":"og:image","content":"https://seungahhong.github.io/blog-assets/2026/12/assets/06/thumbnail.png"}],["$","meta","21",{"property":"og:image:alt","content":"프롬프트를 깎는 프롬프트 — 메타 프롬프팅의 원칙과 근거"}],["$","meta","22",{"property":"og:locale:alternate","content":"en_US"}],["$","meta","23",{"property":"og:type","content":"article"}],["$","meta","24",{"property":"article:published_time","content":"2026-12-06T00:00:00+09:00"}],["$","meta","25",{"property":"article:modified_time","content":"2026-12-06T00:00:00+09:00"}],["$","meta","26",{"property":"article:author","content":"https://seungah-portfolio.vercel.app"}],["$","meta","27",{"property":"article:section","content":"AI 엔지니어링"}],["$","meta","28",{"property":"article:tag","content":"하네스"}],["$","meta","29",{"property":"article:tag","content":"LLM"}],["$","meta","30",{"property":"article:tag","content":"컨텍스트엔지니어링"}],["$","meta","31",{"property":"article:tag","content":"Claude"}],["$","meta","32",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","33",{"name":"twitter:title","content":"프롬프트를 깎는 프롬프트 — 메타 프롬프팅의 원칙과 근거"}],["$","meta","34",{"name":"twitter:description","content":"메타 프롬프팅 (meta-prompting)은 AI에게 \"X 만들어줘\"라고 바로 지시하는 대신, \" X를 만들 좋은 프롬프트를 먼저 만들어줘 \"라고 요청해 AI와 함께 프롬프트를 다듬고, 완성된 프롬프트를 새 컨텍스트에 넣어 실제 작업을 돌리는 방법입니다. 이 글은 메타 프롬프팅을…"}],["$","meta","35",{"name":"twitter:image","content":"https://seungahhong.github.io/blog-assets/2026/12/assets/06/thumbnail.png"}],["$","link","36",{"rel":"icon","href":"/favicon.svg","type":"image/svg+xml"}],["$","$L20","37",{}]]}]}],null]}],null]}],"p":"$@21","v":null,"s":"$9"}},"a":"$@22","u":"$@23","b":"aFtTnjJkDrPhOyUbHYkWh"}
+25:I[25682,["$4","$e","$f"],"default"]
+26:I[27722,["$4","$e","$f"],"default"]
+27:I[21876,["$4"],"OutletBoundary"]
+12:["$","h1",null,{"className":"text-ink my-4 text-[clamp(24px,3vw,34px)] leading-[1.22] font-extrabold tracking-tight","children":"프롬프트를 깎는 프롬프트 — 메타 프롬프팅의 원칙과 근거"}]
+13:["$","div",null,{"className":"flex flex-wrap items-center gap-2.5","children":[["$","span",null,{"className":"grid h-[26px] w-[26px] place-items-center rounded-full text-[11px] font-bold text-white","style":{"background":"linear-gradient(135deg, var(--signal), var(--accent))"},"aria-hidden":"true","children":"홍"}],["$","span",null,{"className":"text-ink text-[13.5px] font-semibold","children":"홍승아"}],["$","span",null,{"className":"text-line","aria-hidden":"true","children":"·"}],["$","time",null,{"dateTime":"2026-12-06","className":"meta-mono","children":"2026.12.06"}],["$","span",null,{"className":"text-line","aria-hidden":"true","children":"·"}],["$","span",null,{"className":"meta-mono","children":[11,"분"]}]]}]
+14:["$","ul",null,{"className":"mt-4 flex flex-wrap gap-1.5","children":[["$","li","하네스",{"children":["$","$L11",null,{"href":"/ko/tags?tag=%ED%95%98%EB%84%A4%EC%8A%A4","className":"tag-pill","children":"하네스"}]}],["$","li","LLM",{"children":["$","$L11",null,{"href":"/ko/tags?tag=LLM","className":"tag-pill","children":"LLM"}]}],["$","li","컨텍스트엔지니어링",{"children":["$","$L11",null,{"href":"/ko/tags?tag=%EC%BB%A8%ED%85%8D%EC%8A%A4%ED%8A%B8%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81","className":"tag-pill","children":"컨텍스트엔지니어링"}]}],["$","li","Claude",{"children":["$","$L11",null,{"href":"/ko/tags?tag=Claude","className":"tag-pill","children":"Claude"}]}]]}]
+24:T6a09,<h2 id="프롬프트를-깎는-프롬프트-메타-프롬프팅의-원칙과-근거">프롬프트를 깎는 프롬프트: 메타 프롬프팅의 원칙과 근거<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#프롬프트를-깎는-프롬프트-메타-프롬프팅의-원칙과-근거"><span class="icon icon-link"></span></a></h2>
+<p><strong>메타 프롬프팅</strong>(meta-prompting)은 AI에게 "X 만들어줘"라고 바로 지시하는 대신, "<strong>X를 만들 좋은 프롬프트를 먼저 만들어줘</strong>"라고 요청해 AI와 함께 프롬프트를 다듬고, 완성된 프롬프트를 새 컨텍스트에 넣어 실제 작업을 돌리는 방법입니다.</p>
+<p>이 글은 메타 프롬프팅을 이루는 원칙들을 정리하고, 각 원칙이 논문과 공식 문서에서 얼마나 뒷받침되는지를 등급으로 나눠 봅니다. 마지막에는 이 원칙들을 단계별 절차로 묶은 Claude Code 플러그인 meta-prompting-harness를 예시로 살펴봅니다.</p>
+<h3 id="️-한-줄-요약">✍️ 한 줄 요약<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#️-한-줄-요약"><span class="icon icon-link"></span></a></h3>
+<blockquote>
+<p><strong>"X 만들어줘" 대신 "X를 만들 프롬프트를 같이 만들자"로 시작하고, 완성된 프롬프트만 깨끗한 새 창에 넣습니다.</strong> 이를 위해 빠진 것을 먼저 묻고, 성공 조건을 외부 기준에 걸고, 실행 환경에 맞게 깎고, 사람이 마지막으로 검증합니다. 다만 이 중 일부만 실증된 기법이고, 나머지는 관행입니다.</p>
+</blockquote>
+<h3 id="메타-프롬프팅이란">메타 프롬프팅이란<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#메타-프롬프팅이란"><span class="icon icon-link"></span></a></h3>
+<p>여기서 말하는 메타 프롬프팅은 <strong>프롬프트를 만드는 프롬프트</strong>입니다. 흐름은 세 단계입니다.</p>
+<ol>
+<li><strong>컨텍스트 수집</strong> — 회의록, 상급자 지시, 메모가 이미 있으면 정리하지 말고 그대로 넘깁니다. 없으면 AI가 빠진 것을 하나씩 물어 채웁니다.</li>
+<li><strong>깎아내기(carving)</strong> — 질문으로 빈칸을 메우고, 성공·검증 조건을 정하고, 실행할 도구에 맞게 다듬습니다.</li>
+<li><strong>점검 후 새 컨텍스트에 주입</strong> — 사람이 도메인 지식으로 고친 뒤, 완성된 프롬프트만 새 창에 넣어 실행합니다.</li>
+</ol>
+<p>같은 이름으로 불리지만 다른 개념도 있습니다. Suzgun &#x26; Kalai(2024)의 Meta-Prompting은 <strong>한 LLM이 지휘자가 되어 여러 전문가 인스턴스를 띄우고 결과를 통합하는</strong> 멀티 에이전트 구조를 가리킵니다. 이 글에서 다루는 "프롬프트를 만드는 프롬프트"와는 목적이 다르므로 섞어 쓰지 않는 편이 좋습니다.</p>
+<h3 id="왜-필요한가-긴-작업은-첫-프롬프트가-거의-전부다">왜 필요한가: 긴 작업은 첫 프롬프트가 거의 전부다<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#왜-필요한가-긴-작업은-첫-프롬프트가-거의-전부다"><span class="icon icon-link"></span></a></h3>
+<p>에이전트가 스스로 반복하는 작업(<code>/goal</code>, loop)이나 멀티 에이전트 워크플로우는 한 번 돌리면 몇 시간에서 며칠, 토큰도 많이 씁니다. 중간에 방향을 바꿀 수는 있지만, 처음 넣은 프롬프트가 모호하면 그만큼 엉뚱한 곳을 오래 파게 됩니다. 흔히 생기는 실패는 이렇습니다.</p>
+<ul>
+<li><strong>빈칸을 AI가 임의로 채운다.</strong> "CRM 만들어줘"라고 하면 타겟 업종, 완성도 수준(MVP인지 완성품인지), 쓸 도구를 AI가 알아서 정합니다. 결과물은 그럴듯하지만 원한 것과 다릅니다.</li>
+<li><strong>언제 멈출지가 없다.</strong> 반복 작업에 중지 조건이 없으면 할 일을 계속 만들어 냅니다.</li>
+<li><strong>"검증해"가 검증이 아니다.</strong> "다 됐는지 확인해"는 모델이 자기 답을 다시 읽고 괜찮다고 말하는 것으로 끝나기 쉽습니다.</li>
+<li><strong>프롬프트를 다듬던 창에서 그대로 실행한다.</strong> 다듬는 동안 오간 시행착오가 전부 컨텍스트에 남은 채로 본 작업이 시작됩니다.</li>
+</ul>
+<p>메타 프롬프팅은 이 네 가지를 실행 <strong>전에</strong> 해결하려는 방법입니다.</p>
+<h3 id="여섯-가지-원칙">여섯 가지 원칙<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#여섯-가지-원칙"><span class="icon icon-link"></span></a></h3>
+<p>각 원칙이 논문과 공식 문서에서 얼마나 뒷받침되는지는 다음 절의 근거 등급 표에 모아 두었습니다.</p>
+<h4 id="1-만들기-전에-먼저-묻게-한다">1. 만들기 전에 먼저 묻게 한다<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#1-만들기-전에-먼저-묻게-한다"><span class="icon icon-link"></span></a></h4>
+<p>"프롬프트 만들어줘"로 끝내지 말고 "<strong>내가 아직 알려주지 않은 요소가 있으면 먼저 질문해줘</strong>"를 붙입니다. 요구가 모호하면 정확도가 일관되게 떨어지고, 생성 전에 명확화 질문을 거치면 정확도가 올라간다는 결과가 있습니다(ClarifyGPT, Orchid).</p>
+<p>중요한 단서가 있습니다. <strong>명확화는 모델이 알아서 잘하는 능력이 아닙니다.</strong> 코딩·추론 능력과는 별개의 역량이라, 강한 모델이라고 자동으로 질문하지 않습니다(ClarifyCodeBench). 그래서 질문하라는 지시를 명시적으로 넣어야 합니다.</p>
+<p>물어야 할 축은 대체로 정해져 있습니다.</p>
+<ul>
+<li>누가 쓰는가(타겟 사용자)</li>
+<li>핵심 기능·가치는 무엇인가, 참고할 레퍼런스가 있는가</li>
+<li><strong>완성도 수준</strong> — MVP인지 한 번에 끝까지인지. 이것이 프롬프트의 강도를 좌우합니다.</li>
+<li>실행 환경별 변수 — 이미지라면 구도·조명, 반복 작업이라면 중지 조건</li>
+</ul>
+<p><strong>묻는 방식도 중요합니다.</strong> 빠진 요소를 질문 목록으로 한꺼번에 보여 주면, 컨텍스트가 얼마나 빈약했는지는 드러나지만 답하는 쪽이 지쳐서 대충 넘기거나 "다 알아서 해줘"로 끝내기 쉽습니다. 그래서 <strong>한 번에 하나씩, 번호 선택지로, 직전 답에 따라 다음 질문을 고르는</strong> 방식이 낫습니다. 필요 없어진 질문은 건너뜁니다. 근거가 뒷받침하는 것도 명확화 질문 자체이지 "컨텍스트를 한꺼번에 쏟아내라"는 형식이 아니므로, 메모를 붙여넣는 것은 있으면 하는 선택지로 두면 됩니다.</p>
+<p>일부를 "네가 정해줘"로 넘기는 것은 괜찮습니다. 피해야 할 것은 <strong>전부 위임</strong>입니다. 타겟·목적·핵심 제약까지 AI에게 넘기면 메타 프롬프팅을 할 이유가 사라집니다.</p>
+<h4 id="2-성공-조건과-검증을-외부-기준에-건다">2. 성공 조건과 검증을 외부 기준에 건다<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#2-성공-조건과-검증을-외부-기준에-건다"><span class="icon icon-link"></span></a></h4>
+<p>"좋게 만들어" 대신 <strong>관찰해서 판정할 수 있는</strong> 성공 조건을 씁니다.</p>
+<ul>
+<li>나쁜 예: "사용하기 편하게"</li>
+<li>좋은 예: "모바일 첫 화면 안에 핵심 가치가 보인다", "모든 버튼과 폼이 실제로 동작한다"</li>
+</ul>
+<p>Anthropic의 프롬프트 엔지니어링 가이드는 프롬프트를 다듬기 전의 전제 조건으로 "성공 기준의 명확한 정의"와 "그 기준으로 경험적으로 테스트할 방법"을 꼽고, 답을 내기 전에 <strong>[테스트 기준]에 비춰 확인하라</strong>는 지시를 권합니다.</p>
+<p>여기서 구분할 것이 있습니다. "네가 한 일을 다시 검토해"처럼 <strong>기준 없는 자기수정</strong>은 효과가 학계에서 논쟁적입니다(Huang et al. 2023). 지지되는 형태는 <strong>외부 기준 대비 검증</strong>입니다. 그래서 검증 지시는 항상 "[구체적 성공 기준]에 비춰 확인하라" 꼴로 씁니다. 다단계 폼이나 입력 조합처럼 기본 검증이 놓치기 쉬운 지점을 짚되, 원한 완성도를 넘어서는 조건을 지어내지는 않습니다.</p>
+<h4 id="3-실행-환경에-맞게-깎는다">3. 실행 환경에 맞게 깎는다<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#3-실행-환경에-맞게-깎는다"><span class="icon icon-link"></span></a></h4>
+<p>같은 내용이라도 어느 도구에 넣느냐에 따라 프롬프트가 달라져야 합니다. 환경마다 하드 제약, 반드시 넣을 변수, 끝나는 조건을 정리하면 다음과 같습니다.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>환경</th><th>하드 제약</th><th>반드시 넣을 변수</th><th>엔딩·중지 조건</th></tr></thead><tbody><tr><td>Goal / loop (자율 반복)</td><td>길이 상한(도구별로 다름)</td><td>목표, 검증 가능한 완료 정의, 반복 범위</td><td><strong>명시적 중지 조건 필수</strong></td></tr><tr><td>워크플로우 오케스트레이션</td><td>토큰 예산</td><td>제약 조건, 병렬화 범위, 검증·집계 방식</td><td>예산 소진, 수렴 기준, 에이전트 수 상한</td></tr><tr><td>코딩 에이전트 (긴 작업)</td><td>컨텍스트 예산</td><td>대상 파일·모듈 경계, 실행·검증 방법, 가역·위험 분류</td><td>테스트 통과, "완료" 판정 기준</td></tr><tr><td>이미지 생성</td><td>프롬프트 길이</td><td>구도, 피사체, 스타일, 조명, 카메라</td><td>무엇이 프레임에 있으면 채택인지</td></tr><tr><td>리서치</td><td>환경별</td><td>출처 기준, 범위, 검증 방식, 산출 형식</td><td>커버리지, 검증 통과, 인용 요건</td></tr><tr><td>일반 채팅</td><td>응답 길이</td><td>역할, 산출 형식, 예시, 성공 기준</td><td>산출 형식 충족</td></tr></tbody></table>
+<p>길이 상한 같은 수치는 도구가 자주 바꾸므로 외워 두지 말고, 쓰기 직전에 실제 값을 확인합니다. 모르면 "이 환경의 길이 제한 안에서"처럼 상대적인 지시로 넣습니다.</p>
+<p>길이 상한이 있으면 <strong>큰 그림을 먼저 펼친 뒤 줄이는</strong> 방식이 흔히 권해집니다. 처음부터 짧게 쓰지 않고 전체를 담은 뒤, AI가 실행 중에 정해도 되는 것(세부 데이터 모델, 과한 기술 스택, 자명한 로그인 구현 등)을 덜어냅니다. 무엇을 왜 덜어냈는지 남겨 두면 나중에 되돌릴 수 있습니다.</p>
+<p>정직하게 말하면, 환경 맞춤 변환과 "확장 후 축소" 모두 <strong>품질을 높인다는 직접 근거는 찾지 못했습니다.</strong> 상식적으로 유용한 관행으로만 받아들이는 것이 맞습니다.</p>
+<h4 id="4-사람이-마지막으로-고친다">4. 사람이 마지막으로 고친다<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#4-사람이-마지막으로-고친다"><span class="icon icon-link"></span></a></h4>
+<p>AI가 깎은 프롬프트를 그대로 쓰지 말고 적대적으로 한 번 더 봅니다.</p>
+<ul>
+<li>해석이 갈리는 지시가 남았는가</li>
+<li>원한 완성도를 넘는 요구가 끼어들었는가</li>
+<li>중지 조건, 필수 변수가 빠졌는가</li>
+<li>검증이 외부 기준에 걸려 있는가</li>
+<li><strong>사용자가 준 적 없는 도메인 사실</strong>(AI가 끼워 넣은 라이브러리나 수치)이 있는가</li>
+<li>사용자가 정해야 할 핵심이 "AI가 알아서"로 남았는가</li>
+</ul>
+<p>그다음 도메인 지식으로 직접 고칩니다. "이 이메일 도구 말고 다른 것", "밝은 배경 말고 다크 모드" 같은 것은 사용자만 압니다. AI가 최적화한 프롬프트는 모델과 과제에 따라 흔들리기 때문에(T1의 한계) 사람의 검증이 마지막 안전장치입니다.</p>
+<p>프롬프트 품질에 점수를 매기는 것은 권하지 않습니다. 점수로 인증하는 순간 프롬프트가 그 점수를 맞추는 쪽으로 휘기 쉽습니다.</p>
+<h4 id="5-완성된-프롬프트만-새-컨텍스트에-넣는다">5. 완성된 프롬프트만 새 컨텍스트에 넣는다<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#5-완성된-프롬프트만-새-컨텍스트에-넣는다"><span class="icon icon-link"></span></a></h4>
+<p>다듬기가 끝나면 <strong>그 대화창에서 바로 실행하지 않고</strong>, 최종 프롬프트만 새 창에 복사해 넣습니다(<code>/goal &#x3C;프롬프트></code>, 이미지 생성 창에 붙여넣기 등).</p>
+<p>근거는 긴 컨텍스트의 성능 저하입니다. 관련 정보가 입력의 중간에 있으면 성능이 크게 떨어지고(Lost in the Middle), 쉬운 과제에서도 입력이 길어지면 성능이 일관되게 낮아집니다(Chroma Context Rot, NoLiMa). 다듬는 과정에서 쌓인 시행착오는 본 작업에 필요 없는 컨텍스트입니다.</p>
+<p>다만 "완성 프롬프트만 새 창에 넣는 것"과 "같은 창에서 이어서 실행하는 것"을 직접 비교한 연구는 없습니다. "긴 컨텍스트는 공짜가 아니다"에서 나온 방향성 있는 조치입니다.</p>
+<h4 id="6-은탄환이-아니다">6. 은탄환이 아니다<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#6-은탄환이-아니다"><span class="icon icon-link"></span></a></h4>
+<p>Anthropic 가이드도 모든 문제가 프롬프트로 가장 잘 풀리지는 않는다고 말합니다. 예를 들어 지연이나 비용이 문제라면 프롬프트를 다듬는 것보다 <strong>다른 모델을 고르는 편이 쉬울 수 있습니다.</strong> 여기에 AI가 최적화한 프롬프트의 불안정성(아래 T1의 한계)까지 더하면, 메타 프롬프팅은 "도움이 되지만 제한적이고 모델에 따라 흔들리는" 방법으로 보는 것이 정확합니다.</p>
+<h3 id="근거-등급-무엇이-검증됐고-무엇이-관행인가">근거 등급: 무엇이 검증됐고 무엇이 관행인가<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#근거-등급-무엇이-검증됐고-무엇이-관행인가"><span class="icon icon-link"></span></a></h3>
+<p>각 기법을 2023–2026년 1차 문헌과 대조해 세 등급으로 나눴습니다.</p>
+<ul>
+<li><strong>STRONG</strong> — 논문이나 공식 문서가 직접 지지합니다. 다만 대부분 모델·과제 조건부이고 저자 자기보고라 보편 법칙은 아닙니다.</li>
+<li><strong>report-only</strong> — 널리 쓰이지만 1차 근거가 확인되지 않았습니다. 관행으로만 받아들입니다.</li>
+<li><strong>REFUTED</strong> — 검증 과정에서 기각됐습니다.</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>#</th><th>기법</th><th>등급</th><th>근거</th><th>함께 알아야 할 한계</th></tr></thead><tbody><tr><td>T1</td><td>AI가 프롬프트를 최적화해 생성</td><td>STRONG(조건부)</td><td>Suzgun &#x26; Kalai(GPT-4, 표준 프롬프팅 대비 +17.1%), OPRO(사람이 만든 프롬프트 대비 GSM8K 최대 8%·BBH 최대 50% 상회), PromptAgent</td><td>저자 자기보고, 모델·과제 특이적. OPRO의 "Take a deep breath"는 다른 모델에서 재현되지 않았고, PromptAgent는 실행마다 약 20% 변동</td></tr><tr><td>T2</td><td>생성 전에 빠진 요소를 먼저 묻게</td><td>STRONG</td><td>ClarifyGPT(GPT-4 MBPP Pass@1 70.96% → 80.80%), Orchid(요구 모호성이 Pass@1을 일관되게 낮춤)</td><td>명확화는 코딩·추론과 별개의 역량. 강한 모델도 알아서 묻지 않으니 <strong>명시적으로 시켜야</strong> 함</td></tr><tr><td>T3</td><td>성공 조건 + 검증 조건 명시</td><td>STRONG</td><td>Anthropic 프롬프트 엔지니어링 가이드</td><td>"오류를 잘 잡는다"는 벤치마크 없는 벤더 주장. 기준 없는 자기수정이 아니라 외부 기준 대비 검증만 지지됨</td></tr><tr><td>T4</td><td>실행 환경에 맞게 변환</td><td>report-only</td><td>직접 근거 없음(간접적으로 그럴듯)</td><td>상식적 유용성으로만</td></tr><tr><td>T5</td><td>완성 프롬프트만 새 컨텍스트에</td><td>STRONG(방향성)</td><td>Lost in the Middle, Chroma Context Rot, NoLiMa</td><td>"긴 컨텍스트는 공짜가 아니다"까지가 확실. 이 개입 자체를 직접 비교한 연구는 없음</td></tr><tr><td>T6</td><td>큰 그림 먼저, 그다음 축소</td><td>report-only</td><td>직접 근거 없음(Self-Refine은 인접할 뿐)</td><td>길이 상한이 있는 환경의 관행으로만</td></tr><tr><td>T7</td><td>메타 프롬프팅은 은탄환이 아니다</td><td>STRONG</td><td>Anthropic(지연·비용은 모델 선택이 더 쉬울 수 있음) + T1의 불안정성</td><td>—</td></tr></tbody></table>
+<p>기각된 주장도 두 가지 있습니다.</p>
+<ul>
+<li><strong>"메타 프롬프팅 = 지휘자 LLM이 전문가 인스턴스를 생성한다"</strong> — 앞서 본 것처럼 다른 개념입니다. "프롬프트를 만드는 프롬프트"의 근거로 쓸 수 없습니다.</li>
+<li><strong>"LLM은 모호성을 스스로 찾아 해소할 수 없다"</strong> — 실제로는 반대입니다. 자동으로 나오지는 않지만 프롬프트로 이끌어 낼 수 있습니다. 원칙 1에서 질문을 명시적으로 시키는 이유입니다.</li>
+</ul>
+<p>시점도 짚어 둡니다. Orchid와 ClarifyCodeBench는 2026년 프리프린트라 아직 피어리뷰 전이고 수치가 바뀔 수 있습니다.</p>
+<h3 id="메타-프롬프팅이-아닌-것">메타 프롬프팅이 아닌 것<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#메타-프롬프팅이-아닌-것"><span class="icon icon-link"></span></a></h3>
+<p>기준은 하나입니다. <strong>산출물이 다른 도구에 넣을 지시 프롬프트인가.</strong> 비슷해 보여도 다음은 다른 작업입니다.</p>
+<ul>
+<li><strong>컨텍스트 페이로드 조립·압축·검색</strong> — 목표가 이미 정해진 상태에서 모델에 넣을 자료를 고르는 일입니다. 산출물이 지시가 아니라 데이터입니다.</li>
+<li><strong>기획문서·사용자 스토리 작성</strong> — 질문으로 빈칸을 메운다는 점은 같지만 산출물이 문서입니다.</li>
+<li><strong>계획이나 방법론을 정렬하는 인터뷰</strong> — 최종 산출물이 프롬프트가 아닙니다.</li>
+<li><strong>자율 반복 루프 실행</strong> — 메타 프롬프팅은 그 루프에 넣을 프롬프트를 만드는 데서 끝납니다.</li>
+</ul>
+<p>"프롬프트"라는 단어가 들어가도 산출물이 조언이면 메타 프롬프팅이 아닙니다. 예를 들어 "프로토타입 도구에 넣을 프롬프트에 무엇을 담아야 하는지 UX 방법론으로 알려줘"는 방법론 조언을 구하는 요청입니다.</p>
+<h3 id="절차로-묶어-보기-meta-prompting-harness">절차로 묶어 보기: meta-prompting-harness<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#절차로-묶어-보기-meta-prompting-harness"><span class="icon icon-link"></span></a></h3>
+<p>위 원칙을 매번 기억해서 지키기는 어렵습니다. 그래서 순서를 강제하는 절차로 묶어 두면 편합니다. meta-prompting-harness는 이 원칙들을 Claude Code에서 단계별로 진행하도록 만든 플러그인입니다. 다른 플러그인 없이 단독으로 동작하고, 프롬프트를 만드는 데까지만 하며 실행과 커밋은 하지 않습니다.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Phase</th><th>하는 일</th><th>대응 원칙</th></tr></thead><tbody><tr><td><strong>0 인테이크</strong></td><td>무엇을 만들 프롬프트인지, 어느 실행 환경에 넣을지 한 질문씩 확정. 메모는 있으면 붙여넣기</td><td>1, 3</td></tr><tr><td><strong>1 질문 유도</strong></td><td>빠진 요소를 중요도 순으로 하나씩 묻기, 전부 위임 경고</td><td>1</td></tr><tr><td><strong>2 성공·검증 조건</strong></td><td>관찰 가능한 성공 조건과 외부 기준 대비 검증 지시</td><td>2</td></tr><tr><td><strong>3 환경 맞춤 깎기</strong></td><td>환경별 제약·필수 변수·중지 조건 반영, 큰 그림 → 축소</td><td>3</td></tr><tr><td><strong>4 점검·주입 안내</strong></td><td>적대적 점검 → 사용자 수정 → 새 창 주입 안내</td><td>4, 5</td></tr></tbody></table>
+<p>각 Phase가 끝날 때마다 결과를 보여 주고 승인을 받아야 다음으로 넘어갑니다. 사용자가 처음부터 "그냥 프롬프트 만들어줘"라고 해도 목표와 실행 환경 확인은 건너뛰지 않습니다.</p>
+<h4 id="설치와-호출">설치와 호출<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#설치와-호출"><span class="icon icon-link"></span></a></h4>
+<figure data-rehype-pretty-code-figure=""><pre tabindex="0" data-language="bash" data-theme="github-light-high-contrast github-dark-high-contrast"><code data-language="bash" data-theme="github-light-high-contrast github-dark-high-contrast" style="display: grid;"><span data-line=""><span style="--shiki-light:#702C00;--shiki-dark:#FFB757">/plugin</span><span style="--shiki-light:#032563;--shiki-dark:#ADDCFF"> marketplace</span><span style="--shiki-light:#032563;--shiki-dark:#ADDCFF"> add</span><span style="--shiki-light:#032563;--shiki-dark:#ADDCFF"> seungahhong/seungah-claude-plugins</span></span>
+<span data-line=""><span style="--shiki-light:#702C00;--shiki-dark:#FFB757">/plugin</span><span style="--shiki-light:#032563;--shiki-dark:#ADDCFF"> install</span><span style="--shiki-light:#032563;--shiki-dark:#ADDCFF"> meta-prompting-harness@seungah-claude-plugins</span></span></code></pre></figure>
+<figure data-rehype-pretty-code-figure=""><pre tabindex="0" data-language="text" data-theme="github-light-high-contrast github-dark-high-contrast"><code data-language="text" data-theme="github-light-high-contrast github-dark-high-contrast" style="display: grid;"><span data-line=""><span>/meta-prompting-harness:meta-prompting</span></span></code></pre></figure>
+<p>"이거 넣을 프롬프트 좋게 깎아줘", "리서치 에이전트에 넣을 지시 프롬프트를 출처·검증 조건까지 갖춰서 다듬어줘"처럼 자연어로 요청해도 됩니다.</p>
+<h4 id="진행-예시-반복-작업에-넣을-crm-프롬프트">진행 예시: 반복 작업에 넣을 CRM 프롬프트<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#진행-예시-반복-작업에-넣을-crm-프롬프트"><span class="icon icon-link"></span></a></h4>
+<figure data-rehype-pretty-code-figure=""><pre tabindex="0" data-language="text" data-theme="github-light-high-contrast github-dark-high-contrast"><code data-language="text" data-theme="github-light-high-contrast github-dark-high-contrast" style="display: grid;"><span data-line=""><span>[Phase 0] 무엇을 만들 프롬프트인가요?</span></span>
+<span data-line=""><span>  → 작은 B2B 영업팀용 CRM</span></span>
+<span data-line=""><span>어느 환경에 넣을 프롬프트인가요?</span></span>
+<span data-line=""><span>  1) Goal/loop  2) 워크플로우  3) 코딩 에이전트  4) 이미지  5) 리서치  6) 일반 채팅</span></span>
+<span data-line=""><span>  → 1</span></span>
+<span data-line=""> </span>
+<span data-line=""><span>[Phase 1] 주로 누가 쓰나요?</span></span>
+<span data-line=""><span>  1) 영업 담당자 본인  2) 팀장(파이프라인 관리)  3) 둘 다</span></span>
+<span data-line=""><span>  → 3</span></span>
+<span data-line=""><span>완성도는 어느 수준인가요?</span></span>
+<span data-line=""><span>  1) 핵심 흐름만 도는 MVP  2) 배포 가능한 완성품</span></span>
+<span data-line=""><span>  → 1</span></span>
+<span data-line=""><span>... (아직 3가지 더 여쭤볼게요) ...</span></span>
+<span data-line=""> </span>
+<span data-line=""><span>[Phase 2] 성공 조건 + "모든 폼·버튼이 실제로 동작하는지 기준표에 비춰 확인"</span></span>
+<span data-line=""> </span>
+<span data-line=""><span>[Phase 3] 중지 조건·길이 상한 반영 → 최종 프롬프트 + 덜어낸 것 요약</span></span>
+<span data-line=""> </span>
+<span data-line=""><span>[Phase 4] 점검 리포트 → "이메일 발송 도구나 화면 테마처럼 바꿀 부분이 있나요?"</span></span>
+<span data-line=""><span>  → 수정 반영 후: 새 창을 열고 /goal &#x3C;최종 프롬프트> 로 주입</span></span></code></pre></figure>
+<h3 id="마무리">마무리<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#마무리"><span class="icon icon-link"></span></a></h3>
+<p>메타 프롬프팅이라고 하면 특별한 기법처럼 들리지만, 근거를 따라가 보면 남는 것은 사람에게 일을 맡길 때와 같은 이야기입니다. 빠진 것을 먼저 묻고, 무엇이 되면 끝인지 정하고, 받는 쪽 사정(도구의 제약)에 맞춰 전하고, 잡담이 섞이지 않은 깨끗한 상태에서 시작하게 하는 것입니다.</p>
+<p>그중 질문 유도, 외부 기준 검증, 새 컨텍스트 주입은 근거가 있고, 환경 맞춤과 "확장 후 축소"는 관행입니다. 이 차이를 알고 쓰면 메타 프롬프팅을 과신하지도, 과소평가하지도 않을 수 있습니다.</p>
+<h3 id="참고">참고<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#참고"><span class="icon icon-link"></span></a></h3>
+<ul>
+<li>Suzgun &#x26; Kalai, <a href="https://arxiv.org/abs/2401.12954">Meta-Prompting</a> (2024) · Yang et al., <a href="https://arxiv.org/abs/2309.03409">OPRO</a> (2023) · Wang et al., <a href="https://arxiv.org/abs/2310.16427">PromptAgent</a> (ICLR 2024)</li>
+<li>Mu et al., <a href="https://arxiv.org/abs/2310.10996">ClarifyGPT</a> (FSE 2024) · <a href="https://arxiv.org/abs/2604.21505">Orchid</a> · <a href="https://arxiv.org/abs/2607.00711">ClarifyCodeBench</a></li>
+<li>Liu et al., <a href="https://arxiv.org/abs/2307.03172">Lost in the Middle</a> (TACL 2024) · Chroma, <a href="https://research.trychroma.com/context-rot">Context Rot</a> (2025)</li>
+<li>Huang et al., <a href="https://arxiv.org/abs/2310.01798">Large Language Models Cannot Self-Correct Reasoning Yet</a> (2023)</li>
+<li>Anthropic, <a href="https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview">Prompt engineering overview</a></li>
+<li><a href="https://github.com/seungahhong/seungah-claude-plugins/tree/main/plugins/meta-prompting-harness">meta-prompting-harness (GitHub)</a></li>
+</ul>15:["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"post-prose","dangerouslySetInnerHTML":{"__html":"$24"}}]}]
+16:["$","nav",null,{"aria-label":"이전 글 / 다음 글","className":"border-line mt-11 grid grid-cols-1 gap-3.5 border-t pt-7 sm:grid-cols-2","children":[["$","$L11",null,{"href":"/ko/posts/2026-12-05-rag-cag-kag","className":"group border-line bg-surface hover:border-accent flex flex-col gap-1.5 rounded-xl border px-[18px] py-4 transition-colors","rel":"prev","children":[["$","span",null,{"className":"text-accent flex items-center gap-1.5 font-mono text-[12px]","children":[["$","$L25",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"h-3.5 w-3.5","aria-hidden":"true"}],"이전 글"]}],["$","span",null,{"className":"text-ink group-hover:text-accent text-[15px] leading-snug font-bold","children":"RAG vs CAG vs KAG — LLM이 모르는 지식을 쓰게 하는 세 가지 방법, 언제 무엇을 쓸까"}]]}],["$","span",null,{"aria-hidden":"true"}]]}]
+17:["$","div",null,{"className":"hidden lg:block","children":["$","$L26",null,{"headings":[{"id":"프롬프트를-깎는-프롬프트-메타-프롬프팅의-원칙과-근거","text":"프롬프트를 깎는 프롬프트: 메타 프롬프팅의 원칙과 근거","depth":1},{"id":"️-한-줄-요약","text":"✍️ 한 줄 요약","depth":2},{"id":"메타-프롬프팅이란","text":"메타 프롬프팅이란","depth":2},{"id":"왜-필요한가-긴-작업은-첫-프롬프트가-거의-전부다","text":"왜 필요한가: 긴 작업은 첫 프롬프트가 거의 전부다","depth":2},{"id":"여섯-가지-원칙","text":"여섯 가지 원칙","depth":2},{"id":"1-만들기-전에-먼저-묻게-한다","text":"1. 만들기 전에 먼저 묻게 한다","depth":3},{"id":"2-성공-조건과-검증을-외부-기준에-건다","text":"2. 성공 조건과 검증을 외부 기준에 건다","depth":3},{"id":"3-실행-환경에-맞게-깎는다","text":"3. 실행 환경에 맞게 깎는다","depth":3},{"id":"4-사람이-마지막으로-고친다","text":"4. 사람이 마지막으로 고친다","depth":3},{"id":"5-완성된-프롬프트만-새-컨텍스트에-넣는다","text":"5. 완성된 프롬프트만 새 컨텍스트에 넣는다","depth":3},{"id":"6-은탄환이-아니다","text":"6. 은탄환이 아니다","depth":3},{"id":"근거-등급-무엇이-검증됐고-무엇이-관행인가","text":"근거 등급: 무엇이 검증됐고 무엇이 관행인가","depth":2},{"id":"메타-프롬프팅이-아닌-것","text":"메타 프롬프팅이 아닌 것","depth":2},{"id":"절차로-묶어-보기-meta-prompting-harness","text":"절차로 묶어 보기: meta-prompting-harness","depth":2},{"id":"설치와-호출","text":"설치와 호출","depth":3},{"id":"진행-예시-반복-작업에-넣을-crm-프롬프트","text":"진행 예시: 반복 작업에 넣을 CRM 프롬프트","depth":3},{"id":"마무리","text":"마무리","depth":2},{"id":"참고","text":"참고","depth":2}],"title":"목차"}]}]
+18:["$","script","script-0",{"src":"/_next/static/chunks/43zhedf-8k_d8.js","async":true}]
+19:["$","$L27",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@28"}]}]
+23:true
+9:300
+28:null
+9:C
+22:0
+b:"$undefined"
+7:"$undefined"
+21:"$undefined"
+1a:"$undefined"
