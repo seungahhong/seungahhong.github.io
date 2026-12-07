@@ -295,11 +295,11 @@ describe('real blog content', () => {
   const all = getAllPosts('ko', CONTENT_ROOT);
 
   it(
-    'discovers all 98 posts with unique slugs',
+    'discovers all 99 posts with unique slugs',
     { tags: ['regression', 'nightly'] },
     () => {
-      expect(all).toHaveLength(98);
-      expect(new Set(all.map((p) => p.slug)).size).toBe(98);
+      expect(all).toHaveLength(99);
+      expect(new Set(all.map((p) => p.slug)).size).toBe(99);
     },
   );
 
