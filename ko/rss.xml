@@ -8,6 +8,15 @@
     <atom:link href="https://seungahhong.github.io/ko/rss.xml" rel="self" type="application/rss+xml"/>
     <lastBuildDate>Sat, 05 Dec 2026 15:00:00 GMT</lastBuildDate>
     <item>
+      <title>이번 주 패키지 릴리스 정리 — 2026-12-06</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-12-06-package-release-weekly/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-12-06-package-release-weekly/</guid>
+      <pubDate>Sat, 05 Dec 2026 15:00:00 GMT</pubDate>
+      <description>Storybook이 Node.js 22.12 이상·TypeScript 5.9 이상을 요구하는 메이저 11.0을 냈고, Istio 세 라인이 source.trustDomains 기반 DENY 정책이 적용되지 않던 보안 문제를, Consul 2.1.1과 pnpm 12.25 12.27이…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>주간 릴리스</category>
+    </item>
+    <item>
       <title>프롬프트를 깎는 프롬프트 — 메타 프롬프팅의 원칙과 근거</title>
       <link>https://seungahhong.github.io/ko/posts/2026-12-06-meta-prompting-harness/</link>
       <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-12-06-meta-prompting-harness/</guid>

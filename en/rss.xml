@@ -21,6 +21,15 @@
       <category>Claude</category>
     </item>
     <item>
+      <title>Weekly Package Releases — 2026-12-06</title>
+      <link>https://seungahhong.github.io/en/posts/2026-12-06-package-release-weekly/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2026-12-06-package-release-weekly/</guid>
+      <pubDate>Sat, 05 Dec 2026 15:00:00 GMT</pubDate>
+      <description>Storybook shipped major version 11.0, which requires Node.js 22.12+ and TypeScript 5.9+; Istio fixed a security issue on three lines where DENY policies on…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>Weekly Releases</category>
+    </item>
+    <item>
       <title>RAG vs CAG vs KAG — Three Ways to Give an LLM Knowledge It Never Saw, and When to Use Each</title>
       <link>https://seungahhong.github.io/en/posts/2026-12-05-rag-cag-kag/</link>
       <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2026-12-05-rag-cag-kag/</guid>

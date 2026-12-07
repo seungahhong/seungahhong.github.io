@@ -1,0 +1,382 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/1kp1oeb8_fly1.js"
+5:I[20884,["$4"],"default"]
+6:I[92766,["$4"],"default"]
+e:"/_next/static/chunks/2dd595mbgv4py.js"
+f:"/_next/static/chunks/43zhedf-8k_d8.js"
+10:I[53403,["$4","$e","$f"],"default"]
+11:I[89861,["$4","$e","$f"],""]
+1a:"ViewportBoundary"
+1b:I[21876,["$4"],"$1a"]
+1c:"MetadataBoundary"
+1d:I[21876,["$4"],"$1c"]
+1e:"$Sreact.suspense"
+1f:I[54903,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+d:T62a,{"@context":"https://schema.org","@type":"BlogPosting","headline":"Weekly Package Releases — 2026-12-06","description":"Storybook shipped major version 11.0, which requires Node.js 22.12+ and TypeScript 5.9+; Istio fixed a security issue on three lines where DENY policies on…","datePublished":"2026-12-06T00:00:00+09:00","dateModified":"2026-12-06T00:00:00+09:00","inLanguage":"en","url":"https://seungahhong.github.io/en/posts/2026-12-06-package-release-weekly/","mainEntityOfPage":{"@type":"WebPage","@id":"https://seungahhong.github.io/en/posts/2026-12-06-package-release-weekly/"},"image":"https://seungahhong.github.io/blog-assets/2026/12/assets/06/weekly/thumbnail.en.png","keywords":[],"articleSection":"Weekly Releases","wordCount":5242,"timeRequired":"PT27M","isPartOf":{"@id":"https://seungahhong.github.io/en/#blog"},"author":{"@type":"Person","@id":"https://seungahhong.github.io/#person","name":"SeungAh Hong","url":"https://seungah-portfolio.vercel.app","jobTitle":"Frontend Engineer","sameAs":["https://github.com/seungahhong","https://www.linkedin.com/in/seungahhong/","https://seungah-portfolio.vercel.app","https://material-debt-c1c.notion.site/39b2a3cc75bb80b1a4c0cacbf6af8cd1"]},"publisher":{"@type":"Person","@id":"https://seungahhong.github.io/#person","name":"SeungAh Hong","url":"https://seungah-portfolio.vercel.app","jobTitle":"Frontend Engineer","sameAs":["https://github.com/seungahhong","https://www.linkedin.com/in/seungahhong/","https://seungah-portfolio.vercel.app","https://material-debt-c1c.notion.site/39b2a3cc75bb80b1a4c0cacbf6af8cd1"]}}c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$d"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://seungahhong.github.io/en/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Posts\",\"item\":\"https://seungahhong.github.io/en/posts/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Weekly Package Releases — 2026-12-06\",\"item\":\"https://seungahhong.github.io/en/posts/2026-12-06-package-release-weekly/\"}]}"}}],["$","$L10",null,{}],["$","div",null,{"className":"max-w-deck mx-auto px-[18px] pb-10 md:px-[34px]","children":["$","div",null,{"className":"grid grid-cols-1 gap-12 lg:grid-cols-[minmax(0,1fr)_236px]","children":[["$","article",null,{"className":"max-w-article min-w-0","children":[["$","header",null,{"className":"border-line border-b pt-10 pb-7","children":[["$","nav",null,{"aria-label":"breadcrumb","className":"text-faint font-mono text-[12px]","children":["$","ol",null,{"className":"flex flex-wrap items-center gap-1.5","children":[["$","li",null,{"children":["$","$L11",null,{"href":"/en","className":"text-muted hover:text-accent","children":"Home"}]}],["$","li",null,{"aria-hidden":"true","children":"/"}],["$","li",null,{"children":["$","$L11",null,{"href":"/en/posts","className":"text-muted hover:text-accent","children":"Posts"}]}],["$","li",null,{"aria-hidden":"true","children":"/"}],["$","li",null,{"children":["$","span",null,{"className":"text-accent","children":"Weekly Releases"}]}],["$","li",null,{"aria-hidden":"true","children":"/"}],["$","li",null,{"aria-current":"page","className":"text-muted max-w-[40ch] truncate","children":"Weekly Package Releases — 2026-12-06"}]]}]}],"$L12","$L13",false,false]}],"$L14","$L15"]}],"$L16"]}]}]],["$L17"],"$L18"]}],"p":"$@19","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"2026-12-06-package-release-weekly","s":[]},"h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"posts","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":{"n":"lang","t":"d","k":"en","s":["about","blog"]},"h":32,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Weekly Package Releases — 2026-12-06 · SeungAh Hong · Tech Blog"}],["$","meta","1",{"name":"description","content":"Storybook shipped major version 11.0, which requires Node.js 22.12+ and TypeScript 5.9+; Istio fixed a security issue on three lines where DENY policies on…"}],["$","link","2",{"rel":"author","href":"https://seungah-portfolio.vercel.app"}],["$","meta","3",{"name":"author","content":"SeungAh Hong"}],["$","meta","4",{"name":"creator","content":"홍승아"}],["$","meta","5",{"name":"publisher","content":"홍승아"}],["$","meta","6",{"name":"googlebot","content":"max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","link","7",{"rel":"canonical","href":"https://seungahhong.github.io/en/posts/2026-12-06-package-release-weekly/"}],["$","link","8",{"rel":"alternate","hrefLang":"ko","href":"https://seungahhong.github.io/ko/posts/2026-12-06-package-release-weekly/"}],["$","link","9",{"rel":"alternate","hrefLang":"en","href":"https://seungahhong.github.io/en/posts/2026-12-06-package-release-weekly/"}],["$","link","10",{"rel":"alternate","hrefLang":"x-default","href":"https://seungahhong.github.io/ko/posts/2026-12-06-package-release-weekly/"}],["$","link","11",{"rel":"alternate","type":"application/rss+xml","href":"https://seungahhong.github.io/en/rss.xml"}],["$","meta","12",{"name":"google-site-verification","content":"DafIPWtLpIjdEIuERhMFfutDl2IoaF8b6CQTBYF6qsQ"}],["$","meta","13",{"name":"naver-site-verification","content":"ab246841529a97bcf76ac7ed42d5a5c457a381bc"}],["$","meta","14",{"property":"og:title","content":"Weekly Package Releases — 2026-12-06"}],["$","meta","15",{"property":"og:description","content":"Storybook shipped major version 11.0, which requires Node.js 22.12+ and TypeScript 5.9+; Istio fixed a security issue on three lines where DENY policies on…"}],["$","meta","16",{"property":"og:url","content":"https://seungahhong.github.io/en/posts/2026-12-06-package-release-weekly/"}],["$","meta","17",{"property":"og:site_name","content":"SeungAh Hong · Tech Blog"}],["$","meta","18",{"property":"og:locale","content":"en_US"}],["$","meta","19",{"property":"og:image","content":"https://seungahhong.github.io/blog-assets/2026/12/assets/06/weekly/thumbnail.en.png"}],["$","meta","20",{"property":"og:image:alt","content":"Weekly Package Releases — 2026-12-06"}],["$","meta","21",{"property":"og:locale:alternate","content":"ko_KR"}],["$","meta","22",{"property":"og:type","content":"article"}],["$","meta","23",{"property":"article:published_time","content":"2026-12-06T00:00:00+09:00"}],["$","meta","24",{"property":"article:modified_time","content":"2026-12-06T00:00:00+09:00"}],["$","meta","25",{"property":"article:author","content":"https://seungah-portfolio.vercel.app"}],["$","meta","26",{"property":"article:section","content":"Weekly Releases"}],["$","meta","27",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","28",{"name":"twitter:title","content":"Weekly Package Releases — 2026-12-06"}],["$","meta","29",{"name":"twitter:description","content":"Storybook shipped major version 11.0, which requires Node.js 22.12+ and TypeScript 5.9+; Istio fixed a security issue on three lines where DENY policies on…"}],["$","meta","30",{"name":"twitter:image","content":"https://seungahhong.github.io/blog-assets/2026/12/assets/06/weekly/thumbnail.en.png"}],["$","link","31",{"rel":"icon","href":"/favicon.svg","type":"image/svg+xml"}],["$","$L1f","32",{}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$9"}},"a":"$@21","u":"$@22","b":"Uwk6YmpdPdZgpw6wxmGb3"}
+24:I[25682,["$4","$e","$f"],"default"]
+25:I[27722,["$4","$e","$f"],"default"]
+26:I[21876,["$4"],"OutletBoundary"]
+12:["$","h1",null,{"className":"text-ink my-4 text-[clamp(24px,3vw,34px)] leading-[1.22] font-extrabold tracking-tight","children":"Weekly Package Releases — 2026-12-06"}]
+13:["$","div",null,{"className":"flex flex-wrap items-center gap-2.5","children":[["$","span",null,{"className":"grid h-[26px] w-[26px] place-items-center rounded-full text-[11px] font-bold text-white","style":{"background":"linear-gradient(135deg, var(--signal), var(--accent))"},"aria-hidden":"true","children":"S"}],["$","span",null,{"className":"text-ink text-[13.5px] font-semibold","children":"SeungAh Hong"}],["$","span",null,{"className":"text-line","aria-hidden":"true","children":"·"}],["$","time",null,{"dateTime":"2026-12-06","className":"meta-mono","children":"12/06/2026"}],["$","span",null,{"className":"text-line","aria-hidden":"true","children":"·"}],["$","span",null,{"className":"meta-mono","children":[27,"min read"]}]]}]
+23:Tafa8,<h3 id="️-tldr">✍️ TL;DR<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#️-tldr"><span class="icon icon-link"></span></a></h3>
+<p>Storybook shipped major version 11.0, which requires Node.js 22.12+ and TypeScript 5.9+; Istio fixed a security issue on three lines where DENY policies on <code>source.trustDomains</code> were not enforced; and Consul 2.1.1 and pnpm 12.25–12.27 fixed several security advisories.</p>
+<h3 id="this-week-at-a-glance">This Week at a Glance<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#this-week-at-a-glance"><span class="icon icon-link"></span></a></h3>
+<p>The period is 2026-11-29 to 2026-12-06 (KST). Versions already covered in the previous post (2026-11-29), such as ClickHouse v26.8.50.9-lts, ollama v0.40.19 and Homebrew 7.0.17, are not repeated. We confirmed new changes in 29 of the 87 tracked packages. As in the previous post, ClickHouse covers only the LTS lines.</p>
+<p>This week again we could not read GitHub release pages, so for packages that have a CHANGELOG or release notes inside the repository we read that file. Zed, Electron, Next.js, Nx, Homebrew, Omarchy, Istio, Nuxt, Rspack, Turborepo, Argo CD, Jotai, ollama and React Native Skia have no readable release notes, so we summarized them from the change history (commit titles) up to the new tag. These packages are marked <code>None</code> under <code>Release notice</code>, and because only the change history was read, we could not confirm whether there are breaking changes (changes that require you to update existing code).</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Package</th><th>Version</th><th>Release notice</th><th>Changes</th></tr></thead><tbody><tr><td>Node.js (JavaScript runtime)</td><td>v26.14.0 (LTS) · v24.23.0 (LTS)</td><td><a href="https://github.com/nodejs/node/blob/main/doc/changelogs/CHANGELOG_V26.md#26.14.0">Yes</a></td><td>Adds <code>fs.mkstemp()</code>, <code>subprocess.timedOut</code>, <code>zlib.crc32c</code>; 24 adds <code>Buffer.stringLength()</code> and more</td></tr><tr><td>astro (JavaScript web framework)</td><td>7.4.14</td><td><a href="https://github.com/withastro/astro/blob/main/packages/astro/CHANGELOG.md">Yes</a></td><td>Fixes for template HTML escaping, action name encoding, and the scope of allowed image data URIs</td></tr><tr><td>ClickHouse (columnar database)</td><td>v26.8.56.12-lts (6 patches) · v26.3.77.6-lts (3 patches)</td><td><a href="https://github.com/ClickHouse/ClickHouse/tree/master/docs/changelogs">Yes</a></td><td>Many security fixes, including MySQL SQL injection, permission bypasses and ODBC password exposure</td></tr><tr><td>Zed (code editor)</td><td>v1.31.0</td><td>None</td><td>Native Windows sandbox, macOS protected-path bypasses closed, Ollama thinking level selection</td></tr><tr><td>pnpm (Node.js package manager)</td><td>12.27.0 · 12.26.0 · 12.25.0 (1 patch)</td><td><a href="https://github.com/pnpm/pnpm/blob/v12.27.0/.changeset/changelogs/pnpm%4012.27.0.md">Yes</a></td><td>Installs CLI tools via <code>aqua:</code>/<code>gh-release:</code>, global Rust crate installs, many security fixes</td></tr><tr><td>🔺 Major Electron (desktop app platform)</td><td>45.6.1 · 44.12.1 · 43.9.1</td><td>None</td><td>Batch of Chromium/V8 fixes, window ownership and OSR texture bug fixes</td></tr><tr><td>Oxlint (JS/TS linter)</td><td>1.96.0</td><td><a href="https://github.com/oxc-project/oxc/blob/main/npm/oxlint/CHANGELOG.md">Yes</a></td><td>Six jest/vitest <code>padding-around-*</code> rules added</td></tr><tr><td>Next.js (server-rendering React framework)</td><td>16.5.0</td><td>None</td><td>Turbopack minify-before-chunking and GC on by default, experimental Go server and <code>@next/mcp</code></td></tr><tr><td>🔺 Major Nx (monorepo build system)</td><td>24.1.1</td><td>None</td><td>Faster daemon and plugin worker startup, Nx version included in task hashes</td></tr><tr><td>FastAPI (Python web framework)</td><td>0.165.2 (2 patches)</td><td><a href="https://github.com/fastapi/fastapi/blob/master/docs/en/docs/release-notes.md">Yes</a></td><td>OpenTelemetry 1.46 logging compatibility, Swagger UI multi-file upload fix</td></tr><tr><td>Homebrew (macOS package manager)</td><td>7.0.19 (2 patches)</td><td>None</td><td>Records versions of self-updating casks, <code>uninstall</code>/<code>doctor</code> cleanups, M6 CPU recognition</td></tr><tr><td>🔺 Major Omarchy (Arch Linux Hyprland setup)</td><td>v4.6.0</td><td>None</td><td>Opt-in Secure Boot, Windows dual boot, Auto Dock, VRR off by default</td></tr><tr><td>Vite (frontend build tool)</td><td>8.4.1</td><td><a href="https://github.com/vitejs/vite/blob/main/packages/vite/CHANGELOG.md">Yes</a></td><td>Fixes for per-environment merging in <code>mergeConfig</code> and <code>bun</code> builtin handling</td></tr><tr><td>Angular (JavaScript framework)</td><td>22.3.2 · 21.2.27 · 20.3.36</td><td><a href="https://github.com/angular/angular/blob/main/CHANGELOG.md">Yes</a></td><td>Hydration, <code>@defer</code> and forms fixes; blocks <code>window.opener</code> exposure in sanitized links</td></tr><tr><td>Istio (service mesh)</td><td>1.32.1 · 1.31.5 · 1.30.9</td><td>None</td><td>Security fix for unenforced <code>source.trustDomains</code> DENY policies, istiod crash fixes</td></tr><tr><td>Nuxt (server-rendering Vue.js framework)</td><td>4.7.1</td><td>None</td><td>Many Nitro v3 builder compatibility fixes, shared <code>useCookie</code> fix</td></tr><tr><td>Prettier (code formatter)</td><td>3.10.2</td><td><a href="https://github.com/prettier/prettier/blob/main/CHANGELOG.md">Yes</a></td><td>Semicolon after <code>prettier-ignore</code>d class property, stops inferring <code>.eslintrc</code> as YAML</td></tr><tr><td>Rspack (web bundler)</td><td>2.3.6 (2 patches)</td><td>None</td><td>Scoped view transition names in CSS Modules, SRI for ESM, performance improvements</td></tr><tr><td>Turborepo (JS/TS build system)</td><td>2.11.14</td><td>None</td><td>vlt package manager support, <code>turbo trace why</code> and <code>@turbo/trace</code></td></tr><tr><td>Argo CD (Kubernetes deployment tool)</td><td>v3.6.4 · v3.5.10</td><td>None</td><td>FIPS-mode crypto cleanup, changed <code>resource.selectors</code> exclusion behavior (3.6)</td></tr><tr><td>Biome (frontend toolchain)</td><td>2.6.10</td><td><a href="https://github.com/biomejs/biome/blob/main/packages/@biomejs/biome/CHANGELOG.md">Yes</a></td><td>Many new nursery rules (Convex, Vue, Tailwind), 14–18% faster processing</td></tr><tr><td>Consul (service discovery/configuration)</td><td>v2.1.1</td><td><a href="https://github.com/hashicorp/consul/blob/v2.1.1/CHANGELOG.md">Yes</a></td><td>go-jose and x/net advisories addressed, XSS mitigation, peering deadlock fixes</td></tr><tr><td>Flutter (native app framework)</td><td>3.50.2</td><td><a href="https://github.com/flutter/flutter/blob/3.50.2/CHANGELOG.md">Yes</a></td><td>Fixes Windows GPU crash and Linux rendering lockups, drops credentials from repository URLs</td></tr><tr><td>Jotai (React state management)</td><td>3.1.0</td><td>None</td><td>Removes <code>useReducerAtom</code> and <code>freezeAtomCreator</code>, fixes values shown inside Activity</td></tr><tr><td>ollama (run open models locally)</td><td>v0.40.21 (2 patches)</td><td>None</td><td>molmo3 support, stream error handling in the OpenAI-compatible API, Gemma 4 tool call repair</td></tr><tr><td>React Native Skia (Skia for RN)</td><td>v3.14.0</td><td>None</td><td>Named errors, async decoding with <code>MakeFromEncodedAsync</code>, GPU memory budgets exposed</td></tr><tr><td>Rolldown (JS/TS bundler)</td><td>1.4.0</td><td><a href="https://github.com/rolldown/rolldown/blob/main/CHANGELOG.md">Yes</a></td><td>Experimental <code>import defer</code>, persistent scan cache, parallel output writes</td></tr><tr><td>🔺 Major Storybook (UI component development tool)</td><td>11.0.2 · 10.6.10</td><td><a href="https://github.com/storybookjs/storybook/blob/next/CHANGELOG.md">Yes</a></td><td>Major 11: Node 22.12+ and TS 5.9+, CRA, Yarn PnP and test-runner support removed</td></tr><tr><td>Vue Router (Vue.js routing library)</td><td>5.6.1 · 5.6.0</td><td><a href="https://github.com/vuejs/router/blob/main/packages/router/CHANGELOG.md">Yes</a></td><td>Experimental data loader API changes, in-component guards skipped during SSR</td></tr></tbody></table>
+<h3 id="changes-by-package">Changes by Package<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#changes-by-package"><span class="icon icon-link"></span></a></h3>
+<h4 id="nodejs-v26140--v24230">Node.js v26.14.0 · v24.23.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#nodejs-v26140--v24230"><span class="icon icon-link"></span></a></h4>
+<p>A JavaScript runtime.</p>
+<p><strong>What changed</strong> — Both are minor releases on LTS (long-term support) lines. 26.14.0 ('Lithium') adds <code>fs.mkstemp()</code> for safely creating temporary files, <code>subprocess.timedOut</code> to tell whether a child process ended on a timeout, <code>crc32c</code> in <code>zlib</code>, <code>mockReturnValue</code> and promise helpers in the test runner, and <code>--experimental-strip-private-modules</code> for stripping types from private modules, and <code>AbortSignal</code> got faster. 24.23.0 ('Krypton') adds <code>Buffer.stringLength()</code> for a string's byte length and <code>isLatin1</code>, the HTTP header name/value checks <code>isValidHeaderName()</code> and <code>isValidHeaderValue()</code>, and <code>diff()</code> and <code>snapshot()</code> on <code>perf_hooks</code> histograms, and <code>process.ref</code>/<code>unref</code> graduated from experimental. Alpine Linux was promoted to tier 2 support.</p>
+<p><strong>What to check when upgrading</strong> — These are minor releases, so you can upgrade as is. The 26 line is marked LTS in this change history, so if you had been using it as Current, it is worth rechecking its support schedule.</p>
+<p>Release notice: <a href="https://github.com/nodejs/node/blob/main/doc/changelogs/CHANGELOG_V26.md#26.14.0">CHANGELOG_V26.md</a> · <a href="https://github.com/nodejs/node/blob/main/doc/changelogs/CHANGELOG_V24.md#24.23.0">CHANGELOG_V24.md</a></p>
+<h4 id="astro-7414">astro 7.4.14<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#astro-7414"><span class="icon icon-link"></span></a></h4>
+<p>A JavaScript web framework.</p>
+<p><strong>What changed</strong> — This patch carries several security-related fixes. Objects that stringify to text, such as an <code>Error</code>, are now escaped in template expressions and JSX/MDX instead of being rendered as raw HTML, and an action name percent-encoded more than once can no longer reach a different action than the one <code>getActionContext()</code> reports. <code>image.domains</code> and <code>image.remotePatterns</code> entries without a <code>protocol</code> no longer allow data URIs written with a host; they now allow only <code>http</code> and <code>https</code>. Other fixes cover every later request failing on Cloudflare Workers after a request was cancelled during initialization, <code>memoryCache()</code> returning a 500 when serving a cached 204, 205 or 304 response, and Fonts API fallbacks losing bold and italic styles.</p>
+<p><strong>What to check when upgrading</strong> — If your image settings rely on data URIs, add a separate <code>{ protocol: 'data' }</code> entry to <code>remotePatterns</code>. <code>remotePatterns: [{}]</code> on its own no longer allows data URIs.</p>
+<p>Release notice: <a href="https://github.com/withastro/astro/blob/main/packages/astro/CHANGELOG.md">packages/astro/CHANGELOG.md</a></p>
+<h4 id="clickhouse-v2685612-lts--v263776-lts">ClickHouse v26.8.56.12-lts · v26.3.77.6-lts<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#clickhouse-v2685612-lts--v263776-lts"><span class="icon icon-link"></span></a></h4>
+<p>A columnar database.</p>
+<p><strong>What changed</strong> — Backport patches came out on the two LTS lines almost every day, and many are security fixes. Fixes cover SQL injection into queries sent to MySQL servers that use <code>NO_BACKSLASH_ESCAPES</code>, credentials being sent in plain text to a MySQL server that offers no TLS even when a CA is configured, functions such as <code>getServerSetting</code> and <code>getMacro</code> showing server settings without a permission check, and the grant check of forwarded roles being bypassed through a forged <code>TCP_INTERSERVER</code> interface. Passwords in ODBC/JDBC connection strings being left in plain text in the bridge request URL, and login handling when a user with the same name exists in another user directory (such as LDAP), were also fixed down to the 26.3 line. On the 26.8 line, <code>Values</code> data read by streaming engines such as Kafka no longer has its SQL expressions interpreted, <code>quantileDD</code> error was fixed, CPU overhead on inserts into tables with materialized views was reduced, and the <code>normalizedQueryHashUnordered</code> function was added.</p>
+<p><strong>What to check when upgrading</strong> — If you use MySQL integrations or user and role permissions, we recommend moving to the latest patch of your LTS line. Tables in a <code>Filesystem</code> database must now be files inside the database directory, so check your paths if you use that feature.</p>
+<p>Release notice: <a href="https://github.com/ClickHouse/ClickHouse/tree/master/docs/changelogs">docs/changelogs</a></p>
+<h4 id="zed-v1310">Zed v1.31.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#zed-v1310"><span class="icon icon-link"></span></a></h4>
+<p>A code editor.</p>
+<p><strong>What changed</strong> — This is the first stable release of the 1.31 series. Windows now uses a native AppContainer sandbox, holes that allowed bypassing protected paths on macOS were closed, and network checks in the Linux sandbox were fixed. You can now choose a thinking level for Ollama models, and pick the model, profile and thinking effort per thread. The terminal highlights links on hover in mouse mode, and the Amazon Bedrock provider now discovers its model list at run time. This summary picks a subset of the commits on the 1.31 branch.</p>
+<p><strong>What to check when upgrading</strong> — Only the commit history was read, so we could not confirm whether there are breaking changes. If you run tools inside the sandbox on Windows, check their behavior once, since the sandbox mechanism changed.</p>
+<p>Release notice: None</p>
+<h4 id="pnpm-12270--12260--12250">pnpm 12.27.0 · 12.26.0 · 12.25.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#pnpm-12270--12260--12250"><span class="icon icon-link"></span></a></h4>
+<p>A Node.js package manager.</p>
+<p><strong>What changed</strong> — Three minor releases came out in one week. Starting with 12.26.0, pnpm can install command-line tools such as jq, ripgrep and the GitHub CLI from their publishers' release archives (<code>pnpm add gh@aqua:cli/cli</code>). The lockfile records the per-platform download and its checksum, and 12.27.0 adds the <code>gh-release:</code> protocol, which installs a tool from any GitHub repository's releases. 12.25.0 builds and runs Rust crates with <code>pnpm add -g crate:&#x3C;name></code> and <code>pnx crate:&#x3C;name></code>, and <code>pnpm pack</code> takes package specs like <code>npm pack</code>. On the security side: tarball, git and directory dependencies with an invalid <code>name</code> in <code>package.json</code> are refused; two URL dependencies that could share one virtual store directory were fixed; lifecycle scripts now run with <code>/bin/sh</code> by default so a bin named <code>sh</code> can no longer replace the shell; <code>pnpm view</code> strips control characters from its output; and the bundled node-gyp's tar advisory (GHSA-7c32-79xj-j3jp) was addressed.</p>
+<p><strong>What to check when upgrading</strong> — Tarball URL and git dependencies without a <code>name</code> now fail with <code>ERR_PNPM_MISSING_PACKAGE_NAME</code>, so if you use such dependencies, make sure installs still work. A named registry can no longer be called <code>aqua</code>.</p>
+<p>Release notice: <a href="https://github.com/pnpm/pnpm/blob/v12.27.0/.changeset/changelogs/pnpm%4012.27.0.md">pnpm@12.27.0</a> · <a href="https://github.com/pnpm/pnpm/blob/v12.26.0/.changeset/changelogs/pnpm%4012.26.0.md">pnpm@12.26.0</a> · <a href="https://github.com/pnpm/pnpm/blob/v12.25.0/.changeset/changelogs/pnpm%4012.25.0.md">pnpm@12.25.0</a></p>
+<h4 id="-major-electron-4561--44121--4391">🔺 Major Electron 45.6.1 · 44.12.1 · 43.9.1<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#-major-electron-4561--44121--4391"><span class="icon icon-link"></span></a></h4>
+<p>A desktop app platform.</p>
+<p><strong>What changed</strong> — All three lines picked up a large batch of fixes cherry-picked from Chromium, V8, Skia, ANGLE and others (109 on 45, about 230 on 44 and 43), along with a zstd fix. 45 and 44 retarget the native window relay when a WebContents moves to another window and draw menu bar access key underlines in the text color, and 45 fixes a dangling pointer when releasing an offscreen-rendering shared texture. The 43.9 series updates the bundled Node.js to v24.23.0.</p>
+<p><strong>What to check when upgrading</strong> — Only the commit history was read, so we could not confirm whether there are breaking changes. These releases carry many Chromium fixes, so we recommend moving to the latest patch of your line. The 45 series is a major version above the baseline (44), so check the changes in 45.0.0 separately.</p>
+<p>Release notice: None</p>
+<h4 id="oxlint-1960">Oxlint 1.96.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#oxlint-1960"><span class="icon icon-link"></span></a></h4>
+<p>A JS/TS linter.</p>
+<p><strong>What changed</strong> — Six <code>padding-around-*</code> rules were added for jest/vitest test code, enforcing blank lines around <code>describe</code> blocks, <code>beforeEach</code>/<code>beforeAll</code>/<code>afterEach</code> blocks and groups of <code>expect</code> calls, along with <code>require-template-description</code>, which requires descriptions on JSDoc template tags. <code>preserve-caught-error</code> now reports a missing catch parameter only when a new error is thrown, reducing false positives.</p>
+<p><strong>What to check when upgrading</strong> — The new rules only apply when enabled, so you can upgrade as is.</p>
+<p>Release notice: <a href="https://github.com/oxc-project/oxc/blob/main/npm/oxlint/CHANGELOG.md">npm/oxlint/CHANGELOG.md</a></p>
+<h4 id="nextjs-1650">Next.js 16.5.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#nextjs-1650"><span class="icon icon-link"></span></a></h4>
+<p>A server-rendering React framework.</p>
+<p><strong>What changed</strong> — This minor release collects nearly 980 commits since 16.4.0, and only the notable ones are picked here. In Turbopack, <code>turbopackMinifyBeforeChunking</code> (minify before splitting into chunks) and garbage collection are now on by default, and production builds gained a maximum chunk size setting. For <code>'use cache'</code>, <code>durableUseCacheEntries</code> is on by default, and blocking revalidation for <code>fetch</code> and <code>unstable_cache</code> was fixed. Experimental additions include a Go front server for <code>next start</code> and Go routes (<code>experimental.goRoutes</code>), the <code>@next/mcp</code> package with auth and tool primitives, and <code>router.experimental_prepare()</code>. The <code>experimental.lockDistDir</code> opt-out option was removed.</p>
+<p><strong>What to check when upgrading</strong> — Only the commit history was read, so we could not confirm whether there are breaking changes. If you set <code>experimental.lockDistDir: false</code>, remove it since the option is gone, and since Turbopack defaults changed, compare your build output size and chunk layout once.</p>
+<p>Release notice: None</p>
+<h4 id="-major-nx-2411">🔺 Major Nx 24.1.1<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#-major-nx-2411"><span class="icon icon-link"></span></a></h4>
+<p>A monorepo build system.</p>
+<p><strong>What changed</strong> — A patch focused on startup speed. Plugin workers no longer load the project graph and daemon client at startup, the daemon no longer blocks on package manager spawns at startup, and every Nx process no longer runs git in a repo with no remote. The Nx version is now always hashed into task hashes, and fixes cover remote cache results with links inside the workspace failing to restore and <code>nx:run-script</code> forwarding args without quoting.</p>
+<p><strong>What to check when upgrading</strong> — Only the commit history was read, so we could not confirm whether there are breaking changes. Because the Nx version is now part of task hashes, the first run after upgrading may refill the cache.</p>
+<p>Release notice: None</p>
+<h4 id="fastapi-01652">FastAPI 0.165.2<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#fastapi-01652"><span class="icon icon-link"></span></a></h4>
+<p>A Python web framework.</p>
+<p><strong>What changed</strong> — 0.165.1 fixes multiple file upload pickers in Swagger UI, and 0.165.2 fixes logging compatibility with OpenTelemetry 1.46. The docs now explain the CSRF risks of using Pydantic's <code>Json</code> type.</p>
+<p><strong>What to check when upgrading</strong> — You can upgrade as is. If you accept the <code>Json</code> type as a form field, read the newly added CSRF documentation.</p>
+<p>Release notice: <a href="https://github.com/fastapi/fastapi/blob/master/docs/en/docs/release-notes.md">release-notes.md</a></p>
+<h4 id="homebrew-7019">Homebrew 7.0.19<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#homebrew-7019"><span class="icon icon-link"></span></a></h4>
+<p>A macOS package manager.</p>
+<p><strong>What changed</strong> — For casks whose apps update themselves, Homebrew now records the newer app version and shows it in the upgrade line, and no longer reinstalls self-updating casks that are already current. <code>uninstall</code> names only real dependents and reads options from each install receipt, and <code>doctor</code> suggests <code>autoremove</code> for unlisted dependencies. Apple M6 CPU recognition, exit code 141 when piped output is closed early, and a <code>tap-info --installed</code> crash fix were also added.</p>
+<p><strong>What to check when upgrading</strong> — Only the commit history was read, so we could not confirm whether there are breaking changes. Homebrew updates itself, so there is little to do.</p>
+<p>Release notice: None</p>
+<h4 id="-major-omarchy-v460">🔺 Major Omarchy v4.6.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#-major-omarchy-v460"><span class="icon icon-link"></span></a></h4>
+<p>A configuration set that builds a Hyprland desktop on Arch Linux.</p>
+<p><strong>What changed</strong> — The boot side changed the most. UEFI Secure Boot can now be enabled as an opt-in (with documentation), and a menu to move a Limine machine to systemd-boot and Windows dual boot using an XBOOTLDR partition were added. A new Auto Dock appears only on workspaces that have a window, and the dock is now translucent by default. Hyprland VRR (variable refresh rate) is off by default, and the Epic Games Launcher can be installed alongside Steam. Opening the laptop lid now wakes the display and lock screen, and hardware support for some MacBook and HP devices was improved.</p>
+<p><strong>What to check when upgrading</strong> — Only the commit history was read, so we could not confirm whether there are breaking changes. This is a major version above the baseline (v3.8.0) with many boot loader changes, so we recommend taking a snapshot before updating.</p>
+<p>Release notice: None</p>
+<h4 id="vite-841">Vite 8.4.1<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#vite-841"><span class="icon icon-link"></span></a></h4>
+<p>A frontend build tool.</p>
+<p><strong>What changed</strong> — Fixes cover <code>mergeConfig</code> not merging per-environment configs properly and <code>bun</code> being treated as a Node builtin. The dev server's <code>this.resolve</code> now defaults to <code>external: false</code>, and environments without WASM SIMD fall back to the non-wasm es-module-lexer. Declaring CSS module sizes to Rolldown and exposing the <code>ResolvedEnvironmentOptions</code> type were also added.</p>
+<p><strong>What to check when upgrading</strong> — You can upgrade as is. If you merge several environment configs with <code>mergeConfig</code>, check that the result matches your intent.</p>
+<p>Release notice: <a href="https://github.com/vitejs/vite/blob/main/packages/vite/CHANGELOG.md">packages/vite/CHANGELOG.md</a></p>
+<h4 id="angular-2232--21227--20336">Angular 22.3.2 · 21.2.27 · 20.3.36<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#angular-2232--21227--20336"><span class="icon icon-link"></span></a></h4>
+<p>A JavaScript framework.</p>
+<p><strong>What changed</strong> — 22.3.2 is a patch with many bug fixes. It fixes hydration picking the wrong node after <code>&#x3C;ng-content></code> or <code>@let</code>, nested <code>@defer</code> blocks being dropped while the parent hydrates, and now throws a coded error when an <code>@for</code> collection is not iterable. Exposure of <code>window.opener</code> through sanitized HTML links was blocked, and fixes cover infinite numbers in signal forms, aborting in-flight <code>FetchBackend</code> requests when the injector is destroyed, and cancelling active navigations when the router is disposed. 21.2.27 and 20.3.36 contain only one fix in the <code>upgrade</code> package for downgraded component templates.</p>
+<p><strong>What to check when upgrading</strong> — You can upgrade as is. If you render user-supplied HTML via <code>innerHTML</code>, we recommend moving to 22.3.2.</p>
+<p>Release notice: <a href="https://github.com/angular/angular/blob/main/CHANGELOG.md">CHANGELOG.md</a></p>
+<h4 id="istio-1321--1315--1309">Istio 1.32.1 · 1.31.5 · 1.30.9<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#istio-1321--1315--1309"><span class="icon icon-link"></span></a></h4>
+<p>A service mesh.</p>
+<p><strong>What changed</strong> — The same security fixes landed on all three lines. AuthorizationPolicies that DENY on <code>source.trustDomains</code> were silently not enforced, and this was fixed, along with identity confusion in SAN tag classes and istiod not bounding the size of JWKS and OpenID discovery responses. Other fixes cover istiod crashing on the gateway-name label when Gateway API is disabled and panics on an xDS NACK for an unsubscribed type and on waypoint DNS clusters without endpoints, and the CA CRL is now mounted in waypoint and gateway templates.</p>
+<p><strong>What to check when upgrading</strong> — Only the commit history was read, so we could not confirm whether there are breaking changes, and we could not confirm CVE numbers. If you have DENY policies on <code>source.trustDomains</code>, they may not actually have been enforced, so we recommend upgrading right away.</p>
+<p>Release notice: None</p>
+<h4 id="nuxt-471">Nuxt 4.7.1<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#nuxt-471"><span class="icon icon-link"></span></a></h4>
+<p>A server-rendering Vue.js framework.</p>
+<p><strong>What changed</strong> — A patch that polishes the Nitro v3 server builder introduced in 4.7.0. Fixes cover mounting Nitro v2 middleware, the <code>swr</code> default, <code>matchedRoute.path</code> for legacy handlers, copying public assets before prerendering, and prerendering <code>generate.routes</code>. <code>useCookie</code> refs created outside components are now shared, and fixes cover <code>useAsyncData</code>/<code>useFetch</code> throwing on WebKit 26 and the missing entry script modulepreload. Performance improvements include building Vite environments concurrently and reusing the static app head across requests.</p>
+<p><strong>What to check when upgrading</strong> — Only the commit history was read, so we could not confirm whether there are breaking changes. If you are trying the Nitro v3 builder, we recommend moving to this patch.</p>
+<p>Release notice: None</p>
+<h4 id="prettier-3102">Prettier 3.10.2<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#prettier-3102"><span class="icon icon-link"></span></a></h4>
+<p>A code formatter.</p>
+<p><strong>What changed</strong> — A missing semicolon after a class property marked <code>// prettier-ignore</code> was fixed. <code>.eslintrc</code> is no longer inferred as YAML (<code>inferredParser</code> from <code>--file-info</code> is <code>null</code>), and Flow definite assignment assertions (<code>value!: number</code>) are supported.</p>
+<p><strong>What to check when upgrading</strong> — You can upgrade as is. If you formatted an extensionless <code>.eslintrc</code> with Prettier, you now need to specify the parser yourself.</p>
+<p>Release notice: <a href="https://github.com/prettier/prettier/blob/main/CHANGELOG.md">CHANGELOG.md</a></p>
+<h4 id="rspack-236">Rspack 2.3.6<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#rspack-236"><span class="icon icon-link"></span></a></h4>
+<p>A web bundler.</p>
+<p><strong>What changed</strong> — This combines 2.3.5 and 2.3.6. View transition names inside CSS Modules are now scoped, and import map integrity (SRI) is supported for ESM chunks. Fixes cover Module Federation providers not being restored on a legacy cache restart, string export names in RSC action entries, preserving loader metadata for inline requests, and replacing ICSS values in global keyframe names. There are many performance improvements in stats generation and loader handling.</p>
+<p><strong>What to check when upgrading</strong> — Only the commit history was read, so we could not confirm whether there are breaking changes. If you use <code>view-transition-name</code> in CSS Modules, names are now scoped, so check any code that relied on global names.</p>
+<p>Release notice: None</p>
+<h4 id="turborepo-21114">Turborepo 2.11.14<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#turborepo-21114"><span class="icon icon-link"></span></a></h4>
+<p>A JS/TS build system.</p>
+<p><strong>What changed</strong> — Despite the patch number, it adds a fair number of features. It supports the vlt package manager, and <code>turbo trace</code>, which picks only the tests affected by changed code, gained <code>turbo trace why --summary</code> to explain why a test was selected and <code>@turbo/trace</code> plugins for jest and vitest. For tool installs, it can ask an ordered list of registries and read registries from files in the repository. Files behind <code>node_modules</code> links are no longer hashed as task inputs, and a task extended without inputs keeps its default inputs.</p>
+<p><strong>What to check when upgrading</strong> — Only the commit history was read, so we could not confirm whether there are breaking changes. Task input hashing changed, so the cache may refill right after upgrading.</p>
+<p>Release notice: None</p>
+<h4 id="argo-cd-v364--v3510">Argo CD v3.6.4 · v3.5.10<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#argo-cd-v364--v3510"><span class="icon icon-link"></span></a></h4>
+<p>A Kubernetes deployment tool.</p>
+<p><strong>What changed</strong> — Both lines polish FIPS 140 mode. In FIPS 140-3 mode the server encryption key is derived with HKDF, FIPS 140-only mode uses AES-GCM with a random nonce and only compatible SSH ciphers, and Endpoints subsets are sorted with SHA-256 instead of MD5. Fixes also cover application list sorting, UI extension loading, and CSS source maps being compiled into production bundles. 3.6.4 includes a controller change, marked breaking (<code>!</code>), that excludes target resources filtered out by <code>resource.selectors</code>, and 3.5.10 includes an OCI fix that falls back to a repository-scoped request when the registry ping fails.</p>
+<p><strong>What to check when upgrading</strong> — Only the commit history was read, so we could not confirm the detailed impact. If you use <code>resource.selectors</code> on the 3.6 line, the sync targets may change, so check the diff before upgrading.</p>
+<p>Release notice: None</p>
+<h4 id="biome-2610">Biome 2.6.10<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#biome-2610"><span class="icon icon-link"></span></a></h4>
+<p>A frontend toolchain.</p>
+<p><strong>What changed</strong> — A large number of nursery (experimental) rules were added: about ten rules for the Convex backend, Vue rules (such as <code>noVueComputedPropertyCall</code>), <code>noTailwindLegacyImportant</code> for Tailwind's old <code>!important</code> syntax, TanStack Query rules, and general rules such as <code>noArrayReduce</code>, <code>useElseIf</code> and <code>useSetMethods</code>. Commands such as <code>biome check</code>, <code>lint</code> and <code>format</code> got 14–18% faster, and fixes cover Tailwind rules scanning the whole project, a regression that followed symbolic links inside <code>node_modules</code>, and several Markdown formatter issues. <code>biome migrate</code> now moves <code>"recommended": true</code> to the new <code>"preset"</code> setting.</p>
+<p><strong>What to check when upgrading</strong> — Nursery rules only apply when enabled, so you can upgrade as is. If <code>"recommended": true</code> is still in your config, run <code>biome migrate</code> once.</p>
+<p>Release notice: <a href="https://github.com/biomejs/biome/blob/main/packages/@biomejs/biome/CHANGELOG.md">CHANGELOG.md</a></p>
+<h4 id="consul-v211">Consul v2.1.1<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#consul-v211"><span class="icon icon-link"></span></a></h4>
+<p>A service discovery and configuration tool.</p>
+<p><strong>What changed</strong> — A patch centered on security fixes. It moves to <code>go-jose</code> v4 to address several advisories including GHSA-mgcc-cww5-fp2q, updates <code>golang.org/x/net</code> to resolve GO-2026-6860 and GO-2026-6866, and sets <code>Content-Type: text/plain</code> on the invalid <code>max_stale</code> error response to mitigate XSS. It also fixes an invalid value such as <code>yes</code> in <code>CONSUL_HTTP_SSL_VERIFY</code> disabling certificate verification, and the gRPC resource commands not verifying TLS certificates. On the bug side, fixes cover a deadlock that stalled cluster peering streams after a server restart, a deadlock between snapshot restore and streaming subscriptions, and a collapse in catalog write throughput.</p>
+<p><strong>What to check when upgrading</strong> — With many security fixes, we recommend upgrading right away. Leaving <code>P-256</code> out of <code>TLS.Outgoing.ECDHCurves</code> in the mesh config is now rejected, so check that setting if you use it.</p>
+<p>Release notice: <a href="https://github.com/hashicorp/consul/blob/v2.1.1/CHANGELOG.md">CHANGELOG.md</a></p>
+<h4 id="flutter-3502">Flutter 3.50.2<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#flutter-3502"><span class="icon icon-link"></span></a></h4>
+<p>A native app framework.</p>
+<p><strong>What changed</strong> — A hotfix. It fixes a Windows crash when the IO and raster threads do GPU work concurrently, performance and lockup issues with the new Linux rendering, and iOS apps crashing when a plugin sends a message after the engine has shut down. <code>flutter test --platform=chrome</code> re-downloading assets for every test suite was also fixed. <code>flutter_tools</code> no longer retains credentials embedded in the Flutter SDK repository URL and <code>FLUTTER_GIT_URL</code>, and Dart was updated to 3.14.2.</p>
+<p><strong>What to check when upgrading</strong> — You can upgrade as is. If you fetched the Flutter SDK using a repository URL with a token in it, we recommend moving to this version.</p>
+<p>Release notice: <a href="https://github.com/flutter/flutter/blob/3.50.2/CHANGELOG.md">CHANGELOG.md</a></p>
+<h4 id="jotai-310">Jotai 3.1.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#jotai-310"><span class="icon icon-link"></span></a></h4>
+<p>A React state management library.</p>
+<p><strong>What changed</strong> — The remaining deprecated utilities, <code>useReducerAtom</code> and <code>freezeAtomCreator</code>, were removed, and the v3 migration guide now explains their replacements. Fixes cover a value set while hidden by React <code>Activity</code> not showing when it becomes visible again, <code>store.set</code> failing to detect a change, and dependencies being pruned incorrectly when a superseded promise settles.</p>
+<p><strong>What to check when upgrading</strong> — This summary is based only on the change history. If you use <code>useReducerAtom</code> or <code>freezeAtomCreator</code>, imports break in 3.1.0, so switch to the replacements in the migration guide before upgrading.</p>
+<p>Release notice: None</p>
+<h4 id="ollama-v04021">ollama v0.40.21<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#ollama-v04021"><span class="icon icon-link"></span></a></h4>
+<p>A tool for running open models locally.</p>
+<p><strong>What changed</strong> — This combines v0.40.20 and v0.40.21. The molmo3 model is supported on MLX, including grounding. The OpenAI-compatible API now sends an SSE error frame and <code>[DONE]</code> when an error occurs mid-stream, and generates unique response IDs. Gemma 4 tool calls missing a closing brace are repaired or reported, and Gemma 4's larger declared image budgets are honored. The Claude and ChatGPT switches were removed from the macOS menu bar.</p>
+<p><strong>What to check when upgrading</strong> — Only the commit history was read, so we could not confirm whether there are breaking changes. If you handle stream errors from the OpenAI-compatible API yourself, check the error frame format.</p>
+<p>Release notice: None</p>
+<h4 id="react-native-skia-v3140">React Native Skia v3.14.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#react-native-skia-v3140"><span class="icon icon-link"></span></a></h4>
+<p>The Skia graphics library for React Native.</p>
+<p><strong>What changed</strong> — Error handling was reorganized. Native code and the decoding, compiling and GPU factories throw named Skia errors, readbacks resolve with data or reject with a named error, and WebGPU device loss is followed. <code>MakeFromEncodedAsync</code> for decoding images off the JS thread and exposure of GPU memory budgets to JS were added. Fixes cover missing glyphs in <code>&#x3C;TextPath></code>, anti-aliasing of Group clips on native, and <code>TypefaceFontProvider</code> not being accepted where a <code>FontMgr</code> is expected.</p>
+<p><strong>What to check when upgrading</strong> — Only the commit history was read, so we could not confirm whether there are breaking changes. If you distinguish Skia errors by their message strings, check your code since they are now named errors.</p>
+<p>Release notice: None</p>
+<h4 id="rolldown-140">Rolldown 1.4.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#rolldown-140"><span class="icon icon-link"></span></a></h4>
+<p>A JS/TS bundler.</p>
+<p><strong>What changed</strong> — Rolldown now supports <code>import defer</code>, which delays a module's evaluation until it is actually used, through <code>experimental.importDefer</code>, and keeps the deferred evaluation in one-chunk and multi-chunk builds, import cycles, top-level <code>await</code>, and CommonJS and JSON modules. An experimental persistent scan cache was added, and <code>experimental.nativeMagicString</code> is now on by default with the option removed. Repeated <code>require()</code> of the same ES module returns the same object, and output files are written in parallel. Many bugs around top-level <code>await</code> in code splitting, CommonJS export resolution and HMR were fixed.</p>
+<p><strong>What to check when upgrading</strong> — If your config sets <code>experimental.nativeMagicString</code>, remove it since the option was removed. The docs now state that ES5 output is not supported.</p>
+<p>Release notice: <a href="https://github.com/rolldown/rolldown/blob/main/CHANGELOG.md">CHANGELOG.md</a></p>
+<h4 id="-major-storybook-1102--10610">🔺 Major Storybook 11.0.2 · 10.6.10<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#-major-storybook-1102--10610"><span class="icon icon-link"></span></a></h4>
+<p>A UI component development tool.</p>
+<p><strong>What changed</strong> — Major version 11.0 is out. It focuses on UI development for both humans and AI agents, highlighting automated setup and upgrades, typesafe stories, fast component testing and agentic UI review. The cleanup is just as large. It requires Node.js 22.12 or later and TypeScript 5.9 or later, supports only Angular 21 and later, and removes support for Create React App, Yarn PnP and test-runner, as well as the <code>storybook ai</code> command. Deprecated APIs such as <code>ExternalDocs</code>, <code>viewport.defaultViewport</code>, <code>argTypes</code> <code>defaultValue</code>, and <code>argTypes</code> in the render and decorator context were removed, and <code>@storybook/nextjs</code> is deprecated with removal planned for 12. 11.0.2 brings performance improvements in the Vitest addon and the Vite builder and fixes the dev server growing in memory on every edit, and 10.6.10 fixes the import order of the React Native entrypoint.</p>
+<p><strong>What to check when upgrading</strong> — This is a breaking release a major version above the baseline (10.4). Align your Node.js and TypeScript versions first, then check the results of the automigrations applied by the upgrade command and whether you use any removed APIs before upgrading. If you test stories with test-runner, its support has ended, so prepare to move to another approach such as the Vitest addon.</p>
+<p>Release notice: <a href="https://github.com/storybookjs/storybook/blob/next/CHANGELOG.md">CHANGELOG.md</a></p>
+<h4 id="vue-router-561--560">Vue Router 5.6.1 · 5.6.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#vue-router-561--560"><span class="icon icon-link"></span></a></h4>
+<p>A Vue.js routing library.</p>
+<p><strong>What changed</strong> — 5.6.0 rewrites the experimental data loaders. <code>defineColadaLoader()</code> now takes a function that returns Pinia Colada query options, loader options such as <code>lazy</code>, <code>server</code> and <code>errors</code> move to the last argument, and the data loaders' <code>commit</code> option was removed, leaving <code>'after-load'</code> as the only behavior. Path case sensitivity (<code>caseSensitive</code>) now defaults to <code>false</code> and warns when unset, and the unplugin gained a <code>trailingSlash</code> option. 5.6.1 skips in-component guards during SSR and fixes segment decoding in PascalCase route names.</p>
+<p><strong>What to check when upgrading</strong> — If you use the experimental data loaders (<code>defineColadaLoader</code>, <code>defineBasicLoader</code>), you need to update the call shape and the <code>commit</code> option. If you don't use that feature, you can upgrade as is.</p>
+<p>Release notice: <a href="https://github.com/vuejs/router/blob/main/packages/router/CHANGELOG.md">packages/router/CHANGELOG.md</a></p>
+<h3 id="wrapping-up">Wrapping Up<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#wrapping-up"><span class="icon icon-link"></span></a></h3>
+<p>Next.js brought in several experimental features with 16.5.0 (the Go server and <code>@next/mcp</code>), so it is worth watching how they change in the next minor. Storybook's change history states that <code>@storybook/nextjs</code> is planned for removal in 12.</p>
+<p>Three releases were left out of the body because we could not confirm their changes (skipped): Oxfmt 0.81.0 (its CHANGELOG says "No significant changes"), Visual Studio Code 1.149.0 (no readable release notes, and the change history was too large to summarize), and Terraform 1.17.3 (its CHANGELOG entry is empty and the change history contains only Go 1.26.11 and OpenTelemetry dependency updates).</p>
+<p>The 11 failed checks are sources based on official websites that we could not read because the hosts are blocked on the session network (proxy 403): Expo SDK, GraalVM, JDK, Android, Boundary, Cursor, GitButler, Manus, Swift, Ubuntu and Xcode.</p>
+<p>Method: based on npm/PyPI/git tags (GitHub release bodies not accessed)</p>14:["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"post-prose","dangerouslySetInnerHTML":{"__html":"$23"}}]}]
+15:["$","nav",null,{"aria-label":"Previous / Next","className":"border-line mt-11 grid grid-cols-1 gap-3.5 border-t pt-7 sm:grid-cols-2","children":[["$","$L11",null,{"href":"/en/posts/2026-12-05-rag-cag-kag","className":"group border-line bg-surface hover:border-accent flex flex-col gap-1.5 rounded-xl border px-[18px] py-4 transition-colors","rel":"prev","children":[["$","span",null,{"className":"text-accent flex items-center gap-1.5 font-mono text-[12px]","children":[["$","$L24",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"h-3.5 w-3.5","aria-hidden":"true"}],"Previous"]}],["$","span",null,{"className":"text-ink group-hover:text-accent text-[15px] leading-snug font-bold","children":"RAG vs CAG vs KAG — Three Ways to Give an LLM Knowledge It Never Saw, and When to Use Each"}]]}],["$","$L11",null,{"href":"/en/posts/2026-12-06-meta-prompting-harness","className":"group border-line bg-surface hover:border-accent flex flex-col items-end gap-1.5 rounded-xl border px-[18px] py-4 text-right transition-colors","rel":"next","children":[["$","span",null,{"className":"text-accent flex items-center gap-1.5 font-mono text-[12px]","children":["Next",["$","$L24",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"h-3.5 w-3.5","aria-hidden":"true"}]]}],["$","span",null,{"className":"text-ink group-hover:text-accent text-[15px] leading-snug font-bold","children":"A Prompt That Carves Prompts — Principles and Evidence of Meta-Prompting"}]]}]]}]
+16:["$","div",null,{"className":"hidden lg:block","children":["$","$L25",null,{"headings":[{"id":"️-tldr","text":"✍️ TL;DR","depth":2},{"id":"this-week-at-a-glance","text":"This Week at a Glance","depth":2},{"id":"changes-by-package","text":"Changes by Package","depth":2},{"id":"nodejs-v26140--v24230","text":"Node.js v26.14.0 · v24.23.0","depth":3},{"id":"astro-7414","text":"astro 7.4.14","depth":3},{"id":"clickhouse-v2685612-lts--v263776-lts","text":"ClickHouse v26.8.56.12-lts · v26.3.77.6-lts","depth":3},{"id":"zed-v1310","text":"Zed v1.31.0","depth":3},{"id":"pnpm-12270--12260--12250","text":"pnpm 12.27.0 · 12.26.0 · 12.25.0","depth":3},{"id":"-major-electron-4561--44121--4391","text":"🔺 Major Electron 45.6.1 · 44.12.1 · 43.9.1","depth":3},{"id":"oxlint-1960","text":"Oxlint 1.96.0","depth":3},{"id":"nextjs-1650","text":"Next.js 16.5.0","depth":3},{"id":"-major-nx-2411","text":"🔺 Major Nx 24.1.1","depth":3},{"id":"fastapi-01652","text":"FastAPI 0.165.2","depth":3},{"id":"homebrew-7019","text":"Homebrew 7.0.19","depth":3},{"id":"-major-omarchy-v460","text":"🔺 Major Omarchy v4.6.0","depth":3},{"id":"vite-841","text":"Vite 8.4.1","depth":3},{"id":"angular-2232--21227--20336","text":"Angular 22.3.2 · 21.2.27 · 20.3.36","depth":3},{"id":"istio-1321--1315--1309","text":"Istio 1.32.1 · 1.31.5 · 1.30.9","depth":3},{"id":"nuxt-471","text":"Nuxt 4.7.1","depth":3},{"id":"prettier-3102","text":"Prettier 3.10.2","depth":3},{"id":"rspack-236","text":"Rspack 2.3.6","depth":3},{"id":"turborepo-21114","text":"Turborepo 2.11.14","depth":3},{"id":"argo-cd-v364--v3510","text":"Argo CD v3.6.4 · v3.5.10","depth":3},{"id":"biome-2610","text":"Biome 2.6.10","depth":3},{"id":"consul-v211","text":"Consul v2.1.1","depth":3},{"id":"flutter-3502","text":"Flutter 3.50.2","depth":3},{"id":"jotai-310","text":"Jotai 3.1.0","depth":3},{"id":"ollama-v04021","text":"ollama v0.40.21","depth":3},{"id":"react-native-skia-v3140","text":"React Native Skia v3.14.0","depth":3},{"id":"rolldown-140","text":"Rolldown 1.4.0","depth":3},{"id":"-major-storybook-1102--10610","text":"🔺 Major Storybook 11.0.2 · 10.6.10","depth":3},{"id":"vue-router-561--560","text":"Vue Router 5.6.1 · 5.6.0","depth":3},{"id":"wrapping-up","text":"Wrapping Up","depth":2}],"title":"Contents"}]}]
+17:["$","script","script-0",{"src":"/_next/static/chunks/43zhedf-8k_d8.js","async":true}]
+18:["$","$L26",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+22:true
+9:300
+27:null
+9:C
+21:0
+b:"$undefined"
+7:"$undefined"
+20:"$undefined"
+19:"$undefined"

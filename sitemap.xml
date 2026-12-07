@@ -1834,4 +1834,22 @@
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
+<url>
+<loc>https://seungahhong.github.io/ko/posts/2026-12-06-package-release-weekly/</loc>
+<xhtml:link rel="alternate" hreflang="ko" href="https://seungahhong.github.io/ko/posts/2026-12-06-package-release-weekly/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://seungahhong.github.io/en/posts/2026-12-06-package-release-weekly/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://seungahhong.github.io/ko/posts/2026-12-06-package-release-weekly/" />
+<lastmod>2026-12-06</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://seungahhong.github.io/en/posts/2026-12-06-package-release-weekly/</loc>
+<xhtml:link rel="alternate" hreflang="ko" href="https://seungahhong.github.io/ko/posts/2026-12-06-package-release-weekly/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://seungahhong.github.io/en/posts/2026-12-06-package-release-weekly/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://seungahhong.github.io/ko/posts/2026-12-06-package-release-weekly/" />
+<lastmod>2026-12-06</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
 </urlset>
