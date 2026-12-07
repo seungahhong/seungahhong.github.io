@@ -1,34 +1,30 @@
 {
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "rangeDays": 90,
   "items": [
     {
       "slug": "2026-06-02-LLM-WIKI",
-      "views": 100
+      "views": 102
     },
     {
       "slug": "2026-06-04-fe-harness",
-      "views": 88
+      "views": 85
     },
     {
       "slug": "2026-09-19-react-router-v8",
-      "views": 37
+      "views": 38
     },
     {
       "slug": "2026-10-17-package-release-weekly",
-      "views": 30
+      "views": 31
     },
     {
       "slug": "2023-04-02-playwright",
       "views": 25
     },
     {
-      "slug": "2026-07-13-vite8.0",
-      "views": 23
-    },
-    {
       "slug": "2026-11-07-package-release-weekly",
-      "views": 23
+      "views": 24
     },
     {
       "slug": "2026-11-14-package-release-weekly",
@@ -36,6 +32,10 @@
     },
     {
       "slug": "2026-06-01-RAG",
+      "views": 22
+    },
+    {
+      "slug": "2026-07-13-vite8.0",
       "views": 22
     },
     {
@@ -47,7 +47,7 @@
       "views": 20
     },
     {
-      "slug": "2026-07-14-typescript7.0",
+      "slug": "2026-09-15-vitest5",
       "views": 20
     },
     {
@@ -55,15 +55,19 @@
       "views": 20
     },
     {
-      "slug": "2026-09-15-vitest5",
+      "slug": "2026-07-14-typescript7.0",
       "views": 19
     },
     {
       "slug": "2026-10-22-tanstack-start",
-      "views": 17
+      "views": 18
     },
     {
       "slug": "2025-09-07-vite7.0",
+      "views": 17
+    },
+    {
+      "slug": "2024-11-23-nextjs-v15-migration",
       "views": 16
     },
     {
@@ -71,15 +75,11 @@
       "views": 15
     },
     {
-      "slug": "2024-11-23-nextjs-v15-migration",
+      "slug": "2024-01-14-cors",
       "views": 15
     },
     {
       "slug": "2020-02-16-winapi",
-      "views": 14
-    },
-    {
-      "slug": "2024-01-14-cors",
       "views": 14
     },
     {
@@ -131,10 +131,6 @@
       "views": 10
     },
     {
-      "slug": "2022-06-14-jotai",
-      "views": 10
-    },
-    {
       "slug": "2023-06-30-react-query-v4",
       "views": 10
     },
@@ -143,15 +139,7 @@
       "views": 10
     },
     {
-      "slug": "2024-01-27-react-v18-migration",
-      "views": 10
-    },
-    {
       "slug": "2024-03-18-pnpm",
-      "views": 10
-    },
-    {
-      "slug": "2026-07-05-meta-harness",
       "views": 10
     },
     {
@@ -167,11 +155,19 @@
       "views": 9
     },
     {
+      "slug": "2024-01-27-react-v18-migration",
+      "views": 9
+    },
+    {
       "slug": "2024-05-12-development-improvements",
       "views": 9
     },
     {
       "slug": "2025-06-28-figma-mcp-link",
+      "views": 9
+    },
+    {
+      "slug": "2026-07-05-meta-harness",
       "views": 9
     },
     {
@@ -196,6 +192,10 @@
     },
     {
       "slug": "2022-01-08-webassembly",
+      "views": 8
+    },
+    {
+      "slug": "2022-06-14-jotai",
       "views": 8
     },
     {
@@ -247,6 +247,10 @@
       "views": 7
     },
     {
+      "slug": "2026-11-23-package-release-weekly",
+      "views": 7
+    },
+    {
       "slug": "2020-02-17-c-c++",
       "views": 6
     },
@@ -287,11 +291,19 @@
       "views": 6
     },
     {
+      "slug": "2026-11-29-package-release-weekly",
+      "views": 6
+    },
+    {
       "slug": "2020-04-12-webtools",
       "views": 5
     },
     {
       "slug": "2022-02-13-react17",
+      "views": 5
+    },
+    {
+      "slug": "2022-03-07-redux-saga",
       "views": 5
     },
     {
@@ -315,7 +327,7 @@
       "views": 5
     },
     {
-      "slug": "2026-11-23-package-release-weekly",
+      "slug": "2026-12-06-meta-prompting-harness",
       "views": 5
     },
     {
@@ -328,10 +340,6 @@
     },
     {
       "slug": "2022-01-16-typescript",
-      "views": 4
-    },
-    {
-      "slug": "2022-03-07-redux-saga",
       "views": 4
     },
     {
@@ -379,12 +387,12 @@
       "views": 3
     },
     {
-      "slug": "2026-11-29-package-release-weekly",
-      "views": 3
-    },
-    {
       "slug": "2022-05-30-form",
       "views": 2
+    },
+    {
+      "slug": "2026-12-05-rag-cag-kag",
+      "views": 1
     }
   ]
 }
