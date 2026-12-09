@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "rangeDays": 90,
   "items": [
     {
       "slug": "2026-06-02-LLM-WIKI",
-      "views": 103
+      "views": 107
     },
     {
       "slug": "2026-06-04-fe-harness",
-      "views": 84
+      "views": 85
     },
     {
       "slug": "2026-09-19-react-router-v8",
@@ -64,7 +64,7 @@
     },
     {
       "slug": "2025-09-07-vite7.0",
-      "views": 17
+      "views": 18
     },
     {
       "slug": "2022-07-25-msw",
@@ -91,10 +91,6 @@
       "views": 13
     },
     {
-      "slug": "2026-08-23-ai-native-sdlc-playbook",
-      "views": 13
-    },
-    {
       "slug": "2026-11-16-package-release-weekly",
       "views": 13
     },
@@ -104,6 +100,10 @@
     },
     {
       "slug": "2024-04-28-esbuild",
+      "views": 12
+    },
+    {
+      "slug": "2026-08-23-ai-native-sdlc-playbook",
       "views": 12
     },
     {
@@ -151,6 +151,10 @@
       "views": 10
     },
     {
+      "slug": "2026-11-29-package-release-weekly",
+      "views": 10
+    },
+    {
       "slug": "2024-01-27-react-v18-migration",
       "views": 9
     },
@@ -179,10 +183,6 @@
       "views": 9
     },
     {
-      "slug": "2026-11-29-package-release-weekly",
-      "views": 9
-    },
-    {
       "slug": "2020-01-01-pdf",
       "views": 8
     },
@@ -196,10 +196,6 @@
     },
     {
       "slug": "2022-01-08-webassembly",
-      "views": 8
-    },
-    {
-      "slug": "2022-06-14-jotai",
       "views": 8
     },
     {
@@ -223,10 +219,6 @@
       "views": 8
     },
     {
-      "slug": "2026-08-22-delete-and-verify",
-      "views": 8
-    },
-    {
       "slug": "2026-09-17-ai-native-revenue-org",
       "views": 8
     },
@@ -247,6 +239,10 @@
       "views": 7
     },
     {
+      "slug": "2022-06-14-jotai",
+      "views": 7
+    },
+    {
       "slug": "2022-07-24-jest",
       "views": 7
     },
@@ -259,7 +255,7 @@
       "views": 7
     },
     {
-      "slug": "2026-08-26-agent-skills",
+      "slug": "2026-08-22-delete-and-verify",
       "views": 7
     },
     {
@@ -295,6 +291,14 @@
       "views": 6
     },
     {
+      "slug": "2025-06-29-vite6.0",
+      "views": 6
+    },
+    {
+      "slug": "2026-08-26-agent-skills",
+      "views": 6
+    },
+    {
       "slug": "2026-09-05-frontier-development-teams",
       "views": 6
     },
@@ -320,10 +324,6 @@
     },
     {
       "slug": "2022-03-29-canvas",
-      "views": 5
-    },
-    {
-      "slug": "2025-06-29-vite6.0",
       "views": 5
     },
     {
