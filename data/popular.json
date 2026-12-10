@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "rangeDays": 90,
   "items": [
     {
@@ -8,11 +8,11 @@
     },
     {
       "slug": "2026-06-04-fe-harness",
-      "views": 85
+      "views": 84
     },
     {
       "slug": "2026-09-19-react-router-v8",
-      "views": 38
+      "views": 40
     },
     {
       "slug": "2026-10-17-package-release-weekly",
@@ -23,8 +23,16 @@
       "views": 25
     },
     {
+      "slug": "2026-11-05-claude-code-team-code-review",
+      "views": 24
+    },
+    {
       "slug": "2026-11-07-package-release-weekly",
       "views": 24
+    },
+    {
+      "slug": "2026-07-13-vite8.0",
+      "views": 23
     },
     {
       "slug": "2026-11-14-package-release-weekly",
@@ -35,23 +43,11 @@
       "views": 22
     },
     {
-      "slug": "2026-07-13-vite8.0",
-      "views": 22
-    },
-    {
-      "slug": "2026-11-05-claude-code-team-code-review",
+      "slug": "2026-09-15-vitest5",
       "views": 21
     },
     {
-      "slug": "2026-06-03-claude-marketplace",
-      "views": 20
-    },
-    {
       "slug": "2026-07-14-typescript7.0",
-      "views": 20
-    },
-    {
-      "slug": "2026-09-15-vitest5",
       "views": 20
     },
     {
@@ -60,22 +56,30 @@
     },
     {
       "slug": "2026-10-22-tanstack-start",
+      "views": 20
+    },
+    {
+      "slug": "2026-06-03-claude-marketplace",
       "views": 19
     },
     {
+      "slug": "2024-11-23-nextjs-v15-migration",
+      "views": 17
+    },
+    {
       "slug": "2025-09-07-vite7.0",
-      "views": 18
+      "views": 17
     },
     {
       "slug": "2022-07-25-msw",
       "views": 16
     },
     {
-      "slug": "2024-11-23-nextjs-v15-migration",
-      "views": 16
+      "slug": "2024-01-14-cors",
+      "views": 15
     },
     {
-      "slug": "2024-01-14-cors",
+      "slug": "2026-11-16-package-release-weekly",
       "views": 15
     },
     {
@@ -91,7 +95,7 @@
       "views": 13
     },
     {
-      "slug": "2026-11-16-package-release-weekly",
+      "slug": "2026-08-23-ai-native-sdlc-playbook",
       "views": 13
     },
     {
@@ -100,10 +104,6 @@
     },
     {
       "slug": "2024-04-28-esbuild",
-      "views": 12
-    },
-    {
-      "slug": "2026-08-23-ai-native-sdlc-playbook",
       "views": 12
     },
     {
@@ -171,15 +171,11 @@
       "views": 9
     },
     {
-      "slug": "2026-08-25-agentic-code-quality",
-      "views": 9
-    },
-    {
-      "slug": "2026-09-06-skills-governance",
-      "views": 9
-    },
-    {
       "slug": "2026-09-16-token-roles-agent-design",
+      "views": 9
+    },
+    {
+      "slug": "2026-11-23-package-release-weekly",
       "views": 9
     },
     {
@@ -219,11 +215,15 @@
       "views": 8
     },
     {
+      "slug": "2026-09-06-skills-governance",
+      "views": 8
+    },
+    {
       "slug": "2026-09-17-ai-native-revenue-org",
       "views": 8
     },
     {
-      "slug": "2026-11-23-package-release-weekly",
+      "slug": "2026-12-06-meta-prompting-harness",
       "views": 8
     },
     {
@@ -259,7 +259,7 @@
       "views": 7
     },
     {
-      "slug": "2026-12-06-meta-prompting-harness",
+      "slug": "2026-08-25-agentic-code-quality",
       "views": 7
     },
     {
@@ -295,11 +295,11 @@
       "views": 6
     },
     {
-      "slug": "2026-08-26-agent-skills",
+      "slug": "2026-07-31-context-engineering-claude5",
       "views": 6
     },
     {
-      "slug": "2026-09-05-frontier-development-teams",
+      "slug": "2026-08-26-agent-skills",
       "views": 6
     },
     {
@@ -327,7 +327,7 @@
       "views": 5
     },
     {
-      "slug": "2026-07-31-context-engineering-claude5",
+      "slug": "2026-09-05-frontier-development-teams",
       "views": 5
     },
     {
@@ -387,16 +387,16 @@
       "views": 3
     },
     {
+      "slug": "2026-12-05-rag-cag-kag",
+      "views": 3
+    },
+    {
       "slug": "2022-05-30-form",
       "views": 2
     },
     {
-      "slug": "2026-12-05-rag-cag-kag",
-      "views": 2
-    },
-    {
       "slug": "2026-12-06-package-release-weekly",
-      "views": 1
+      "views": 2
     }
   ]
 }
