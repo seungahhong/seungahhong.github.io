@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "rangeDays": 90,
   "items": [
     {
       "slug": "2026-06-02-LLM-WIKI",
-      "views": 107
+      "views": 108
     },
     {
       "slug": "2026-06-04-fe-harness",
-      "views": 84
+      "views": 83
     },
     {
       "slug": "2026-09-19-react-router-v8",
@@ -24,22 +24,22 @@
     },
     {
       "slug": "2026-11-05-claude-code-team-code-review",
-      "views": 24
+      "views": 25
+    },
+    {
+      "slug": "2026-11-14-package-release-weekly",
+      "views": 25
     },
     {
       "slug": "2026-11-07-package-release-weekly",
       "views": 24
     },
     {
-      "slug": "2026-07-13-vite8.0",
-      "views": 23
-    },
-    {
-      "slug": "2026-11-14-package-release-weekly",
-      "views": 23
-    },
-    {
       "slug": "2026-06-01-RAG",
+      "views": 22
+    },
+    {
+      "slug": "2026-07-13-vite8.0",
       "views": 22
     },
     {
@@ -47,11 +47,11 @@
       "views": 21
     },
     {
-      "slug": "2026-07-14-typescript7.0",
-      "views": 20
+      "slug": "2026-10-11-brownfield-agentic-engineering",
+      "views": 21
     },
     {
-      "slug": "2026-10-11-brownfield-agentic-engineering",
+      "slug": "2026-07-14-typescript7.0",
       "views": 20
     },
     {
@@ -107,6 +107,10 @@
       "views": 12
     },
     {
+      "slug": "2024-12-05-react-v19",
+      "views": 12
+    },
+    {
       "slug": "2026-09-13-writing-specs-for-agents",
       "views": 12
     },
@@ -119,7 +123,7 @@
       "views": 11
     },
     {
-      "slug": "2024-12-05-react-v19",
+      "slug": "2026-11-29-package-release-weekly",
       "views": 11
     },
     {
@@ -151,8 +155,12 @@
       "views": 10
     },
     {
-      "slug": "2026-11-29-package-release-weekly",
+      "slug": "2026-12-06-meta-prompting-harness",
       "views": 10
+    },
+    {
+      "slug": "2023-08-26-react-hook-form-v7",
+      "views": 9
     },
     {
       "slug": "2024-01-27-react-v18-migration",
@@ -203,10 +211,6 @@
       "views": 8
     },
     {
-      "slug": "2023-08-26-react-hook-form-v7",
-      "views": 8
-    },
-    {
       "slug": "2024-03-17-remove-unused-dependencies",
       "views": 8
     },
@@ -220,10 +224,6 @@
     },
     {
       "slug": "2026-09-17-ai-native-revenue-org",
-      "views": 8
-    },
-    {
-      "slug": "2026-12-06-meta-prompting-harness",
       "views": 8
     },
     {
@@ -252,6 +252,10 @@
     },
     {
       "slug": "2023-08-27-nextjs-v13",
+      "views": 7
+    },
+    {
+      "slug": "2025-06-29-vite6.0",
       "views": 7
     },
     {
@@ -291,10 +295,6 @@
       "views": 6
     },
     {
-      "slug": "2025-06-29-vite6.0",
-      "views": 6
-    },
-    {
       "slug": "2026-07-31-context-engineering-claude5",
       "views": 6
     },
@@ -327,8 +327,8 @@
       "views": 5
     },
     {
-      "slug": "2026-09-05-frontier-development-teams",
-      "views": 5
+      "slug": "2021-12-01-deno",
+      "views": 4
     },
     {
       "slug": "2022-01-09-graphql",
@@ -359,15 +359,19 @@
       "views": 4
     },
     {
+      "slug": "2026-09-05-frontier-development-teams",
+      "views": 4
+    },
+    {
+      "slug": "2026-12-05-rag-cag-kag",
+      "views": 4
+    },
+    {
       "slug": "2020-02-14-mssql",
       "views": 3
     },
     {
       "slug": "2020-09-12-fe-performance",
-      "views": 3
-    },
-    {
-      "slug": "2021-12-01-deno",
       "views": 3
     },
     {
@@ -387,15 +391,11 @@
       "views": 3
     },
     {
-      "slug": "2026-12-05-rag-cag-kag",
+      "slug": "2026-12-06-package-release-weekly",
       "views": 3
     },
     {
       "slug": "2022-05-30-form",
-      "views": 2
-    },
-    {
-      "slug": "2026-12-06-package-release-weekly",
       "views": 2
     }
   ]
