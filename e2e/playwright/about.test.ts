@@ -88,8 +88,8 @@ test.describe('about page', () => {
       // 치환되지 않은 자리표시자가 그대로 노출되면 안 된다.
       expect(body).not.toMatch(/\{\{?\s*(count|year|postCount)\s*\}?\}/);
 
-      // 편수는 한국어 원문 기준(100)이지 원문+번역(200)이 아니다.
-      expect(body).toMatch(/\b100\b/);
+      // 편수는 한국어 원문 기준(102)이지 원문+번역(204)이 아니다.
+      expect(body).toMatch(/\b102\b/);
       expect(body).toMatch(/\b2020\b/);
     },
   );
