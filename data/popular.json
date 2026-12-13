@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-13",
   "rangeDays": 90,
   "items": [
     {
@@ -35,19 +35,23 @@
       "views": 24
     },
     {
+      "slug": "2026-06-01-RAG",
+      "views": 23
+    },
+    {
       "slug": "2026-07-13-vite8.0",
       "views": 23
     },
     {
-      "slug": "2026-06-01-RAG",
+      "slug": "2026-09-15-vitest5",
       "views": 22
     },
     {
-      "slug": "2026-09-15-vitest5",
-      "views": 21
+      "slug": "2026-10-11-brownfield-agentic-engineering",
+      "views": 22
     },
     {
-      "slug": "2026-10-11-brownfield-agentic-engineering",
+      "slug": "2026-10-22-tanstack-start",
       "views": 21
     },
     {
@@ -59,16 +63,12 @@
       "views": 20
     },
     {
-      "slug": "2026-10-22-tanstack-start",
-      "views": 20
+      "slug": "2024-11-23-nextjs-v15-migration",
+      "views": 18
     },
     {
       "slug": "2025-09-07-vite7.0",
       "views": 18
-    },
-    {
-      "slug": "2024-11-23-nextjs-v15-migration",
-      "views": 17
     },
     {
       "slug": "2022-07-25-msw",
@@ -107,15 +107,15 @@
       "views": 13
     },
     {
+      "slug": "2026-12-06-meta-prompting-harness",
+      "views": 13
+    },
+    {
       "slug": "2022-08-07-cypress",
       "views": 12
     },
     {
       "slug": "2024-04-28-esbuild",
-      "views": 12
-    },
-    {
-      "slug": "2026-09-13-writing-specs-for-agents",
       "views": 12
     },
     {
@@ -127,11 +127,11 @@
       "views": 11
     },
     {
-      "slug": "2026-11-29-package-release-weekly",
+      "slug": "2026-09-13-writing-specs-for-agents",
       "views": 11
     },
     {
-      "slug": "2026-12-06-meta-prompting-harness",
+      "slug": "2026-11-29-package-release-weekly",
       "views": 11
     },
     {
@@ -157,6 +157,10 @@
     {
       "slug": "2026-11-22-test-layering-harness",
       "views": 10
+    },
+    {
+      "slug": "2022-12-30-react-query",
+      "views": 9
     },
     {
       "slug": "2023-08-26-react-hook-form-v7",
@@ -203,10 +207,6 @@
       "views": 8
     },
     {
-      "slug": "2022-12-30-react-query",
-      "views": 8
-    },
-    {
       "slug": "2023-07-22-zustand",
       "views": 8
     },
@@ -224,6 +224,10 @@
     },
     {
       "slug": "2026-09-17-ai-native-revenue-org",
+      "views": 8
+    },
+    {
+      "slug": "2026-12-06-package-release-weekly",
       "views": 8
     },
     {
@@ -267,10 +271,6 @@
       "views": 7
     },
     {
-      "slug": "2026-12-06-package-release-weekly",
-      "views": 7
-    },
-    {
       "slug": "2020-02-17-c-c++",
       "views": 6
     },
@@ -284,10 +284,6 @@
     },
     {
       "slug": "2022-06-08-react18",
-      "views": 6
-    },
-    {
-      "slug": "2023-01-01-fe-process",
       "views": 6
     },
     {
@@ -324,6 +320,10 @@
     },
     {
       "slug": "2022-07-23-emotion",
+      "views": 5
+    },
+    {
+      "slug": "2023-01-01-fe-process",
       "views": 5
     },
     {
