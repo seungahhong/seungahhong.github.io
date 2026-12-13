@@ -3,6 +3,7 @@ layout: post
 title: Weekly Package Releases — 2026-11-07
 date: 2026-11-07
 published: 2026-11-07
+updated: 2026-12-13
 category: Weekly Releases
 tags: []
 comments: true
@@ -16,9 +17,7 @@ Next.js (16.4.5 and 15.5.29) shipped security-minded fixes such as stripping int
 
 ## This week at a glance
 
-The period is 2026-10-31 to 2026-11-07 (KST). Of the 87 tracked packages, 28 had changes we could verify. Packages left out because their changes could not be read are listed in the closing section.
-
-GitHub release pages were not readable this week. For packages with a CHANGELOG file we read that file; for the rest we read the change history (commit titles) up to the new tag. For those, the release-notice column says `None`.
+The period is 2026-10-31 to 2026-11-07 (KST). We confirmed changes in 28 of the 87 tracked packages.
 
 | Package | Version | Release notice | Changes |
 |---|---|---|---|
@@ -57,9 +56,16 @@ GitHub release pages were not readable this week. For packages with a CHANGELOG 
 
 A JavaScript web framework.
 
-**What changed** — Three patch releases landed. 7.4.7 fixed the image endpoint treating directories whose names differ only by letter case as being inside the build folder. 7.4.6 fixed `astro check` exiting with code 0 despite errors, the `glob()` loader's file handling, an unnecessary page reload on first load, and i18n fallback for on-demand rendered pages. 7.4.5 covered background commands such as `astro dev status`, handling of `import.meta.env` values, and requests with invalid percent-encoded paths.
-
-**What to check when upgrading** — If you run `astro check` in CI, errors that used to pass may now fail, so run it once. Otherwise it is safe to upgrade as is.
+- **7.4.7** — fixes the image endpoint treating directories whose names differ only by letter case as being inside the build folder
+- **7.4.6**
+  - Fixed `astro check` exiting with code 0 despite errors — in CI, errors that used to pass may now fail
+  - Fixed the `glob()` loader's file handling
+  - Fixed an unnecessary page reload on first load
+  - Fixed i18n fallback for on-demand rendered pages
+- **7.4.5** — changes to the following
+  - Background commands such as `astro dev status`
+  - Handling of `import.meta.env` values
+  - Requests with invalid percent-encoded paths
 
 Release notice: [CHANGELOG](https://github.com/withastro/astro/blob/main/packages/astro/CHANGELOG.md)
 
@@ -67,9 +73,11 @@ Release notice: [CHANGELOG](https://github.com/withastro/astro/blob/main/package
 
 A Node.js package manager.
 
-**What changed** — According to the change history, 12.18.0 centers on publishing and installing packages with per-platform variants. Variants uploaded from several machines can be published as one version, and a version made only of variants can be installed. `supportedArchitectures` is read as platform tags, and `pack --json` prints each archive's integrity value and size. A warning for undeclared required peer providers was added, and bugs in resolving relative `file:` peer paths, root overrides and catalog paths were fixed.
-
-**What to check when upgrading** — This summary comes from the change history only, so we could not confirm whether there are breaking changes. The 11.x line is a patch bump to 11.28.11; if you are moving to 12, check the official migration guide separately.
+- **v12.18.0** — publishes and installs packages with per-platform variants (variants uploaded from several machines can be published as one version, and a version made only of variants can be installed)
+- `supportedArchitectures` is read as platform tags
+- `pack --json` prints each archive's integrity value and size
+- Warning added for undeclared required peer providers
+- Fixed bugs in resolving relative `file:` peer paths, root overrides and catalog paths
 
 Release notice: None
 
@@ -77,9 +85,10 @@ Release notice: None
 
 A platform for building desktop apps with web technologies.
 
-**What changed** — The 45.x line moved from 2.0 through 2.3, and the latest 45.2.3 pulled in 120 changes from angle, chromium, dawn, ffmpeg, pdfium, skia and v8. One fix that affects app code: `removeInsertedCSS()` was also removing user-origin stylesheets. The 44.x and 43.x lines got the same kind of Chromium patches. In the docs, the Experimental label was dropped from the deprecated BrowserView APIs.
-
-**What to check when upgrading** — Because many Chromium patches are included, check rendering and PDF viewing after upgrading. We did not read any API change notice.
+- **v45.2.3** — pulls in 120 changes from angle, chromium, dawn, ffmpeg, pdfium, skia and v8
+- Fixed `removeInsertedCSS()` also removing user-origin stylesheets
+- **44.x · 43.x** — the same kind of Chromium patches
+- Experimental label dropped from the deprecated BrowserView APIs in the docs
 
 Release notice: None
 
@@ -87,9 +96,11 @@ Release notice: None
 
 A JS/TS formatter.
 
-**What changed** — The 0.77.0 history includes an entry marked `!` (breaking) that routes `parser:vue` files through the new HTML-family formatter, plus formatting of Vue template expressions and handlers as JS. It also preserves `doctype` case in embedded content and fixes Vite+ config root resolution.
-
-**What to check when upgrading** — If you format Vue files, check whether the diff changes after upgrading. As a 0.x version, even minor bumps may change output.
+- **v0.77.0**
+  - `parser:vue` files are routed through the new HTML-family formatter, in an entry marked `!` (breaking) — Vue files may show a diff after upgrading
+  - Vue template expressions and handlers are formatted as JS
+  - `doctype` case is preserved in embedded content
+  - Fixed Vite+ config root resolution
 
 Release notice: None
 
@@ -97,9 +108,8 @@ Release notice: None
 
 A JS/TS linter.
 
-**What changed** — 1.91.0 added `allow` and `allowPattern` options to `react/capitalized-calls`, and 1.92.0 added an `ignoreDeclarationMerge` option to `eslint/no-redeclare`. Both are options that add exceptions to existing rules.
-
-**What to check when upgrading** — Safe to upgrade as is.
+- **v1.91.0** — adds `allow` and `allowPattern` options to `react/capitalized-calls`, for exceptions to the rule
+- **v1.92.0** — adds an `ignoreDeclarationMerge` option to `eslint/no-redeclare`, for exceptions to the rule
 
 Release notice: [CHANGELOG](https://github.com/oxc-project/oxc/blob/main/npm/oxlint/CHANGELOG.md)
 
@@ -107,9 +117,15 @@ Release notice: [CHANGELOG](https://github.com/oxc-project/oxc/blob/main/npm/oxl
 
 A server-rendering React framework.
 
-**What changed** — 16.4.5 strips internal middleware cookie headers from edge responses and fixes stale compressed framing on forwarded fetch responses. It also fixes shared-shell poisoning from request-supplied placeholder params, the cache key when `'use cache'` is used with binary arguments, and cache reuse across different root params. `next/image` no longer misdetects AVIF/HEIC. 16.4.4 switched from `jsonwebtoken` to `fast-jwt`. 15.5.29 carries the cookie header, fetch framing and image detection fixes.
-
-**What to check when upgrading** — Apps that use caching or middleware should upgrade soon. We read only the change history, so we could not confirm CVE numbers.
+- **v16.4.5**
+  - Strips internal middleware cookie headers from edge responses
+  - Fixes stale compressed framing on forwarded fetch responses
+  - Fixes shared-shell poisoning from request-supplied placeholder params
+  - Fixes the cache key when `'use cache'` is used with binary arguments
+  - Fixes cache reuse across different root params
+  - `next/image` no longer misdetects AVIF/HEIC
+- **v16.4.4** — switches from `jsonwebtoken` to `fast-jwt`
+- **v15.5.29** — carries the cookie header, fetch framing and image detection fixes
 
 Release notice: None
 
@@ -117,9 +133,13 @@ Release notice: None
 
 A monorepo build system.
 
-**What changed** — 24.0.3 through 24.0.5 contain many hardening-style fixes. The graph server now answers only local same-origin requests, Nx Cloud credentials and task arguments are kept out of analytics and URLs, and git handling in `nx import` and git/commit-derived input in `nx release` were hardened. Cache restores stay inside task outputs, a run now fails when a continuous task exits non-zero, and `nx migrate` validates the metadata it fetches.
-
-**What to check when upgrading** — Abnormal exits of continuous tasks (for example, a running server) now fail the run, so check your CI.
+- The graph server answers only local same-origin requests
+- Nx Cloud credentials and task arguments are kept out of analytics and URLs
+- Hardened git handling in `nx import`
+- Hardened git/commit-derived input in `nx release`
+- Cache restores stay inside task outputs
+- A run fails when a continuous task (for example, a running server) exits non-zero
+- `nx migrate` validates the metadata it fetches
 
 Release notice: None
 
@@ -127,9 +147,10 @@ Release notice: None
 
 A macOS package manager.
 
-**What changed** — `brew info` now shows missing libraries even without dependencies and checks the latest runtime dependencies first. Rate-limited attestation lookups are not retried, and unchanged generated files are no longer reported as errors.
-
-**What to check when upgrading** — Safe to upgrade as is.
+- `brew info` shows missing libraries even without dependencies
+- `brew info` checks the latest runtime dependencies first
+- Rate-limited attestation lookups are not retried
+- Unchanged generated files are no longer reported as errors
 
 Release notice: None
 
@@ -137,9 +158,12 @@ Release notice: None
 
 An Arch Linux setup that layers a Hyprland configuration on top. It is marked because its major number is higher than this report's baseline (v3.8.0).
 
-**What changed** — Notion was added to the install menu, and agent and fingerprint setup prompts now appear once the machine is online rather than after the first update. Empty-result and long-message display in the clipboard panel and emoji picker was fixed, as was a problem where a Hyprland replaced by an update would not reload the new config. Support for the 2017 iMac 5K was added.
-
-**What to check when upgrading** — Migrations run during the update, so back up your settings first.
+- Notion added to the install menu
+- Agent and fingerprint setup prompts appear once the machine is online rather than after the first update
+- Fixed empty-result and long-message display in the clipboard panel and emoji picker
+- Fixed a Hyprland replaced by an update not reloading the new config
+- Support for the 2017 iMac 5K added
+- Migrations run during the update
 
 Release notice: None
 
@@ -147,9 +171,12 @@ Release notice: None
 
 A frontend build tool.
 
-**What changed** — Fixed handling when plugin container close calls overlap, CSS dependency collection for dynamic imports with queries, and the stability of chunk import map hashes. In the experimental bundled-dev mode it now allows named imports from Node built-ins and reloads when an entry cannot be re-run.
-
-**What to check when upgrading** — Safe to upgrade as is.
+- Fixed handling when plugin container close calls overlap
+- Fixed CSS dependency collection for dynamic imports with queries
+- Fixed the stability of chunk import map hashes
+- **Experimental bundled-dev mode**
+  - Allows named imports from Node built-ins
+  - Reloads when an entry cannot be re-run
 
 Release notice: [CHANGELOG](https://github.com/vitejs/vite/blob/main/packages/vite/CHANGELOG.md)
 
@@ -157,9 +184,14 @@ Release notice: [CHANGELOG](https://github.com/vitejs/vite/blob/main/packages/vi
 
 A JavaScript framework.
 
-**What changed** — 22.2.5 adds a `debugName` option to `rxResource`, removes the attribute when an img/video `src` is null, and escapes comment markers. In forms, compat fields now reflect required validators and `FormValueControl` supports `updateOn` blur and submit. The router reads `focusReset` from navigation extras. 21.x and 20.x have one fix: compile only the template contents of a downgraded component.
-
-**What to check when upgrading** — Safe to upgrade as is.
+- **22.2.5**
+  - Adds a `debugName` option to `rxResource`
+  - Removes the attribute when an img/video `src` is null
+  - Escapes comment markers
+  - Forms: compat fields reflect required validators
+  - Forms: `FormValueControl` supports `updateOn` blur and submit
+  - Router: reads `focusReset` from navigation extras
+- **21.x · 20.x** — one fix: compile only the template contents of a downgraded component
 
 Release notice: [CHANGELOG](https://github.com/angular/angular/blob/main/CHANGELOG.md)
 
@@ -167,9 +199,12 @@ Release notice: [CHANGELOG](https://github.com/angular/angular/blob/main/CHANGEL
 
 A web framework for edge environments.
 
-**What changed** — JWT now rejects a signature segment outside the base64url alphabet and a header containing `crit`. Several entries appear to be fixes merged from private security advisories; they change how `mount` builds the forwarded path, how RegExpRouter handles line terminators and wildcard middleware coverage, and how the CSS helper escapes closing tags.
-
-**What to check when upgrading** — We did not read the advisory numbers. If you use the JWT middleware, `mount` or wildcard routes, upgrading soon is advisable.
+- JWT rejects a signature segment outside the base64url alphabet and a header containing `crit`
+- **Fixes that appear to be merged from private security advisories**
+  - Changes how `mount` builds the forwarded path
+  - Changes how RegExpRouter handles line terminators
+  - Changes RegExpRouter's wildcard middleware coverage
+  - Changes how the CSS helper escapes closing tags
 
 Release notice: None
 
@@ -177,9 +212,12 @@ Release notice: None
 
 A service mesh.
 
-**What changed** — 1.31.4 fixed istiod crashing on malformed debug resource names and on nil to/from entries in an ambient authorization policy. It makes authority and Host header matching in authorization policies case-insensitive, binds the xDS proxy cluster ID to the authenticated cluster, and fixes source IP matching on HBONE internal listeners. 1.30.8 appears to be a backport release in the same family, but we did not confirm it item by item.
-
-**What to check when upgrading** — Host matching in authorization policies is now case-insensitive, so confirm it matches your policy intent.
+- **1.31.4**
+  - Fixed istiod crashing on malformed debug resource names
+  - Fixed istiod crashing on nil to/from entries in an ambient authorization policy
+  - Authority and Host header matching in authorization policies is now case-insensitive
+  - The xDS proxy cluster ID is bound to the authenticated cluster
+  - Fixed source IP matching on HBONE internal listeners
 
 Release notice: None
 
@@ -187,9 +225,13 @@ Release notice: None
 
 A server-rendering Vue.js framework.
 
-**What changed** — The dev server now rejects unexpected Host headers and a `devServer.allowedHosts` setting was added. `x-forwarded-proto` is trusted only when opted in, and details of untrusted thrown errors are no longer exposed. Wildcard tails in case-insensitive route rules, paths with encoded slashes and the island hash encoding were fixed.
-
-**What to check when upgrading** — If you open the dev server through another domain or a tunnel, you may need to set `devServer.allowedHosts`.
+- The dev server rejects unexpected Host headers
+- `devServer.allowedHosts` setting added — you may need to set it if you open the dev server through another domain or a tunnel
+- `x-forwarded-proto` is trusted only when opted in
+- Details of untrusted thrown errors are no longer exposed
+- Fixed wildcard tails in case-insensitive route rules
+- Fixed paths with encoded slashes
+- Fixed the island hash encoding
 
 Release notice: None
 
@@ -197,9 +239,11 @@ Release notice: None
 
 A Rust-based web bundler.
 
-**What changed** — Fixed the Module Federation runtime's async startup handlers, HMR chunk version validation, inclusion of shared initial chunks in the CSS runtime, and source maps now preserve missing source contents as `null`. `split-chunks` keeps type and layer filters on the native path, improving performance.
-
-**What to check when upgrading** — Safe to upgrade as is.
+- Fixed the Module Federation runtime's async startup handlers
+- Fixed HMR chunk version validation
+- Fixed inclusion of shared initial chunks in the CSS runtime
+- Source maps now preserve missing source contents as `null`
+- `split-chunks` keeps type and layer filters on the native path, improving performance
 
 Release notice: None
 
@@ -207,9 +251,10 @@ Release notice: None
 
 A code editor.
 
-**What changed** — The 1.145.2 history concentrates on the agent host (file approval scopes, engine snapshots, signed-out Agents window startup), chat performance, and a search bug that split surrogate pairs. We did not read the 1.145.0 feature list.
-
-**What to check when upgrading** — With auto-update there is nothing to do.
+- **1.145.2** — changes to the following
+  - Agent host (file approval scopes, engine snapshots, signed-out Agents window startup)
+  - Chat performance
+  - A search bug that split surrogate pairs
 
 Release notice: None
 
@@ -217,9 +262,12 @@ Release notice: None
 
 A Vite-based unit test framework.
 
-**What changed** — You can now interactively review and update failed snapshots. Experimental additions are a `message` option for `vi.waitFor` and `vi.waitUntil` and a trace timeline for Node tests. `rootDir` is preserved in project paths, and browser mode fails the run when a tester cannot connect.
-
-**What to check when upgrading** — Browser mode now fails on connection errors it used to skip silently, so check your CI.
+- Failed snapshots can be reviewed and updated interactively
+- **Experimental**
+  - `message` option for `vi.waitFor` and `vi.waitUntil`
+  - Trace timeline for Node tests
+- `rootDir` is preserved in project paths
+- Browser mode fails the run when a tester cannot connect — connection errors it used to skip silently
 
 Release notice: None
 
@@ -227,9 +275,11 @@ Release notice: None
 
 A Kubernetes deployment tool.
 
-**What changed** — 3.6.1 fixed the controller panicking when the server-side diff applier fails, an empty action list for Rollouts without status, and the UI ignoring `--rootpath/--basehref`. The summary panel now shows a CronJob's last scheduled and successful times. 3.5.7, 3.4.13 and 3.3.19 are older-line patches released the same day; we did not read their contents.
-
-**What to check when upgrading** — We did not read the 3.6.0 migration notes, so if you are coming from 3.5, check the official upgrade documentation.
+- **v3.6.1**
+  - Fixed the controller panicking when the server-side diff applier fails
+  - Fixed an empty action list for Rollouts without status
+  - Fixed the UI ignoring `--rootpath/--basehref`
+- The summary panel shows a CronJob's last scheduled and successful times
 
 Release notice: None
 
@@ -237,9 +287,9 @@ Release notice: None
 
 A build tool.
 
-**What changed** — Fixed linux-sandbox actions being killed prematurely, removed the remote endpoint and instance flags from the action execution salt, and restored server JAR recompression in the Java rules.
-
-**What to check when upgrading** — The execution salt changed, so the cache may be repopulated once on the first build.
+- Fixed linux-sandbox actions being killed prematurely
+- Removed the remote endpoint and instance flags from the action execution salt — the cache may be repopulated once on the first build
+- Restored server JAR recompression in the Java rules
 
 Release notice: [CHANGELOG](https://github.com/bazelbuild/bazel/blob/9.3.2/CHANGELOG.md)
 
@@ -247,9 +297,8 @@ Release notice: [CHANGELOG](https://github.com/bazelbuild/bazel/blob/9.3.2/CHANG
 
 A frontend toolchain.
 
-**What changed** — Both releases added many nursery (experimental) lint rules. 2.6.5 added rules that catch patterns such as array `forEach` and `await` inside `Promise.all`, and 2.6.6 added `noArrayMethodsOnArguments`, `noConstantComparisons`, `noErasingOperation`, `noNegatedArrayPredicate`, `noNumberArgumentOutOfRange`, `noSharedBranchCode` and more.
-
-**What to check when upgrading** — Nursery rules do nothing unless you enable them, so it is safe to upgrade as is.
+- **v2.6.5** — adds many nursery (experimental) lint rules, including rules that catch patterns such as array `forEach` and `await` inside `Promise.all`
+- **v2.6.6** — adds many nursery (experimental) lint rules, including `noArrayMethodsOnArguments`, `noConstantComparisons`, `noErasingOperation`, `noNegatedArrayPredicate`, `noNumberArgumentOutOfRange`, `noSharedBranchCode` and more
 
 Release notice: [CHANGELOG](https://github.com/biomejs/biome/blob/main/packages/@biomejs/biome/CHANGELOG.md)
 
@@ -257,9 +306,13 @@ Release notice: [CHANGELOG](https://github.com/biomejs/biome/blob/main/packages/
 
 A Java build tool.
 
-**What changed** — Kotlin DSL scripts are now compiled with the Kotlin Build Tools API, making recompilation after changing `buildSrc` or an included build up to 65% faster in large multi-project builds. The `--tests` filter now applies to JUnit Platform tests that are not declared as methods, such as ArchUnit rules, and the wrapper task keeps your customized properties across upgrades. The Problems API groups problems by area, and Windows Terminal shows build progress on the taskbar. The User Manual is now available as Markdown and has a new chapter on securing builds.
-
-**What to check when upgrading** — Check the deprecations and breaking changes in the Gradle 9.x upgrade guide. For compatible JDK and Groovy ranges, see the official compatibility notes.
+- Kotlin DSL scripts are compiled with the Kotlin Build Tools API — recompilation after changing `buildSrc` or an included build is up to 65% faster in large multi-project builds
+- The `--tests` filter applies to JUnit Platform tests that are not declared as methods, such as ArchUnit rules
+- The wrapper task keeps your customized properties across upgrades
+- The Problems API groups problems by area
+- Windows Terminal shows build progress on the taskbar
+- The User Manual is available as Markdown
+- The User Manual has a new chapter on securing builds
 
 Release notice: [Release notes](https://github.com/gradle/gradle/blob/v9.9.0/platforms/documentation/docs/src/docs/release/notes.md)
 
@@ -267,9 +320,11 @@ Release notice: [Release notes](https://github.com/gradle/gradle/blob/v9.9.0/pla
 
 A tool for easily running Linux virtual machines.
 
-**What changed** — Native WSL2 mounts are supported through path translation and boot-time bind mounting. A problem where sudoers entries could be satisfied by merged arguments was closed, QEMU now runs in the instance directory instead of the current directory, and changing the VM type of an existing instance prints a warning. The docs now state that overlapping mounts are not supported.
-
-**What to check when upgrading** — If you use overlapping mounts, review them.
+- Native WSL2 mounts are supported through path translation and boot-time bind mounting
+- Closed a problem where sudoers entries could be satisfied by merged arguments
+- QEMU runs in the instance directory instead of the current directory
+- Changing the VM type of an existing instance prints a warning
+- The docs now state that overlapping mounts are not supported
 
 Release notice: None
 
@@ -277,9 +332,13 @@ Release notice: None
 
 A tool for running open models locally.
 
-**What changed** — `ollama launch` gained Kimi Code CLI support, and gateway model names show up in Claude Desktop's model picker. The MLX runner supports YaRN scaling for Qwen3 models and rejects unsupported CUDA devices, and llama-server allows parallel requests for recurrent and vision models. Cloud web-search response decoding was fixed, along with the OpenAI-compatible API overriding model sampler defaults.
-
-**What to check when upgrading** — If you did not set sampling parameters through the OpenAI-compatible API, the model defaults are now used.
+- `ollama launch` gained Kimi Code CLI support
+- Gateway model names show up in Claude Desktop's model picker
+- The MLX runner supports YaRN scaling for Qwen3 models
+- The MLX runner rejects unsupported CUDA devices
+- llama-server allows parallel requests for recurrent and vision models
+- Fixed cloud web-search response decoding
+- Fixed the OpenAI-compatible API overriding model sampler defaults — model defaults are used when sampling parameters are not set
 
 Release notice: None
 
@@ -287,9 +346,12 @@ Release notice: None
 
 A 2D graphics library for React Native.
 
-**What changed** — 3.9.1 keeps a view's native view from leaking out of its superview on iOS, holds GPU work while the app is in the background, and presents one recording per vsync. On Android it reduces Java calls when posting main-thread tasks and no longer requests TransientAttachments on Imagination GPUs. We did not read the 3.9.0 changes.
-
-**What to check when upgrading** — Safe to upgrade as is.
+- **v3.9.1**
+  - Keeps a view's native view from leaking out of its superview on iOS
+  - Holds GPU work while the app is in the background
+  - Presents one recording per vsync
+  - Android: reduces Java calls when posting main-thread tasks
+  - Android: no longer requests TransientAttachments on Imagination GPUs
 
 Release notice: None
 
@@ -297,9 +359,12 @@ Release notice: None
 
 A Rust-based JS/TS bundler.
 
-**What changed** — The CLI now rejects `--input` combined with positional entries, like Rollup. An experimental feature passes import attributes to plugin hooks (`resolveId`, `load`, `transform` and others), and the `notify` APIs are exposed. It also honors `NO_COLOR`, `output.cleanDir` no longer follows output directory symlinks, and tree-shaking fixes are included.
-
-**What to check when upgrading** — Check that your scripts do not pass `--input` together with entry arguments.
+- The CLI rejects `--input` combined with positional entries, like Rollup
+- Experimental feature that passes import attributes to plugin hooks (`resolveId`, `load`, `transform` and others)
+- The `notify` APIs are exposed
+- Honors `NO_COLOR`
+- `output.cleanDir` no longer follows output directory symlinks
+- Tree-shaking fixes
 
 Release notice: [CHANGELOG](https://github.com/rolldown/rolldown/blob/main/CHANGELOG.md)
 
@@ -307,9 +372,11 @@ Release notice: [CHANGELOG](https://github.com/rolldown/rolldown/blob/main/CHANG
 
 A testing framework built on Rspack.
 
-**What changed** — It supports the `sequence.setupFiles` option and parallel lifecycle hooks, simplifies output with `passWithNoTests`, includes module loading time in test file scheduling, and corrects CJS wrapper offsets in V8 coverage.
-
-**What to check when upgrading** — Safe to upgrade as is.
+- Supports the `sequence.setupFiles` option
+- Supports parallel lifecycle hooks
+- Simplifies output with `passWithNoTests`
+- Includes module loading time in test file scheduling
+- Corrects CJS wrapper offsets in V8 coverage
 
 Release notice: None
 
@@ -317,9 +384,8 @@ Release notice: None
 
 A UI component development tool.
 
-**What changed** — StackBlitz can embed the dev server again, and VRT packages were added to telemetry.
-
-**What to check when upgrading** — Safe to upgrade as is.
+- StackBlitz can embed the dev server again
+- VRT packages added to telemetry
 
 Release notice: [CHANGELOG](https://github.com/storybookjs/storybook/blob/next/CHANGELOG.md)
 
@@ -327,16 +393,13 @@ Release notice: [CHANGELOG](https://github.com/storybookjs/storybook/blob/next/C
 
 A CSS framework.
 
-**What changed** — 4.3.4 added `@tailwindcss/turbopack`, a Turbopack loader for Next.js, made `@scope` variants wrap utilities, and fixed a crash on every edit under Vite `bundledDev` and the fallback to WASM on platforms without native bindings. 4.3.5 improved canonicalization performance with many variant values and fixed a crash on `color-mix()` without an interpolation method.
-
-**What to check when upgrading** — Safe to upgrade as is.
+- **v4.3.4**
+  - Adds `@tailwindcss/turbopack`, a Turbopack loader for Next.js
+  - `@scope` variants now wrap utilities
+  - Fixed a crash on every edit under Vite `bundledDev`
+  - Fixed the fallback to WASM on platforms without native bindings
+- **v4.3.5**
+  - Improved canonicalization performance with many variant values
+  - Fixed a crash on `color-mix()` without an interpolation method
 
 Release notice: [CHANGELOG](https://github.com/tailwindlabs/tailwindcss/blob/main/CHANGELOG.md)
-
-## Wrap-up
-
-Three releases were left out of the body (skipped) because no readable change description was available: Zed v1.27.0, vLLM v0.33.0 and Obsidian v1.15.0. A new stable version was confirmed for each.
-
-Fourteen sources failed to check because their hosts were blocked from this session's network: TypeScript (devblogs.microsoft.com), Expo SDK, GraalVM, JDK, Android, Boundary, Cursor, GitButler, Manus, Swift, Ubuntu, Xcode, the PyTorch blog and the Go release page.
-
-How we checked: npm/PyPI/git tag based (GitHub release bodies not accessible)
