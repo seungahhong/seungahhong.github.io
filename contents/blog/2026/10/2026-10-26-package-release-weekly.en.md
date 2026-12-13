@@ -3,6 +3,7 @@ layout: post
 title: Weekly Package Releases — 2026-10-26
 date: 2026-10-26
 published: 2026-10-26
+updated: 2026-12-13
 category: Weekly Releases
 tags: []
 comments: true
@@ -62,9 +63,21 @@ The period is 2026-10-19 to 2026-10-26 (KST). Of the 87 tracked packages, 35 had
 
 The runtime that executes JavaScript on servers.
 
-**What changed** — The Current line v26.12.1 and the LTS line v24.22.1 are security releases fixing 9 CVEs. The High-severity items make TLS reject non-canonical IP address forms and fix an IP normalization regression, validate null bytes in DNS resolve input, and fix Brotli-related issues; Medium covers the HTTP agent data guard and cache randomization reset between snapshots; Low covers the zlib ZIP header cache, fs permission wildcards and the `realpathSync` permission check. Root certificates moved to NSS 3.131.1, c-ares to 1.34.9, and TLS now rejects certificate chains containing blocked public keys. The maintenance line v22.23.4 received the same set of security fixes.
-
-**What to check when upgrading** — The notes list no breaking changes, but connections that were previously accepted may now be rejected (TLS, non-canonical IPs, certificate chains), so verify outbound connections after upgrading. These are security patches, so LTS users should upgrade soon.
+- **v26.12.1 (Current) · v24.22.1 (LTS)** — security releases fixing 9 CVEs
+- **High**
+  - TLS rejects non-canonical IP address forms, and an IP normalization regression is fixed
+  - Null bytes validated in DNS resolve input
+  - Brotli-related fixes
+- **Medium**
+  - HTTP agent data guard
+  - Cache randomization reset between snapshots
+- **Low**
+  - zlib ZIP header cache
+  - fs permission wildcards
+  - `realpathSync` permission check
+- Root certificates moved to NSS 3.131.1 and c-ares to 1.34.9
+- TLS now rejects certificate chains containing blocked public keys
+- **v22.23.4 (maintenance line)** — received the same set of security fixes
 
 Release notes: [v26.12.1](https://github.com/nodejs/node/releases/tag/v26.12.1) · [v24.22.1](https://github.com/nodejs/node/releases/tag/v24.22.1) · [v22.23.4](https://github.com/nodejs/node/releases/tag/v22.23.4)
 
@@ -72,9 +85,13 @@ Release notes: [v26.12.1](https://github.com/nodejs/node/releases/tag/v26.12.1) 
 
 A JavaScript web framework.
 
-**What changed** — A patch release that raises the minimum supported Node.js to 22.23.4. With `experimental.collectionStorage: "chunked"`, content sync is much faster — from 60 seconds to under 1 second for about 44,000 entries. Fixes include a node-fetch error with the Cloudflare adapter and `astro dev`, a stale lock file that stopped unrelated processes, i18n types for `defaultLocale`, `fallback` and `domains`, a `server:defer` island error, and invalid JS generated from env values containing `$`.
-
-**What to check when upgrading** — Confirm Node.js is 22.23.4 or later. Otherwise it is safe to upgrade as is.
+- Minimum supported Node.js raised to 22.23.4
+- Much faster content sync with `experimental.collectionStorage: "chunked"` — from 60 seconds to under 1 second for about 44,000 entries
+- Fixed a node-fetch error with the Cloudflare adapter and `astro dev`
+- Fixed a stale lock file that stopped unrelated processes
+- Fixed i18n types for `defaultLocale`, `fallback` and `domains`
+- Fixed a `server:defer` island error
+- Fixed invalid JS generated from env values containing `$`
 
 Release notes: [astro@7.4.2](https://github.com/withastro/astro/releases/tag/astro%407.4.2)
 
@@ -82,9 +99,15 @@ Release notes: [astro@7.4.2](https://github.com/withastro/astro/releases/tag/ast
 
 A fast code editor written in Rust.
 
-**What changed** — v1.25.2 shrank binaries by about 33% on macOS, 28% on Windows and 7% on Linux, added GPT-6 Astra, Claude Fable 5.1 and Claude Opus 5.5 models on Amazon Bedrock, external agent (ACP) session notifications and context compaction, double-click editing of inlay hints, and faster SSH connections. As a security fix, environment variables and secrets passed to external agents and MCP servers on remote projects no longer show up in the local process list. v1.25.3 is a patch containing only dependency updates responding to software-ecosystem vulnerabilities, and v1.24.4 fixes OpenCode models failing to load because of a missing `npm` field.
-
-**What to check when upgrading** — No breaking changes are listed. Safe to upgrade as is.
+- **v1.25.2**
+  - Binaries shrank by about 33% on macOS, 28% on Windows and 7% on Linux
+  - Adds GPT-6 Astra, Claude Fable 5.1 and Claude Opus 5.5 models on Amazon Bedrock
+  - Adds external agent (ACP) session notifications and context compaction
+  - Adds double-click editing of inlay hints
+  - Faster SSH connections
+- **Security fix** — environment variables and secrets passed to external agents and MCP servers on remote projects no longer show up in the local process list
+- **v1.25.3** — only dependency updates responding to software-ecosystem vulnerabilities
+- **v1.24.4** — fixes OpenCode models failing to load because of a missing `npm` field
 
 Release notes: [v1.25.3](https://github.com/zed-industries/zed/releases/tag/v1.25.3) · [v1.24.4](https://github.com/zed-industries/zed/releases/tag/v1.24.4)
 
@@ -92,9 +115,16 @@ Release notes: [v1.25.3](https://github.com/zed-industries/zed/releases/tag/v1.2
 
 A Node.js package manager.
 
-**What changed** — v12.15.0 adds an `include` field to split configuration across files, `lockfile.integrityTarget: tar` with tar registry support, zstd response handling, and `SOURCE_DATE_EPOCH` support for `deploy` and `install`. It rejects registry metadata for a different package name and speeds up workspace installs and macOS linking. v11.28.8 bundles Node.js 26.12.1 in the standalone build, because the earlier 26.0.0 still trusted an intermediate CA that Node.js had decided to distrust. v11.28.7 applies `trustPolicy` and adds `maxTarballUnpackedSize` (default 4 GiB), and v10.34.9 records the pinned pnpm version from `packageManager` in a new `pnpm-lock.yaml` so later `--frozen-lockfile` installs succeed.
-
-**What to check when upgrading** — No breaking changes are marked, but registry metadata validation is stricter, so if you use a private registry make sure installs still succeed.
+- **v12.15.0**
+  - Adds an `include` field to split configuration across files
+  - Adds `lockfile.integrityTarget: tar` with tar registry support
+  - Adds zstd response handling
+  - Adds `SOURCE_DATE_EPOCH` support for `deploy` and `install`
+  - Rejects registry metadata for a different package name
+  - Faster workspace installs and macOS linking
+- **v11.28.8** — bundles Node.js 26.12.1 in the standalone build (the earlier 26.0.0 still trusted an intermediate CA that Node.js had decided to distrust)
+- **v11.28.7** — applies `trustPolicy` and adds `maxTarballUnpackedSize` (default 4 GiB)
+- **v10.34.9** — records the pinned pnpm version from `packageManager` in a new `pnpm-lock.yaml` so later `--frozen-lockfile` installs succeed
 
 Release notes: [v12.15.0](https://github.com/pnpm/pnpm/releases/tag/v12.15.0) · [v11.28.8](https://github.com/pnpm/pnpm/releases/tag/v11.28.8) · [v10.34.9](https://github.com/pnpm/pnpm/releases/tag/v10.34.9)
 
@@ -102,9 +132,19 @@ Release notes: [v12.15.0](https://github.com/pnpm/pnpm/releases/tag/v12.15.0) ·
 
 A platform for building desktop apps with web technology.
 
-**What changed** — v45.0.0 ships Chromium 156.0.8078.48, Node v24.22.0 and V8 15.6. It adds a MenuItem `badge` on macOS 14+, a cross-platform window state save/restore API, `app.configureWebAuthn()` for iCloud Keychain passkeys, and a Windows Error Reporting helper. v44.9.1 is a security fix responding to the compromised eMudhra intermediate certificate (GHSA-jr5w-w6x2-84p9), and v44.9.3 and v43.8.3 are patches backporting ANGLE, Chromium, PDFium, Skia and V8 fixes. The v42.11.18 notes warn that Electron 42 has reached end of support.
-
-**What to check when upgrading** — The breaking changes in v45 are removal of 32-bit builds, deprecation of synchronous `safeStorage` methods (scheduled for removal in v46), and a change in how screen-capture permission is reported. Check whether you support 32-bit, call `safeStorage` synchronously, or rely on screen-capture permission handling. (Only part of the v45.0.0 notes was reviewed.)
+- **v45.0.0**
+  - Ships Chromium 156.0.8078.48, Node v24.22.0 and V8 15.6
+  - Adds a MenuItem `badge` on macOS 14+
+  - Adds a cross-platform window state save/restore API
+  - Adds `app.configureWebAuthn()` for iCloud Keychain passkeys
+  - Adds a Windows Error Reporting helper
+- **Breaking changes in v45**
+  - 32-bit builds removed
+  - Synchronous `safeStorage` methods deprecated — scheduled for removal in v46
+  - How screen-capture permission is reported changed
+- **v44.9.1** — security fix responding to the compromised eMudhra intermediate certificate (GHSA-jr5w-w6x2-84p9)
+- **v44.9.3 · v43.8.3** — patches backporting ANGLE, Chromium, PDFium, Skia and V8 fixes
+- **v42.11.18** — the release notes warn that Electron 42 has reached end of support
 
 Release notes: [v45.0.0](https://github.com/electron/electron/releases/tag/v45.0.0) · [v44.9.3](https://github.com/electron/electron/releases/tag/v44.9.3) · [v43.8.3](https://github.com/electron/electron/releases/tag/v43.8.3) · [v42.11.18](https://github.com/electron/electron/releases/tag/v42.11.18)
 
@@ -112,9 +152,9 @@ Release notes: [v45.0.0](https://github.com/electron/electron/releases/tag/v45.0
 
 A JavaScript/TypeScript formatter.
 
-**What changed** — Mostly formatter bug fixes, covering YAML, Markdown, JSDoc, TOML, BOM handling in config files, comment placement, parentheses and Vue bindings. JSON now rejects invalid input with an error instead of silently dropping it, and there are some performance improvements and docs updates.
-
-**What to check when upgrading** — After upgrading, review the formatting diff and check for new JSON errors.
+- Formatter bug fixes — YAML, Markdown, JSDoc, TOML, BOM handling in config files, comment placement, parentheses and Vue bindings
+- JSON now rejects invalid input with an error instead of silently dropping it
+- Some performance improvements and docs updates
 
 Release notes: [oxfmt v0.74.0](https://github.com/oxc-project/oxc/releases/tag/oxfmt_v0.74.0)
 
@@ -122,9 +162,10 @@ Release notes: [oxfmt v0.74.0](https://github.com/oxc-project/oxc/releases/tag/o
 
 A JavaScript/TypeScript linter (code checker).
 
-**What changed** — Many rules in the Vue 3, React, Promise, Node, Next.js, JSX a11y, JSDoc, Jest/Vitest, import, unicorn, TypeScript and ESLint plugin families were promoted to recommended. Bugs in some ESLint and unicorn rules were fixed and `react/jsx-key` is faster. There is also a breaking change in how lone surrogates (unpaired Unicode code units) are preserved in static property and member names.
-
-**What to check when upgrading** — The recommended promotions may produce new warnings, so review your lint results.
+- Many rules in the Vue 3, React, Promise, Node, Next.js, JSX a11y, JSDoc, Jest/Vitest, import, unicorn, TypeScript and ESLint plugin families promoted to recommended — may produce new warnings
+- Fixed bugs in some ESLint and unicorn rules
+- `react/jsx-key` is faster
+- Changed how lone surrogates (unpaired Unicode code units) are preserved in static property and member names (breaking change)
 
 Release notes: [oxlint v1.89.0](https://github.com/oxc-project/oxc/releases/tag/oxlint_v1.89.0)
 
@@ -132,9 +173,11 @@ Release notes: [oxlint v1.89.0](https://github.com/oxc-project/oxc/releases/tag/
 
 A server-rendering React application framework.
 
-**What changed** — A backport release containing only bug fixes: handling of Google Font URLs without extensions (in both bundlers), the app-page runtime being loaded in `proxy.ts`, a revert of the Turbopack loader invalidation fix, keeping the OpenTelemetry request trace integration, and avoiding loading standalone React during server bootstrap.
-
-**What to check when upgrading** — Safe to upgrade as is.
+- Fixed handling of Google Font URLs without extensions (in both bundlers)
+- Fixed the app-page runtime being loaded in `proxy.ts`
+- Reverted the Turbopack loader invalidation fix
+- Keeps the OpenTelemetry request trace integration
+- Avoids loading standalone React during server bootstrap
 
 Release notes: [v16.4.3](https://github.com/vercel/next.js/releases/tag/v16.4.3)
 
@@ -142,9 +185,16 @@ Release notes: [v16.4.3](https://github.com/vercel/next.js/releases/tag/v16.4.3)
 
 A monorepo build system.
 
-**What changed** — 24.0.0 adds Angular 22.2 support and makes the dev server wait for readiness by default. Deprecated features such as the SCAM generator, Module Federation, the Remix generator/executor and Gradle plugin-v1 were removed. 24.0.1 fixes about 24 issues involving the daemon, dev server readiness detection, caching, Rspack, Angular Rspack, Maven and Storybook, and 23.3.1 is a single fix that lets Angular packages declare Vitest 5 as a peer.
-
-**What to check when upgrading** — The breaking changes are the change to inferred project naming, handing typecheck over to `@nx/js/typescript`, and making the dotnet restore target opt-in. Check whether you use removed features, whether task references break because of project renames, and whether your typecheck setup is still correct.
+- **24.0.0**
+  - Adds Angular 22.2 support
+  - The dev server waits for readiness by default
+  - Deprecated features such as the SCAM generator, Module Federation, the Remix generator/executor and Gradle plugin-v1 removed
+- **Breaking changes**
+  - Inferred project naming changed — task references may break because of project renames
+  - Typecheck handed over to `@nx/js/typescript`
+  - The dotnet restore target is now opt-in
+- **24.0.1** — fixes about 24 issues involving the daemon, dev server readiness detection, caching, Rspack, Angular Rspack, Maven and Storybook
+- **23.3.1** — a single fix that lets Angular packages declare Vitest 5 as a peer
 
 Release notes: [24.0.0](https://github.com/nrwl/nx/releases/tag/24.0.0) · [24.0.1](https://github.com/nrwl/nx/releases/tag/24.0.1) · [23.3.1](https://github.com/nrwl/nx/releases/tag/23.3.1)
 
@@ -152,9 +202,15 @@ Release notes: [24.0.0](https://github.com/nrwl/nx/releases/tag/24.0.0) · [24.0
 
 A TypeScript/JavaScript runtime.
 
-**What changed** — Compiled binaries now check read permission for local files loaded with dynamic import, and bare `deno run` supports zsh completion. hyper and hyper-util were updated to resolve an fetch idle-interval problem, and fixes cover the napi boundary and exception handling, X.509v1 certificate handling aligned with OpenSSL, `mock.reset()` improvements, and npm package link name validation. The compromised eMudhra CA is now distrusted and the rand 0.9.x security update is included.
-
-**What to check when upgrading** — No breaking changes are mentioned. If you use dynamic import in compiled binaries, check that the new read-permission check does not change behavior.
+- Compiled binaries now check read permission for local files loaded with dynamic import
+- Bare `deno run` supports zsh completion
+- hyper and hyper-util updated to resolve a fetch idle-interval problem
+- Fixes for the napi boundary and exception handling
+- X.509v1 certificate handling aligned with OpenSSL
+- `mock.reset()` improvements
+- npm package link name validation
+- The compromised eMudhra CA is now distrusted
+- rand 0.9.x security update included
 
 Release notes: [v2.9.8](https://github.com/denoland/deno/releases/tag/v2.9.8)
 
@@ -162,9 +218,12 @@ Release notes: [v2.9.8](https://github.com/denoland/deno/releases/tag/v2.9.8)
 
 A Python web framework.
 
-**What changed** — Ten minor releases shipped this week (0.157.0–0.162.0); each has a different minor, so they are not collapsed. Most extend form models and query/header/cookie parameter models — combining them and using them as optional or union types — keep form media types in the OpenAPI output, and fix the schema of nullable form unions.
-
-**What to check when upgrading** — There are two breaking changes. From 0.162.0, omitted `bool` and `bool | None` form fields no longer become `False`; they use the declared default or raise a missing-required error. From 0.160.0, a parameter model's `extra` setting applies to every field submitted in the same location, including fields declared elsewhere.
+- Form models and query/header/cookie parameter models extended — combining them and using them as optional or union types
+- Form media types are kept in the OpenAPI output
+- Fixed the schema of nullable form unions
+- **Breaking changes**
+  - From 0.162.0, omitted `bool` and `bool | None` form fields no longer become `False`; they use the declared default or raise a missing-required error
+  - From 0.160.0, a parameter model's `extra` setting applies to every field submitted in the same location, including fields declared elsewhere
 
 Release notes: [0.162.0](https://github.com/fastapi/fastapi/releases/tag/0.162.0) · [0.160.0](https://github.com/fastapi/fastapi/releases/tag/0.160.0)
 
@@ -172,9 +231,9 @@ Release notes: [0.162.0](https://github.com/fastapi/fastapi/releases/tag/0.162.0
 
 A distributed tracing backend.
 
-**What changed** — All three lines are security patches. v3.1.1 updates Go to 1.27.3 and resolves several CVEs; v3.0.5 and v2.10.10 fix CVE-2026-111943 with Go 1.26.10. v2.10.9 (the earlier of the two 2.10 patches) fixed many CVEs through Go 1.26.9 and updates to golang.org/x/net, grpc and OpenTelemetry.
-
-**What to check when upgrading** — These are rebuilt-binary security patches; move to the latest patch of the line you use.
+- **v3.1.1** — updates Go to 1.27.3 and resolves several CVEs
+- **v3.0.5 · v2.10.10** — fix CVE-2026-111943 with Go 1.26.10
+- **v2.10.9 (the earlier of the two 2.10 patches)** — fixed many CVEs through Go 1.26.9 and updates to golang.org/x/net, grpc and OpenTelemetry
 
 Release notes: [v3.1.1](https://github.com/grafana/tempo/releases/tag/v3.1.1) · [v3.0.5](https://github.com/grafana/tempo/releases/tag/v3.0.5) · [v2.10.10](https://github.com/grafana/tempo/releases/tag/v2.10.10)
 
@@ -182,9 +241,18 @@ Release notes: [v3.1.1](https://github.com/grafana/tempo/releases/tag/v3.1.1) ·
 
 A package manager for macOS/Linux.
 
-**What changed** — 7.0.11 (about 43 changes) centers on security and verification. It verifies API formula patch downloads, makes official formula provenance verification mandatory, and honors checksums declared in casks. New casks need a `zap` stanza, and new casks that require Rosetta are rejected. 7.0.10 (about 50 changes) added trust for tap redirects, stricter bottle attestation (build provenance) verification, vulnerability-aware package management, protection of Brewfile formulae during cleanup, and mandatory livecheck for new packages.
-
-**What to check when upgrading** — If you maintain your own taps or casks, check the `zap` stanza and checksum requirements. Regular users can upgrade as is.
+- **7.0.11 (about 43 changes)**
+  - Verifies API formula patch downloads
+  - Official formula provenance verification is mandatory
+  - Honors checksums declared in casks
+  - New casks need a `zap` stanza
+  - New casks that require Rosetta are rejected
+- **7.0.10 (about 50 changes)**
+  - Trust for tap redirects
+  - Stricter bottle attestation (build provenance) verification
+  - Vulnerability-aware package management
+  - Protection of Brewfile formulae during cleanup
+  - Mandatory livecheck for new packages
 
 Release notes: [7.0.11](https://github.com/Homebrew/brew/releases/tag/7.0.11) · [7.0.10](https://github.com/Homebrew/brew/releases/tag/7.0.10)
 
@@ -192,9 +260,20 @@ Release notes: [7.0.11](https://github.com/Homebrew/brew/releases/tag/7.0.11) ·
 
 A frontend build tool.
 
-**What changed** — Mostly bug fixes. Build (chunk import maps, preload dependencies) and bundled dev mode (server origin in asset URLs, UTF-8 fallback page, `import.meta.env` define, source-map error stacks, HMR propagation) were fixed, as were CSS `url()` handling, optimizer lockfile hashing, subpath imports and socket error handling. Internal cleanups such as source-map performance work and an Oxlint migration are included.
-
-**What to check when upgrading** — No new features or breaking changes. If you use bundled dev mode or CSS `url()`, just verify behavior after upgrading.
+- **Build fixes**
+  - Chunk import maps
+  - Preload dependencies
+- **Bundled dev mode fixes**
+  - Server origin in asset URLs
+  - UTF-8 fallback page
+  - `import.meta.env` define
+  - Source-map error stacks
+  - HMR propagation
+- Fixed CSS `url()` handling
+- Fixed optimizer lockfile hashing
+- Fixed subpath imports
+- Fixed socket error handling
+- Internal cleanups such as source-map performance work and an Oxlint migration
 
 Release notes: [v8.3.5](https://github.com/vitejs/vite/releases/tag/v8.3.5)
 
@@ -202,9 +281,10 @@ Release notes: [v8.3.5](https://github.com/vitejs/vite/releases/tag/v8.3.5)
 
 A cloud-native runtime security tool.
 
-**What changed** — On kernels without modern eBPF support (for example kernel 5.4 on Ubuntu 20.04), deb/rpm packages no longer stay half-configured. `file_output`'s `keep_alive` reopens the file at the next alert after a write failure (such as a full disk) and keeps writing. A crash caused by a race between Prometheus metrics scraping and event processing was fixed, and Falco no longer exits when a watched file disappears during a rules reload.
-
-**What to check when upgrading** — Recommended if you run older kernels. Otherwise safe to upgrade as is.
+- On kernels without modern eBPF support (for example kernel 5.4 on Ubuntu 20.04), deb/rpm packages no longer stay half-configured
+- `file_output`'s `keep_alive` reopens the file at the next alert after a write failure (such as a full disk) and keeps writing
+- Fixed a crash caused by a race between Prometheus metrics scraping and event processing
+- Falco no longer exits when a watched file disappears during a rules reload
 
 Release notes: [0.45.1](https://github.com/falcosecurity/falco/releases/tag/0.45.1)
 
@@ -212,9 +292,14 @@ Release notes: [0.45.1](https://github.com/falcosecurity/falco/releases/tag/0.45
 
 A web framework for edge environments.
 
-**What changed** — A patch with 17 changes, mostly bug fixes. `serve-static` handles only GET/HEAD and honors `Accept-Encoding` q-values for precompressed files. Regex parameters in `basePath()` now match the router, duplicate path parameters keep the first value, and `getPath` is not allowed when strict is false. JSX `cloneElement` preserves self-closing void elements, Bearer auth's `MessageFunction` can return a `Response`, and the hono peer range allows v5 prereleases.
-
-**What to check when upgrading** — Check the `serve-static` method restriction and the changed path-parameter behavior.
+- `serve-static` handles only GET/HEAD
+- `serve-static` honors `Accept-Encoding` q-values for precompressed files
+- Regex parameters in `basePath()` now match the router
+- Duplicate path parameters keep the first value
+- `getPath` is not allowed when strict is false
+- JSX `cloneElement` preserves self-closing void elements
+- Bearer auth's `MessageFunction` can return a `Response`
+- The hono peer range allows v5 prereleases
 
 Release notes: [v4.13.14](https://github.com/honojs/hono/releases/tag/v4.13.14)
 
@@ -222,9 +307,14 @@ Release notes: [v4.13.14](https://github.com/honojs/hono/releases/tag/v4.13.14)
 
 A Kubernetes policy engine.
 
-**What changed** — A release fixing 24 published security advisories (9 Critical, 14 High, 1 Moderate). It includes script-injection hardening, API path and namespace restrictions, image verification, CEL cost limits and generate protections. There are also performance, CI and dependency updates; individual CVE numbers could not be confirmed.
-
-**What to check when upgrading** — Given the number of security fixes, upgrading soon is recommended. Policy and RBAC behavior may change, so confirm after upgrading that existing policies still apply as before.
+- **24 published security advisories fixed (9 Critical, 14 High, 1 Moderate)**
+  - Script-injection hardening
+  - API path and namespace restrictions
+  - Image verification
+  - CEL cost limits
+  - generate protections
+- Performance, CI and dependency updates
+- Policy and RBAC behavior may change
 
 Release notes: [v1.19.2](https://github.com/kyverno/kyverno/releases/tag/v1.19.2)
 
@@ -232,9 +322,23 @@ Release notes: [v1.19.2](https://github.com/kyverno/kyverno/releases/tag/v1.19.2
 
 A distributed search engine.
 
-**What changed** — 3.9.0 adds a DELETE task API for stored task results, deployment drain/finish APIs for zero-downtime node rollouts, per-action adaptive concurrency limits, virtual thread executor support, a pull-based ingestion payload decoder framework, and automatic remote store restore on node loss. Aggregation, cache and translog performance improved, and it includes a completion suggester fix (CVE-2026-63136) and a Log4j fix (CVE-2026-49844). 2.19.7 adds a hot_threads snapshot cap, a query_string nesting depth limit and a completion suggester regex state cap, disables Mustache partial resolution in search templates, and adds fs repository `base_path` validation.
-
-**What to check when upgrading** — `RestHighLevelClient` is deprecated in 3.9.0, so plan to move to `opensearch-java`. For 2.19.7, check whether queries using search-template partials or deep query_string nesting are affected.
+- **3.9.0**
+  - Adds a DELETE task API for stored task results
+  - Adds deployment drain/finish APIs for zero-downtime node rollouts
+  - Adds per-action adaptive concurrency limits
+  - Adds virtual thread executor support
+  - Adds a pull-based ingestion payload decoder framework
+  - Adds automatic remote store restore on node loss
+  - Aggregation, cache and translog performance improved
+  - Completion suggester fix (CVE-2026-63136)
+  - Log4j fix (CVE-2026-49844)
+  - `RestHighLevelClient` is deprecated — plan to move to `opensearch-java`
+- **2.19.7**
+  - Adds a hot_threads snapshot cap
+  - Adds a query_string nesting depth limit
+  - Adds a completion suggester regex state cap
+  - Disables Mustache partial resolution in search templates
+  - Adds fs repository `base_path` validation
 
 Release notes: [3.9.0](https://github.com/opensearch-project/OpenSearch/releases/tag/3.9.0) · [2.19.7](https://github.com/opensearch-project/OpenSearch/releases/tag/2.19.7)
 
@@ -242,9 +346,12 @@ Release notes: [3.9.0](https://github.com/opensearch-project/OpenSearch/releases
 
 A JavaScript/TypeScript monorepo build system.
 
-**What changed** — A patch of about 18 changes. It allows non-recursive Turbo commands in root tasks and fixes a hang at exit on Windows with pnpm batch shims. Tool-managed directories are excluded from local dependency inputs, file hashing now matches git's binary detection, and cached symlinks are restored even when output already exists. It also stops trusting the compromised eMudhra intermediate certificate.
-
-**What to check when upgrading** — The hashing change can cause a one-time increase in cache misses. There are no other breaking changes.
+- Non-recursive Turbo commands allowed in root tasks
+- Fixed a hang at exit on Windows with pnpm batch shims
+- Tool-managed directories excluded from local dependency inputs
+- File hashing now matches git's binary detection — the hashing change can cause a one-time increase in cache misses
+- Cached symlinks are restored even when output already exists
+- Stops trusting the compromised eMudhra intermediate certificate
 
 Release notes: [v2.11.10](https://github.com/vercel/turborepo/releases/tag/v2.11.10)
 
@@ -252,9 +359,12 @@ Release notes: [v2.11.10](https://github.com/vercel/turborepo/releases/tag/v2.11
 
 A Kubernetes deployment (GitOps) tool.
 
-**What changed** — All three lines fix SSH repository fetch through a SOCKS5 proxy and the reporting of server-side diffs for fields removed by another manager, and update DOMPurify and Go. v3.5.6 also fixes gRPC SRV lookups, and v3.3.18 contains a security fix related to the eMudhra CA certificate (v3.3.17 was released the same week).
-
-**What to check when upgrading** — Move to the latest patch of the line you use. If you fetch SSH repositories behind a proxy, check connectivity once.
+- **All three lines**
+  - Fixed SSH repository fetch through a SOCKS5 proxy
+  - Fixed the reporting of server-side diffs for fields removed by another manager
+  - DOMPurify and Go updated
+- **v3.5.6** — fixes gRPC SRV lookups
+- **v3.3.18** — a security fix related to the eMudhra CA certificate
 
 Release notes: [v3.5.6](https://github.com/argoproj/argo-cd/releases/tag/v3.5.6) · [v3.4.12](https://github.com/argoproj/argo-cd/releases/tag/v3.4.12) · [v3.3.18](https://github.com/argoproj/argo-cd/releases/tag/v3.3.18)
 
@@ -262,9 +372,11 @@ Release notes: [v3.5.6](https://github.com/argoproj/argo-cd/releases/tag/v3.5.6)
 
 A build tool.
 
-**What changed** — All three LTS lines remove the eMudhra and Sectigo AAA root CA certificates, whose trust was revoked after a private-key leak, from the bundled JDK. 9.3.1 additionally preserves packages of top-level alias chains when the pre-execution cache is discarded, closes the lock file channel when lock acquisition fails, and rewinds and reruns actions whose outputs were lost before download.
-
-**What to check when upgrading** — The 9.x line has a higher major than the version this digest uses as its baseline (8.7.0). The patches themselves are backward compatible with each line (9.3.1 with 9.0.1 and later), with nothing special to check.
+- **All three LTS lines** — remove the eMudhra and Sectigo AAA root CA certificates, whose trust was revoked after a private-key leak, from the bundled JDK
+- **9.3.1**
+  - Preserves packages of top-level alias chains when the pre-execution cache is discarded
+  - Closes the lock file channel when lock acquisition fails
+  - Rewinds and reruns actions whose outputs were lost before download
 
 Release notes: [9.3.1](https://github.com/bazelbuild/bazel/releases/tag/9.3.1) · [8.8.2](https://github.com/bazelbuild/bazel/releases/tag/8.8.2) · [7.7.2](https://github.com/bazelbuild/bazel/releases/tag/7.7.2)
 
@@ -272,9 +384,9 @@ Release notes: [9.3.1](https://github.com/bazelbuild/bazel/releases/tag/9.3.1) �
 
 A frontend linter/formatter toolchain.
 
-**What changed** — A large batch of nursery (experimental) lint rules for JavaScript, CSS, Vue, Playwright and TanStack Query was added, and bugs in the JS/TS/Markdown formatters, GraphQL and CSS were fixed. The CLI default reporter's summary is now written to stderr.
-
-**What to check when upgrading** — CI scripts that parse stdout may appear to lose the summary, so check them.
+- A large batch of nursery (experimental) lint rules added for JavaScript, CSS, Vue, Playwright and TanStack Query
+- Fixed bugs in the JS/TS/Markdown formatters, GraphQL and CSS
+- The CLI default reporter's summary is now written to stderr — CI scripts that parse stdout may appear to lose the summary
 
 Release notes: [v2.6.3](https://github.com/biomejs/biome/releases/tag/%40biomejs%2Fbiome%402.6.3)
 
@@ -282,9 +394,10 @@ Release notes: [v2.6.3](https://github.com/biomejs/biome/releases/tag/%40biomejs
 
 A self-operable distributed durable object.
 
-**What changed** — Outbound TLS no longer trusts emSign ECC Root CA - G3 and the 8 eMudhra intermediate CAs whose keys were exposed. rustls was upgraded to 0.23.46, fixing acceptance of messages at encryption-level boundaries in the TLS 1.3 handshake (GHSA-2mjx-qc3c-rqvc). Nodes refuse to acquire a cell that has no ownership record but still has LTX in the bucket, logging "celld ownership record lost" at most once per 10 seconds per cell.
-
-**What to check when upgrading** — If v0.6.2 nodes are mixed in, a v0.6.2 node may start a cell with lost ownership records as empty, so bring every node to v0.6.3. Recovery steps are in the guarantees document.
+- Outbound TLS no longer trusts emSign ECC Root CA - G3 and the 8 eMudhra intermediate CAs whose keys were exposed
+- rustls upgraded to 0.23.46, fixing acceptance of messages at encryption-level boundaries in the TLS 1.3 handshake (GHSA-2mjx-qc3c-rqvc)
+- Nodes refuse to acquire a cell that has no ownership record but still has LTX in the bucket, logging "celld ownership record lost" at most once per 10 seconds per cell
+- If v0.6.2 nodes are mixed in, a v0.6.2 node may start a cell with lost ownership records as empty — bring every node to v0.6.3
 
 Release notes: [v0.6.3](https://github.com/denoland/celld/releases/tag/v0.6.3)
 
@@ -292,9 +405,14 @@ Release notes: [v0.6.3](https://github.com/denoland/celld/releases/tag/v0.6.3)
 
 A service discovery and configuration tool.
 
-**What changed** — It adds OIDC logout, HTTP2/gRPC support in API Gateway and a feature-gate framework, and upgrades security dependencies. On the other side, Enterprise request bodies now have a default 512 KiB limit, transparent proxy moved from iptables to nftables, and token permissions for leaf certificates and health checks are stricter.
-
-**What to check when upgrading** — This release includes breaking changes. First check that your nodes support nftables, that token ACL permissions are sufficient, and that request bodies stay under 512 KiB.
+- Adds OIDC logout
+- Adds HTTP2/gRPC support in API Gateway
+- Adds a feature-gate framework
+- Security dependencies upgraded
+- **Includes breaking changes**
+  - Enterprise request bodies now have a default 512 KiB limit
+  - Transparent proxy moved from iptables to nftables — nodes must support nftables
+  - Token permissions for leaf certificates and health checks are stricter
 
 Release notes: [v2.1.0](https://github.com/hashicorp/consul/releases/tag/v2.1.0)
 
@@ -302,9 +420,14 @@ Release notes: [v2.1.0](https://github.com/hashicorp/consul/releases/tag/v2.1.0)
 
 A Kubernetes add-on for managing external infrastructure.
 
-**What changed** — v2.4.3 updates Go to 1.26.10 and removes the compromised eMudhra root, stops caching truncated package downloads, fixes Usage label rewriting, and allows XR scaling for crossplane-edit/admin. v2.3.7 has the same fixes plus fail-closed claim handling when XRDs cannot be listed. v2.2.7 has the same Go, download and Usage fixes with dependency updates, and v1.20.14 is a security-only patch with Go 1.26.10 and a new distroless base image.
-
-**What to check when upgrading** — No breaking changes. Move to the latest patch of the line you use.
+- **v2.4.3**
+  - Updates Go to 1.26.10 and removes the compromised eMudhra root
+  - Stops caching truncated package downloads
+  - Fixes Usage label rewriting
+  - Allows XR scaling for crossplane-edit/admin
+- **v2.3.7** — the same fixes plus fail-closed claim handling when XRDs cannot be listed
+- **v2.2.7** — the same Go, download and Usage fixes with dependency updates
+- **v1.20.14** — a security-only patch with Go 1.26.10 and a new distroless base image
 
 Release notes: [v2.4.3](https://github.com/crossplane/crossplane/releases/tag/v2.4.3) · [v2.3.7](https://github.com/crossplane/crossplane/releases/tag/v2.3.7) · [v2.2.7](https://github.com/crossplane/crossplane/releases/tag/v2.2.7) · [v1.20.14](https://github.com/crossplane/crossplane/releases/tag/v1.20.14)
 
@@ -312,9 +435,9 @@ Release notes: [v2.4.3](https://github.com/crossplane/crossplane/releases/tag/v2
 
 A Java build tool.
 
-**What changed** — The release page highlights three things: Java 27 support, reuse of Maven mirror settings, and links to problem locations in build output. It does not list individual fixes and points to the release notes on docs.gradle.org.
-
-**What to check when upgrading** — No breaking changes are visible in the notes. Follow the official release notes for the wrapper upgrade procedure.
+- Java 27 support
+- Reuse of Maven mirror settings
+- Links to problem locations in build output
 
 Release notes: [9.8.2](https://github.com/gradle/gradle/releases/tag/v9.8.2)
 
@@ -322,9 +445,15 @@ Release notes: [9.8.2](https://github.com/gradle/gradle/releases/tag/v9.8.2)
 
 A tool for running open models locally.
 
-**What changed** — v0.40.11 supports speech generation on macOS through `ollama run` and the `/v1/audio/speech` endpoint, and adds the d3 decision model family (2B–27B). v0.40.10 added NVIDIA Nemotron 3.5 Bolt E4B (Gemma 4-based vision-language, 128K context), and v0.40.8 introduced Flint, an MoE coding model (40B total, about 2.5B active, 262K context), starting macOS-only. v0.40.9 extends Flint to Linux and Windows, reports streaming generation failures, and passes cloud model context settings to coding tools.
-
-**What to check when upgrading** — No breaking changes. Safe to upgrade as is.
+- **v0.40.11**
+  - Speech generation on macOS through `ollama run` and the `/v1/audio/speech` endpoint
+  - Adds the d3 decision model family (2B–27B)
+- **v0.40.10** — adds NVIDIA Nemotron 3.5 Bolt E4B (Gemma 4-based vision-language, 128K context)
+- **v0.40.8** — introduces Flint, an MoE coding model (40B total, about 2.5B active, 262K context), starting macOS-only
+- **v0.40.9**
+  - Extends Flint to Linux and Windows
+  - Reports streaming generation failures
+  - Passes cloud model context settings to coding tools
 
 Release notes: [v0.40.11](https://github.com/ollama/ollama/releases/tag/v0.40.11)
 
@@ -332,9 +461,17 @@ Release notes: [v0.40.11](https://github.com/ollama/ollama/releases/tag/v0.40.11
 
 A 2D graphics (Skia) library for React Native.
 
-**What changed** — v3.8.0 fixes factory method names that repeated the namespace and removes `SkiaPictureView`. v3.7.x (5 patches) updates to Skia m157, adds an Android triple-FIFO swapchain, full refresh rate presentation on ProMotion devices, Canvas children rendering via the React 19.2 reconciler, and recorder pooling, and exposes device loss to JS. v2.15.2 is a 2.x backport fixing native view ID handling, Metal device retention and more.
-
-**What to check when upgrading** — If you use `SkiaPictureView`, migrate off it before moving to v3.8.0.
+- **v3.8.0**
+  - Fixes factory method names that repeated the namespace
+  - Removes `SkiaPictureView` — if you use it, migrate off it before upgrading
+- **v3.7.x (5 patches)**
+  - Updates to Skia m157
+  - Adds an Android triple-FIFO swapchain
+  - Adds full refresh rate presentation on ProMotion devices
+  - Adds Canvas children rendering via the React 19.2 reconciler
+  - Adds recorder pooling
+  - Exposes device loss to JS
+- **v2.15.2** — a 2.x backport fixing native view ID handling, Metal device retention and more
 
 Release notes: [v3.8.0](https://github.com/wcandillon/react-native-skia/releases/tag/v3.8.0) · [v3.7.4](https://github.com/wcandillon/react-native-skia/releases/tag/v3.7.4) · [v2.15.2](https://github.com/wcandillon/react-native-skia/releases/tag/v2.15.2)
 
@@ -342,9 +479,14 @@ Release notes: [v3.8.0](https://github.com/wcandillon/react-native-skia/releases
 
 A JavaScript/TypeScript bundler.
 
-**What changed** — A new `isBundled` option selects the browser external stub format, entry modules are marked in the HMR module graph, and module starts are now marked with `// <id>` comments instead of `#region`. Fixes cover `this.resolve` recursion among `skipSelf: true` plugins, external require when ssr.target is webworker, wrapping only static-specifier dynamic imports with `__vitePreload`, and eager module wrapping under strict execution order; oxc was bumped to 0.155.0.
-
-**What to check when upgrading** — The comment format in output changed, so check any tools that depend on bundle output text.
+- New `isBundled` option selects the browser external stub format
+- Entry modules are marked in the HMR module graph
+- Module starts are now marked with `// <id>` comments instead of `#region` — check any tools that depend on bundle output text
+- Fixed `this.resolve` recursion among `skipSelf: true` plugins
+- Fixed external require when ssr.target is webworker
+- Fixed wrapping only static-specifier dynamic imports with `__vitePreload`
+- Fixed eager module wrapping under strict execution order
+- oxc bumped to 0.155.0
 
 Release notes: [v1.2.15](https://github.com/rolldown/rolldown/releases/tag/v1.2.15)
 
@@ -352,9 +494,14 @@ Release notes: [v1.2.15](https://github.com/rolldown/rolldown/releases/tag/v1.2.
 
 A testing framework built on Rspack.
 
-**What changed** — Browser mode gained screenshot testing. The `toMatchScreenshot()` matcher compares an element or whole page against a baseline image and saves actual and diff images on mismatch; page screenshots default to the viewport, with a `fullPage` option. Also added: `locator.pressSequentially`, hydration support in browser-react `render`, `--trace` in the programmatic API, host-side merging of raw coverage in coverage-v8, and retries for workers killed by OOM.
-
-**What to check when upgrading** — No breaking changes are mentioned. Safe to upgrade as is.
+- **Screenshot testing added to browser mode**
+  - The `toMatchScreenshot()` matcher compares an element or whole page against a baseline image and saves actual and diff images on mismatch
+  - Page screenshots default to the viewport, with a `fullPage` option
+- `locator.pressSequentially` added
+- Hydration support in browser-react `render`
+- `--trace` in the programmatic API
+- Host-side merging of raw coverage in coverage-v8
+- Retries for workers killed by OOM
 
 Release notes: [v0.12.4](https://github.com/web-infra-dev/rstest/releases/tag/v0.12.4)
 
@@ -362,9 +509,12 @@ Release notes: [v0.12.4](https://github.com/web-infra-dev/rstest/releases/tag/v0
 
 Spring's application framework for AI engineering.
 
-**What changed** — It includes Anthropic SDK 2.72.0 and adds observability for TTS, transcription and Stability AI image models, Redis vector store metadata configuration, and a stateless MCP server customizer. Many bugs in the Cassandra, Anthropic, OpenAI, Ollama, Bedrock and Neo4j integrations were fixed, and the OpenAI SDK moved to 4.80.0 and the AWS SDK to 2.55.14.
-
-**What to check when upgrading** — When upgrading from 2.0.1, verify the integrations above still behave correctly if you use them.
+- Includes Anthropic SDK 2.72.0
+- Adds observability for TTS, transcription and Stability AI image models
+- Adds Redis vector store metadata configuration
+- Adds a stateless MCP server customizer
+- Many bugs fixed in the Cassandra, Anthropic, OpenAI, Ollama, Bedrock and Neo4j integrations
+- OpenAI SDK moved to 4.80.0 and AWS SDK to 2.55.14
 
 Release notes: [v2.0.2](https://github.com/spring-projects/spring-ai/releases/tag/v2.0.2)
 
@@ -372,9 +522,15 @@ Release notes: [v2.0.2](https://github.com/spring-projects/spring-ai/releases/ta
 
 A tool for building modular Spring Boot applications.
 
-**What changed** — 2.1.2 makes `@ApplicationModuleTest` work in nested test classes on Spring Boot 4.2 and fixes about 15 issues including event publication resubmission, MongoDB archive mode, the staleness monitor, event hashing and AOT initializer ordering. 2.0.9 backports the same fixes to the 2.0 line and fixes a shared module listing itself as an allowed target, and 1.4.14 fixes that problem plus `WorkingDirectoryChangesDetector` failing in git submodule work trees.
-
-**What to check when upgrading** — No breaking changes. Move to the latest patch of your line.
+- **2.1.2**
+  - Makes `@ApplicationModuleTest` work in nested test classes on Spring Boot 4.2
+  - Fixes about 15 issues including event publication resubmission, MongoDB archive mode, the staleness monitor, event hashing and AOT initializer ordering
+- **2.0.9**
+  - Backports the same fixes to the 2.0 line
+  - Fixes a shared module listing itself as an allowed target
+- **1.4.14**
+  - Fixes a shared module listing itself as an allowed target
+  - Fixes `WorkingDirectoryChangesDetector` failing in git submodule work trees
 
 Release notes: [2.1.2](https://github.com/spring-projects/spring-modulith/releases/tag/2.1.2) · [2.0.9](https://github.com/spring-projects/spring-modulith/releases/tag/2.0.9) · [1.4.14](https://github.com/spring-projects/spring-modulith/releases/tag/1.4.14)
 
@@ -382,9 +538,11 @@ Release notes: [2.1.2](https://github.com/spring-projects/spring-modulith/releas
 
 Spring's secrets management library.
 
-**What changed** — Fixes cover `RestClientAdapter` dropping POST bodies, a health status deserialization problem, a `CertificateBundle` type error, and a null value error in `SecretLeaseCreatedEvent`. Dependencies such as Spring Framework, Jackson and Bouncy Castle were also upgraded.
-
-**What to check when upgrading** — Safe to upgrade as is.
+- Fixed `RestClientAdapter` dropping POST bodies
+- Fixed a health status deserialization problem
+- Fixed a `CertificateBundle` type error
+- Fixed a null value error in `SecretLeaseCreatedEvent`
+- Dependencies such as Spring Framework, Jackson and Bouncy Castle upgraded
 
 Release notes: [4.1.1](https://github.com/spring-projects/spring-vault/releases/tag/4.1.1)
 
@@ -392,9 +550,11 @@ Release notes: [4.1.1](https://github.com/spring-projects/spring-vault/releases/
 
 A UI component development tool.
 
-**What changed** — v10.6.3 adds Vitest 5 support and fixes an app-router mock crash with Next.js 16.4 and the `ArgsStore` return type. v10.6.4 is a single fix that skips registering the TypeScript loader hook in Jest.
-
-**What to check when upgrading** — Safe to upgrade as is.
+- **v10.6.3**
+  - Adds Vitest 5 support
+  - Fixes an app-router mock crash with Next.js 16.4
+  - Fixes the `ArgsStore` return type
+- **v10.6.4** — a single fix that skips registering the TypeScript loader hook in Jest
 
 Release notes: [v10.6.4](https://github.com/storybookjs/storybook/releases/tag/v10.6.4) · [v10.6.3](https://github.com/storybookjs/storybook/releases/tag/v10.6.3)
 
@@ -402,12 +562,16 @@ Release notes: [v10.6.4](https://github.com/storybookjs/storybook/releases/tag/v
 
 An Infrastructure as Code tool.
 
-**What changed** — v1.17.0 allows variables and locals in provider requirements, adds the `-minimal-refresh` plan option, and makes Terraform Policy generally available (GA). The init log now prints provider versions, mock providers support ephemeral resources, and panics in the `pow` and `log` functions were fixed. v1.16.7 fixes a panic when running `terraform test` against schemas with deprecated values and is built with Go 1.26.10, so it no longer trusts certificates chained through the compromised eMudhra intermediate CA.
-
-**What to check when upgrading** — v1.17.0 adds a `format_version` field to JSON output, so check any tooling that parses it. If you stay on the 1.16 line, move to v1.16.7.
+- **v1.17.0**
+  - Variables and locals allowed in provider requirements
+  - Adds the `-minimal-refresh` plan option
+  - Terraform Policy is generally available (GA)
+  - The init log prints provider versions
+  - Mock providers support ephemeral resources
+  - Fixed panics in the `pow` and `log` functions
+  - Adds a `format_version` field to JSON output
+- **v1.16.7**
+  - Fixes a panic when running `terraform test` against schemas with deprecated values
+  - Built with Go 1.26.10, so it no longer trusts certificates chained through the compromised eMudhra intermediate CA
 
 Release notes: [v1.17.0](https://github.com/hashicorp/terraform/releases/tag/v1.17.0) · [v1.16.7](https://github.com/hashicorp/terraform/releases/tag/v1.16.7)
-
-## Wrap-up
-
-Prerelease versions — Storybook 11.0.0 alpha, Prisma 8.0.0 RC (`rc.20`), Vitest 5.1.0 beta, Rspack 2.3.0 beta, Omarchy 4.5.0 RC and podman 6.2.0 RC — are not stable releases and were left out. ClickHouse, LogTape, GitLab, Istio, React Router, Visual Studio Code, Flutter, Go and Obsidian had releases but their notes did not let us confirm what changed, so they were left out of the body; TypeScript, Expo SDK, GraalVM, JDK, PyTorch, Android, Cursor, GitButler, Manus and Xcode were skipped this week because their official pages could not be loaded or could not be verified well enough.
