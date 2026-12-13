@@ -6,7 +6,16 @@
     <description>홍승아 기술 블로그 — 개발하며 배우고 고민한 내용을 정리하고, 실무 경험과 기술 지식을 공유합니다.</description>
     <language>ko-KR</language>
     <atom:link href="https://seungahhong.github.io/ko/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 05 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>이번 주 패키지 릴리스 정리 — 2026-12-13</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-12-13-package-release-weekly/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-12-13-package-release-weekly/</guid>
+      <pubDate>Sat, 12 Dec 2026 15:00:00 GMT</pubDate>
+      <description>Node.js LTS 세 라인·Valkey 여섯 라인·Gradle·Grafana·Kubernetes가 한꺼번에 보안 릴리스를 냈고, Hono는 ESM 전용으로 바뀌고 런타임 어댑터를 @hono/ 패키지로 떼어낸 메이저 5.0을 냈습니다. 기간은 2026-12-06…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>주간 릴리스</category>
+    </item>
     <item>
       <title>이번 주 패키지 릴리스 정리 — 2026-12-06</title>
       <link>https://seungahhong.github.io/ko/posts/2026-12-06-package-release-weekly/</link>

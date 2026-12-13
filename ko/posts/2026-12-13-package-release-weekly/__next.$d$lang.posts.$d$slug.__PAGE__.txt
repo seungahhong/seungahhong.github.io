@@ -1,0 +1,805 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/1kp1oeb8_fly1.js"
+5:I[20884,["$4"],"default"]
+6:I[92766,["$4"],"default"]
+e:"/_next/static/chunks/2dd595mbgv4py.js"
+f:"/_next/static/chunks/43zhedf-8k_d8.js"
+10:I[53403,["$4","$e","$f"],"default"]
+11:I[89861,["$4","$e","$f"],""]
+19:"ViewportBoundary"
+1a:I[21876,["$4"],"$19"]
+1b:"MetadataBoundary"
+1c:I[21876,["$4"],"$1b"]
+1d:"$Sreact.suspense"
+1e:I[54903,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+d:T692,{"@context":"https://schema.org","@type":"BlogPosting","headline":"이번 주 패키지 릴리스 정리 — 2026-12-13","description":"Node.js LTS 세 라인·Valkey 여섯 라인·Gradle·Grafana·Kubernetes가 한꺼번에 보안 릴리스를 냈고, Hono는 ESM 전용으로 바뀌고 런타임 어댑터를 @hono/ 패키지로 떼어낸 메이저 5.0을 냈습니다. 기간은 2026-12-06…","datePublished":"2026-12-13T00:00:00+09:00","dateModified":"2026-12-13T00:00:00+09:00","inLanguage":"ko-KR","url":"https://seungahhong.github.io/ko/posts/2026-12-13-package-release-weekly/","mainEntityOfPage":{"@type":"WebPage","@id":"https://seungahhong.github.io/ko/posts/2026-12-13-package-release-weekly/"},"image":"https://seungahhong.github.io/blog-assets/2026/12/assets/13/thumbnail.png","keywords":[],"articleSection":"주간 릴리스","wordCount":8591,"timeRequired":"PT24M","isPartOf":{"@id":"https://seungahhong.github.io/ko/#blog"},"author":{"@type":"Person","@id":"https://seungahhong.github.io/#person","name":"홍승아","url":"https://seungah-portfolio.vercel.app","jobTitle":"Frontend Engineer","sameAs":["https://github.com/seungahhong","https://www.linkedin.com/in/seungahhong/","https://seungah-portfolio.vercel.app","https://material-debt-c1c.notion.site/39b2a3cc75bb80b1a4c0cacbf6af8cd1"]},"publisher":{"@type":"Person","@id":"https://seungahhong.github.io/#person","name":"홍승아","url":"https://seungah-portfolio.vercel.app","jobTitle":"Frontend Engineer","sameAs":["https://github.com/seungahhong","https://www.linkedin.com/in/seungahhong/","https://seungah-portfolio.vercel.app","https://material-debt-c1c.notion.site/39b2a3cc75bb80b1a4c0cacbf6af8cd1"]}}c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$d"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"홈\",\"item\":\"https://seungahhong.github.io/ko/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"포스트\",\"item\":\"https://seungahhong.github.io/ko/posts/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"이번 주 패키지 릴리스 정리 — 2026-12-13\",\"item\":\"https://seungahhong.github.io/ko/posts/2026-12-13-package-release-weekly/\"}]}"}}],["$","$L10",null,{}],["$","div",null,{"className":"max-w-deck mx-auto px-[18px] pb-10 md:px-[34px]","children":["$","div",null,{"className":"grid grid-cols-1 gap-12 lg:grid-cols-[minmax(0,1fr)_236px]","children":[["$","article",null,{"className":"max-w-article min-w-0","children":[["$","header",null,{"className":"border-line border-b pt-10 pb-7","children":[["$","nav",null,{"aria-label":"breadcrumb","className":"text-faint font-mono text-[12px]","children":["$","ol",null,{"className":"flex flex-wrap items-center gap-1.5","children":[["$","li",null,{"children":["$","$L11",null,{"href":"/ko","className":"text-muted hover:text-accent","children":"홈"}]}],["$","li",null,{"aria-hidden":"true","children":"/"}],["$","li",null,{"children":["$","$L11",null,{"href":"/ko/posts","className":"text-muted hover:text-accent","children":"포스트"}]}],["$","li",null,{"aria-hidden":"true","children":"/"}],["$","li",null,{"children":["$","span",null,{"className":"text-accent","children":"주간 릴리스"}]}],["$","li",null,{"aria-hidden":"true","children":"/"}],["$","li",null,{"aria-current":"page","className":"text-muted max-w-[40ch] truncate","children":"이번 주 패키지 릴리스 정리 — 2026-12-13"}]]}]}],["$","h1",null,{"className":"text-ink my-4 text-[clamp(24px,3vw,34px)] leading-[1.22] font-extrabold tracking-tight","children":"이번 주 패키지 릴리스 정리 — 2026-12-13"}],"$L12",false,false]}],"$L13","$L14"]}],"$L15"]}]}]],["$L16"],"$L17"]}],"p":"$@18","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"2026-12-13-package-release-weekly","s":[]},"h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"posts","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":{"n":"lang","t":"d","k":"ko","s":["about","blog"]},"h":32,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"이번 주 패키지 릴리스 정리 — 2026-12-13 · 홍승아 기술 블로그"}],["$","meta","1",{"name":"description","content":"Node.js LTS 세 라인·Valkey 여섯 라인·Gradle·Grafana·Kubernetes가 한꺼번에 보안 릴리스를 냈고, Hono는 ESM 전용으로 바뀌고 런타임 어댑터를 @hono/ 패키지로 떼어낸 메이저 5.0을 냈습니다. 기간은 2026-12-06…"}],["$","link","2",{"rel":"author","href":"https://seungah-portfolio.vercel.app"}],["$","meta","3",{"name":"author","content":"홍승아"}],["$","meta","4",{"name":"creator","content":"홍승아"}],["$","meta","5",{"name":"publisher","content":"홍승아"}],["$","meta","6",{"name":"googlebot","content":"max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","link","7",{"rel":"canonical","href":"https://seungahhong.github.io/ko/posts/2026-12-13-package-release-weekly/"}],["$","link","8",{"rel":"alternate","hrefLang":"ko","href":"https://seungahhong.github.io/ko/posts/2026-12-13-package-release-weekly/"}],["$","link","9",{"rel":"alternate","hrefLang":"en","href":"https://seungahhong.github.io/en/posts/2026-12-13-package-release-weekly/"}],["$","link","10",{"rel":"alternate","hrefLang":"x-default","href":"https://seungahhong.github.io/ko/posts/2026-12-13-package-release-weekly/"}],["$","link","11",{"rel":"alternate","type":"application/rss+xml","href":"https://seungahhong.github.io/ko/rss.xml"}],["$","meta","12",{"name":"google-site-verification","content":"DafIPWtLpIjdEIuERhMFfutDl2IoaF8b6CQTBYF6qsQ"}],["$","meta","13",{"name":"naver-site-verification","content":"ab246841529a97bcf76ac7ed42d5a5c457a381bc"}],["$","meta","14",{"property":"og:title","content":"이번 주 패키지 릴리스 정리 — 2026-12-13"}],["$","meta","15",{"property":"og:description","content":"Node.js LTS 세 라인·Valkey 여섯 라인·Gradle·Grafana·Kubernetes가 한꺼번에 보안 릴리스를 냈고, Hono는 ESM 전용으로 바뀌고 런타임 어댑터를 @hono/ 패키지로 떼어낸 메이저 5.0을 냈습니다. 기간은 2026-12-06…"}],["$","meta","16",{"property":"og:url","content":"https://seungahhong.github.io/ko/posts/2026-12-13-package-release-weekly/"}],["$","meta","17",{"property":"og:site_name","content":"홍승아 기술 블로그"}],["$","meta","18",{"property":"og:locale","content":"ko_KR"}],["$","meta","19",{"property":"og:image","content":"https://seungahhong.github.io/blog-assets/2026/12/assets/13/thumbnail.png"}],["$","meta","20",{"property":"og:image:alt","content":"이번 주 패키지 릴리스 정리 — 2026-12-13"}],["$","meta","21",{"property":"og:locale:alternate","content":"en_US"}],["$","meta","22",{"property":"og:type","content":"article"}],["$","meta","23",{"property":"article:published_time","content":"2026-12-13T00:00:00+09:00"}],["$","meta","24",{"property":"article:modified_time","content":"2026-12-13T00:00:00+09:00"}],["$","meta","25",{"property":"article:author","content":"https://seungah-portfolio.vercel.app"}],["$","meta","26",{"property":"article:section","content":"주간 릴리스"}],["$","meta","27",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","28",{"name":"twitter:title","content":"이번 주 패키지 릴리스 정리 — 2026-12-13"}],["$","meta","29",{"name":"twitter:description","content":"Node.js LTS 세 라인·Valkey 여섯 라인·Gradle·Grafana·Kubernetes가 한꺼번에 보안 릴리스를 냈고, Hono는 ESM 전용으로 바뀌고 런타임 어댑터를 @hono/ 패키지로 떼어낸 메이저 5.0을 냈습니다. 기간은 2026-12-06…"}],["$","meta","30",{"name":"twitter:image","content":"https://seungahhong.github.io/blog-assets/2026/12/assets/13/thumbnail.png"}],["$","link","31",{"rel":"icon","href":"/favicon.svg","type":"image/svg+xml"}],["$","$L1e","32",{}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$9"}},"a":"$@20","u":"$@21","b":"PBFsbTrKLiw8koDELVrF0"}
+23:I[25682,["$4","$e","$f"],"default"]
+24:I[27722,["$4","$e","$f"],"default"]
+25:I[21876,["$4"],"OutletBoundary"]
+12:["$","div",null,{"className":"flex flex-wrap items-center gap-2.5","children":[["$","span",null,{"className":"grid h-[26px] w-[26px] place-items-center rounded-full text-[11px] font-bold text-white","style":{"background":"linear-gradient(135deg, var(--signal), var(--accent))"},"aria-hidden":"true","children":"홍"}],["$","span",null,{"className":"text-ink text-[13.5px] font-semibold","children":"홍승아"}],["$","span",null,{"className":"text-line","aria-hidden":"true","children":"·"}],["$","time",null,{"dateTime":"2026-12-13","className":"meta-mono","children":"2026.12.13"}],["$","span",null,{"className":"text-line","aria-hidden":"true","children":"·"}],["$","span",null,{"className":"meta-mono","children":[24,"분"]}]]}]
+22:Tce75,<h3 id="️-한-줄-요약">✍️ 한 줄 요약<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#️-한-줄-요약"><span class="icon icon-link"></span></a></h3>
+<p>Node.js LTS 세 라인·Valkey 여섯 라인·Gradle·Grafana·Kubernetes가 한꺼번에 보안 릴리스를 냈고, Hono는 ESM 전용으로 바뀌고 런타임 어댑터를 <code>@hono/*</code> 패키지로 떼어낸 메이저 5.0을 냈습니다.</p>
+<h3 id="이번-주-한눈에-보기">이번 주 한눈에 보기<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#이번-주-한눈에-보기"><span class="icon icon-link"></span></a></h3>
+<p>기간은 2026-12-06 ~ 2026-12-13(KST)입니다. 추적 중인 87개 패키지 가운데 35개의 새 변경점을 확인했습니다.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>패키지</th><th>버전</th><th>릴리스 공지</th><th>변경점</th></tr></thead><tbody><tr><td>Node.js (자바스크립트 런타임)</td><td>v26.15.0 (LTS) · v24.24.0 (LTS) · v22.24.0 (LTS)</td><td><a href="https://github.com/nodejs/node/blob/main/doc/changelogs/CHANGELOG_V26.md#26.15.0">있음</a></td><td>보안 릴리스: TLS·HTTP/2·crypto 등 High 4건 포함 CVE 15~17건 수정</td></tr><tr><td>astro (JavaScript 웹 프레임워크)</td><td>7.5.1 · 7.5.0</td><td><a href="https://github.com/withastro/astro/blob/main/packages/astro/CHANGELOG.md">있음</a></td><td><code>serverIslands.routePrefix</code>, 빌드 결과물 이동 지원, 실험적 컬렉션 메타데이터</td></tr><tr><td>ClickHouse (컬럼형 데이터베이스)</td><td>v26.8.63.7-lts (패치 7개)</td><td><a href="https://github.com/ClickHouse/ClickHouse/tree/master/docs/changelogs">있음</a></td><td>자격 증명 마스킹 통일, <code>dictHas</code> 등 권한 검사, KeeperMap 경로 고정, 크래시 수정</td></tr><tr><td>Zed (코드 에디터)</td><td>v1.32.0</td><td>없음</td><td>Git 패널의 staged/unstaged 단독 diff, Linux 샌드박스 부정 패턴, GPU 메모리 누수 수정</td></tr><tr><td>pnpm (Node.js 패키지 매니저)</td><td>12.29.0 · 12.28.0</td><td><a href="https://github.com/pnpm/pnpm/blob/v12.29.0/.changeset/changelogs/pnpm%4012.29.0.md">있음</a></td><td><code>install --filter</code>로 일부 의존성만 설치, <code>rustup</code> 도구, pnpm 13 대비 경고, 보안 수정</td></tr><tr><td>🔺 메이저 Electron (데스크톱 앱 플랫폼)</td><td>45.7.0 · 44.12.2 · 43.9.2</td><td>없음</td><td>Chromium·V8 등 수정 84건 반영(45), Windows Ctrl+C 처리 복구(45·44)</td></tr><tr><td>Oxlint (JS/TS Linter)</td><td>1.97.0</td><td><a href="https://github.com/oxc-project/oxc/blob/main/npm/oxlint/CHANGELOG.md">있음</a></td><td>JSDoc 규칙 3종 추가, <code>require-param</code> 검사 범위 확대</td></tr><tr><td>Next.js (서버렌더링 React 프레임워크)</td><td>16.5.1</td><td>없음</td><td>번들된 Go SDK 모듈 검증, Ubuntu 26.04 의존성 설치, Go 라우트 진단 수정</td></tr><tr><td>Nuxt UI (UI 라이브러리)</td><td>4.13.2</td><td>없음</td><td>prose Accordion·Tabs가 신뢰할 수 없는 <code>items</code>의 컴포넌트를 무시</td></tr><tr><td>Deno (TypeScript 런타임)</td><td>v2.9.9</td><td><a href="https://github.com/denoland/deno/blob/main/Releases.md">있음</a></td><td>TypeScript 포크를 버리고 네이티브 tsc로 타입 검사, <code>export =</code> 오류 처리</td></tr><tr><td>FastAPI (Python 웹 프레임워크)</td><td>0.168.0 · 0.167.0 · 0.166.0</td><td><a href="https://github.com/fastapi/fastapi/blob/master/docs/en/docs/release-notes.md">있음</a></td><td>lifespan 의존성, <code>dependencies=</code>의 <code>Annotated</code>, 컨텍스트 매니저 의존성</td></tr><tr><td>Grafana (메트릭 대시보드)</td><td>13.4.0 · 13.3.3 · 13.2.8 · 13.1.12 · 13.0.15 · 12.4.17</td><td><a href="https://github.com/grafana/grafana/blob/main/CHANGELOG.md">있음</a></td><td>CVE-2026-88965 등 보안 수정, 새 홈페이지·쿼리 에디터 GA, Jaeger 익스포터 deprecated</td></tr><tr><td>Grafana Tempo (분산 트레이싱 백엔드)</td><td>v3.1.2 · v3.0.6 · v2.10.11</td><td><a href="https://github.com/grafana/tempo/blob/v3.1.2/CHANGELOG.md">있음</a></td><td>brotli·go-jose·x/net 등 의존성 CVE 대응, Tempo Operator 커뮤니티 이관</td></tr><tr><td>Homebrew (macOS 패키지 매니저)</td><td>7.0.21 (패치 2개)</td><td>없음</td><td><code>doctor</code>가 링크 충돌 이름 표시, <code>autoremove</code> 복구 안내, 설치·감사 속도 개선</td></tr><tr><td>🔺 메이저 Omarchy (Arch Linux Hyprland 설정)</td><td>v4.6.1</td><td>없음</td><td>Secure Boot·부팅 순서 보정, ASUS·HP·Snapdragon 노트북 하드웨어 대응</td></tr><tr><td>React Native (모바일 앱 프레임워크)</td><td>0.89.0</td><td><a href="https://github.com/facebook/react-native/blob/main/CHANGELOG.md">있음</a></td><td><code>useAppState()</code> 훅, Android <code>Text</code> 줄바꿈 props, <code>assets-registry</code> 등 다수 제거</td></tr><tr><td>Vite (프론트엔드 빌드 도구)</td><td>8.4.2</td><td><a href="https://github.com/vitejs/vite/blob/main/packages/vite/CHANGELOG.md">있음</a></td><td>CLI 시작 오류에 플러그인 이름 표시, Svelte <code>#snippet</code> 스캔 수정</td></tr><tr><td>Angular (JavaScript 프레임워크)</td><td>22.3.3</td><td><a href="https://github.com/angular/angular/blob/main/CHANGELOG.md">있음</a></td><td><code>resource</code> 재로드 멈춤, 폼 reset 값 동기화, <code>NgControl</code> 초기화 수정</td></tr><tr><td>ESLint (JavaScript 코드 분석 도구)</td><td>10.17.0</td><td><a href="https://github.com/eslint/eslint/blob/main/CHANGELOG.md">있음</a></td><td>suppressions 파일로 억제된 규칙은 자동 수정 생략, autofix 안전성 수정 다수</td></tr><tr><td>🔺 메이저 Hono (엣지용 웹 프레임워크)</td><td>5.0.2 (패치 2개) · 4.13.26</td><td><a href="https://github.com/honojs/hono/blob/main/docs/MIGRATION.md">있음</a></td><td>메이저 5: ESM 전용·Node 22.12+, 어댑터 <code>@hono/*</code> 분리, 서명 쿠키 형식 변경</td></tr><tr><td>Kubernetes (컨테이너 오케스트레이션)</td><td>v1.37.4 · v1.36.8 · v1.35.12</td><td><a href="https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.37.md">있음</a></td><td>x/net·x/text CVE 대응, DRA admin access 버그, GC 리다이렉트 차단</td></tr><tr><td>React Router (React 라우팅 라이브러리)</td><td>8.5.4</td><td><a href="https://github.com/remix-run/react-router/blob/main/packages/react-router/CHANGELOG.md">있음</a></td><td>fetcher 리다이렉트 뒤 <code>loading</code> 멈춤, 307/308 재제출, 절대 경로 자식 라우트 오류</td></tr><tr><td>Rspack (웹 번들러)</td><td>2.3.7</td><td>없음</td><td>CSS Modules 스코프 수정, 순수 전역 호출 트리 셰이킹, 성능 개선</td></tr><tr><td>Spring Tools (Spring 코딩 환경 도구)</td><td>5.5.0</td><td><a href="https://github.com/spring-projects/spring-tools/blob/5.5.0.RELEASE/vscode-extensions/vscode-spring-boot/CHANGELOG.md">있음</a></td><td>구조 뷰의 git 기준 diff·의존성 요소 표시, <code>${...}</code> 플레이스홀더 경고</td></tr><tr><td>Argo CD (Kubernetes 배포 도구)</td><td>v3.6.6 · v3.5.12 · v3.4.18</td><td>없음</td><td>프로젝트 대상의 부정 네임스페이스 적용, 캐시 TTL·Redis 유실 복구 수정</td></tr><tr><td>Biome (프론트엔드 툴체인)</td><td>2.6.11</td><td><a href="https://github.com/biomejs/biome/blob/main/packages/@biomejs/biome/CHANGELOG.md">있음</a></td><td>nursery 규칙 6종 추가(<code>noUnsafeMemberAccess</code>·<code>useSetHas</code> 등)</td></tr><tr><td>Flutter (네이티브 앱 프레임워크)</td><td>3.50.3</td><td><a href="https://github.com/flutter/flutter/blob/3.50.3/CHANGELOG.md">있음</a></td><td>Impeller Android 크래시·빈 이미지, Wayland 배율, 접근성 트리 멈춤 수정</td></tr><tr><td>Go (프로그래밍 언어)</td><td>go1.27.5 · go1.26.12</td><td>없음</td><td>MIME·HTTP/2 과다 할당 수정, sum.golang.org ML-DSA 서명 요구, 컴파일러 수정</td></tr><tr><td>Gradle (Java 빌드 도구)</td><td>9.9.4 · 8.14.9</td><td><a href="https://github.com/gradle/gradle/blob/v9.9.4/platforms/documentation/docs/src/docs/release/notes.md">있음</a></td><td>Kotlin DSL 플러그인 접근자 코드 주입(Critical 9.3) 등 보안 수정 2건</td></tr><tr><td>Lima (Linux 가상 머신)</td><td>v2.3.1</td><td>없음</td><td>게스트 에이전트 재연결 단축, Podman v6 포트 감지, QEMU 드라이버 경쟁 조건 수정</td></tr><tr><td>ollama (로컬 오픈 모델 실행)</td><td>v0.40.22</td><td>없음</td><td>끊긴 스트림을 불완전으로 보고, MLX 러너 stop 시퀀스·배치 디코딩 개선</td></tr><tr><td>Rolldown (JS/TS 번들러)</td><td>1.5.0</td><td><a href="https://github.com/rolldown/rolldown/blob/main/CHANGELOG.md">있음</a></td><td>Breaking: dev 모드 pull 방식 HMR·지연 컴파일, source phase import, <code>inlineChunks</code></td></tr><tr><td>🔺 메이저 Storybook (UI 컴포넌트 개발 도구)</td><td>11.0.5 (패치 3개)</td><td><a href="https://github.com/storybookjs/storybook/blob/next/CHANGELOG.md">있음</a></td><td>파일 수정 뒤 dev 서버 멈춤 39초→2.2초, 시작 속도 개선, 자동 마이그레이션 추가</td></tr><tr><td>Valkey (키/밸류 스토어)</td><td>9.2.2 · 9.1.5 · 9.0.9 · 8.1.13 · 8.0.14 · 7.2.17</td><td><a href="https://github.com/valkey-io/valkey/blob/9.2.2/00-RELEASENOTES">있음</a></td><td>보안 릴리스: 스크립트 디버거·RESTORE·Sentinel 등 CVE 8건 수정</td></tr><tr><td>Vue Router (Vue.js 라우팅 라이브러리)</td><td>5.7.1 · 5.7.0</td><td><a href="https://github.com/vuejs/router/blob/main/packages/router/CHANGELOG.md">있음</a></td><td>실험적 API breaking 변경, 페이지 트리 빌더, Vapor SSR 하이드레이션</td></tr></tbody></table>
+<h3 id="패키지별-변경-내용">패키지별 변경 내용<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#패키지별-변경-내용"><span class="icon icon-link"></span></a></h3>
+<h4 id="nodejs-v26150--v24240--v22240">Node.js v26.15.0 · v24.24.0 · v22.24.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#nodejs-v26150--v24240--v22240"><span class="icon icon-link"></span></a></h4>
+<p>자바스크립트 런타임입니다.</p>
+<ul>
+<li>LTS 세 라인의 보안 수정 — 26 라인 17건, 24 라인 16건, 22 라인 15건</li>
+<li><strong>심각도 High 네 건</strong>
+<ul>
+<li>HTTP/2에서 읽는 도중 <code>FileHandle</code>이 해제되던 문제 (CVE-2026-143941)</li>
+<li>TLS 재협상 때 <code>authorized</code> 값이 초기화되지 않던 문제 (CVE-2026-143942)</li>
+<li>대괄호로 감싼 IPv6 서버 이름 검증 문제 (CVE-2026-143943)</li>
+<li>공개 PEM을 해석할 때 프롬프트가 뜨던 문제 (CVE-2026-143948)</li>
+</ul>
+</li>
+<li><strong>Medium·Low 수정 (일부)</strong>
+<ul>
+<li>TLS 세션 재개·CRL 적용·빈 <code>ca</code> 목록 처리</li>
+<li>HTTP/2의 GOAWAY 이후 종료 감지와 메모리 유지</li>
+<li>해석할 수 없는 프록시 URL의 자격 증명 가리기</li>
+<li>권한 모델의 힙 스냅숏 저장 위치 검사 (CVE-2026-123873, Low)</li>
+</ul>
+</li>
+<li>TLS 검증이 엄격해진 수정이 많음 — 빈 <code>ca</code> 목록이나 PSK·외부 세션을 쓰는 코드는 연결 확인 필요</li>
+<li>OpenSSL 3.5.10, llhttp 9.5.0, undici 올림</li>
+</ul>
+<p>릴리스 공지: <a href="https://github.com/nodejs/node/blob/main/doc/changelogs/CHANGELOG_V26.md#26.15.0">CHANGELOG_V26.md</a> · <a href="https://github.com/nodejs/node/blob/main/doc/changelogs/CHANGELOG_V24.md#24.24.0">CHANGELOG_V24.md</a> · <a href="https://github.com/nodejs/node/blob/main/doc/changelogs/CHANGELOG_V22.md#22.24.0">CHANGELOG_V22.md</a></p>
+<h4 id="astro-751--750">astro 7.5.1 · 7.5.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#astro-751--750"><span class="icon icon-link"></span></a></h4>
+<p>JavaScript 웹 프레임워크입니다.</p>
+<ul>
+<li><strong>7.5.0</strong>
+<ul>
+<li><code>serverIslands.routePrefix</code> 옵션 추가 — 서버 아일랜드 요청의 경로 접두사를 바꿔, 한 도메인에 여러 Astro 앱을 올렸을 때 요청이 어느 앱 것인지 경로로 구분</li>
+<li><code>astro build</code>가 만든 서버 코드에 빌드 머신의 절대 경로가 더 이상 들어가지 않음 — CI에서 빌드한 <code>dist/</code>를 다른 서버나 다른 운영체제로 옮겨 실행 가능, 옮겨 배포할 때는 <code>dist/</code> 옆에 <code>node_modules/</code>를 함께 둬야 함</li>
+<li>실험 기능 <code>experimental.collectionMetadata</code> 추가 — 컬렉션 이름을 몰라도 컬렉션을 찾음</li>
+<li>실험 기능으로 빌드 타임 콘텐츠 컬렉션을 SQLite 같은 스토리지 드라이버에 두는 기능 추가</li>
+<li><code>&#x3C;ClientRouter /></code>가 스크롤할 때마다 브라우저 히스토리에 써서 Safari에서 내부 링크가 10초간 먹통이 되던 문제 수정</li>
+<li><code>file()</code> 로더가 해석에 실패한 데이터 파일을 빈 컬렉션으로 넘기던 문제 수정 — 데이터 파일이 깨져 있으면 이제 <code>astro build</code>가 실패</li>
+</ul>
+</li>
+<li><strong>7.5.1</strong> — <code>--root</code>가 상대 경로일 때 <code>astro dev --background</code>가 시작되지 않던 문제 수정</li>
+</ul>
+<p>릴리스 공지: <a href="https://github.com/withastro/astro/blob/main/packages/astro/CHANGELOG.md">packages/astro/CHANGELOG.md</a></p>
+<h4 id="clickhouse-v268637-lts">ClickHouse v26.8.63.7-lts<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#clickhouse-v268637-lts"><span class="icon icon-link"></span></a></h4>
+<p>컬럼형 데이터베이스입니다.</p>
+<ul>
+<li><strong>접근 제어</strong>
+<ul>
+<li>URL과 연결 문자열의 자격 증명이 쿼리 로그·서버 로그·오류 메시지·<code>EXPLAIN</code>·시스템 테이블에서 같은 방식으로 가려짐</li>
+<li><code>dictHas</code>·<code>dictGetHierarchy</code> 같은 함수가 <code>dictGet</code>처럼 쿼리 분석 단계에서 권한 검사</li>
+<li><code>KeeperMap</code>이 <code>keeper_map_path_prefix</code> 뒤에 루트 경로를 항상 붙여 임의의 Keeper 노드를 쓰지 못하게 됨</li>
+</ul>
+</li>
+<li>디스크로 넘치는 <code>JOIN</code>, 깊게 중첩된 쿼리, 비활성 파트의 벡터 유사도 인덱스 로딩에서 서버가 죽던 문제 수정</li>
+<li>키 타입이 다른 <code>JOIN</code>에서 <code>WHERE</code> 조건이 반대편으로 밀려 잘못된 결과가 나오던 문제 수정</li>
+<li>마지막 패치에서 distroless Docker 이미지의 기반 이미지를 올려 glibc CVE-2026-136270에 대응</li>
+<li><code>enable_block_number_column</code>·<code>enable_block_offset_column</code>은 테이블을 만들 때만 설정 가능</li>
+<li><code>table_readonly = 1</code>인 MergeTree 테이블로의 <code>RESTORE</code> 거부</li>
+<li><code>output_format_compression_level</code>이 HTTP 응답 압축 수준을 더 이상 바꾸지 않음</li>
+</ul>
+<p>릴리스 공지: <a href="https://github.com/ClickHouse/ClickHouse/tree/master/docs/changelogs">docs/changelogs</a></p>
+<h4 id="zed-v1320">Zed v1.32.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#zed-v1320"><span class="icon icon-link"></span></a></h4>
+<p>코드 에디터입니다.</p>
+<ul>
+<li>1.32 계열의 첫 안정판</li>
+<li>단독 diff 보기에서 staged 또는 unstaged 변경만 볼 수 있음</li>
+<li>파일 diff의 탭 재사용과 다중 선택 개선</li>
+<li>Git 패널에 탭 바가 항상 표시</li>
+<li>Linux 샌드박스에 부정 패턴 추가</li>
+<li>디버거가 디버그 대상이 끝나도 Chrome을 열어 둠</li>
+<li>이미지와 애니메이션에서 GPU 스프라이트 아틀라스 메모리가 새던 문제 수정</li>
+<li>언어 서버를 다시 시작하면 인레이 힌트가 중복되던 문제 수정</li>
+<li>워크트리 루트가 옮겨졌을 때 언어 서버에 버퍼를 다시 열지 않던 문제 수정</li>
+</ul>
+<p>릴리스 공지: 없음</p>
+<h4 id="pnpm-12290--12280">pnpm 12.29.0 · 12.28.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#pnpm-12290--12280"><span class="icon icon-link"></span></a></h4>
+<p>Node.js 패키지 매니저입니다.</p>
+<ul>
+<li><strong>12.29.0</strong>
+<ul>
+<li><code>pnpm install --filter ".>eslint"</code>처럼 직접 의존성을 지목해 그것만 lockfile에서 설치 — CI 작업이 필요한 도구만 받을 수 있음</li>
+<li><code>devDependencies</code>의 <code>crate:</code> 항목이 Rust crate의 실행 파일을 빌드해 <code>node_modules/.bin</code>에 연결</li>
+<li><code>rustup@tool:*</code>으로 rustup 자체를 도구로 받을 수 있음</li>
+<li><code>dependenciesMeta.&#x3C;name>.optional</code>로 어떤 의존성 그룹에서든 선택적 의존성 표시</li>
+</ul>
+</li>
+<li><strong>12.28.0</strong>
+<ul>
+<li><code>aqua:</code>·<code>gh-release:</code> 도구의 전역 설치(<code>pnpm add -g</code>) 지원</li>
+<li>pnpm 13이 읽지 않을 <code>pnpm-workspace.yaml</code> 설정(<code>auditConfig</code>, <code>peerDependencyRules</code>, <code>updateConfig</code> 등)을 쓰면 대체 방법과 함께 경고</li>
+</ul>
+</li>
+<li><strong>보안 수정</strong>
+<ul>
+<li>조작된 JSON(예: 악의적인 레지스트리 응답)이 중첩 한도를 우회해 스택 오버플로를 일으키던 문제 수정 (RUSTSEC-2026-0650)</li>
+<li>기본 리포터가 프로젝트 경로의 제어 문자를 지워 디렉토리 이름으로 설치 출력을 조작하지 못하게 함</li>
+</ul>
+</li>
+<li><code>strictPeerDependencies</code>에서 <code>ERR_PNPM_PEER_DEP_ISSUES</code>로 실패한 설치는 <code>pnpm-lock.yaml</code>을 저장하지 않음</li>
+</ul>
+<p>릴리스 공지: <a href="https://github.com/pnpm/pnpm/blob/v12.29.0/.changeset/changelogs/pnpm%4012.29.0.md">pnpm@12.29.0</a> · <a href="https://github.com/pnpm/pnpm/blob/v12.28.0/.changeset/changelogs/pnpm%4012.28.0.md">pnpm@12.28.0</a></p>
+<h4 id="-메이저-electron-4570--44122--4392">🔺 메이저 Electron 45.7.0 · 44.12.2 · 43.9.2<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#-메이저-electron-4570--44122--4392"><span class="icon icon-link"></span></a></h4>
+<p>데스크톱 앱 플랫폼입니다.</p>
+<ul>
+<li><strong>45.7.0</strong>
+<ul>
+<li>ANGLE·Chromium·Dawn·ICU·Skia·V8·WebRTC에서 고른 수정 84건 반영</li>
+<li>V8 코드 캐시의 소스 해시에 BoringSSL을 쓰도록 변경</li>
+</ul>
+</li>
+<li><strong>45 · 44 라인</strong> — Windows에서 브라우저 프로세스의 Ctrl+C 처리가 동작하지 않던 문제 복구</li>
+<li><strong>44.12.2</strong> — 이 수정과 내부 패치 정리가 전부</li>
+<li><strong>43.9.2</strong> — 내부 패치 정리뿐</li>
+</ul>
+<p>릴리스 공지: 없음</p>
+<h4 id="oxlint-1970">Oxlint 1.97.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#oxlint-1970"><span class="icon icon-link"></span></a></h4>
+<p>JS/TS Linter입니다.</p>
+<ul>
+<li><strong>JSDoc 규칙 세 개 추가</strong>
+<ul>
+<li><code>require-hyphen-before-param-description</code> — 매개변수 설명 앞의 하이픈 강제</li>
+<li><code>require-asterisk-prefix</code> — JSDoc 각 줄의 별표 강제</li>
+<li><code>no-bad-blocks</code> — 잘못 여는 JSDoc 주석 보고</li>
+</ul>
+</li>
+<li><code>require-param</code>이 나머지 매개변수, TypeScript 매개변수 프로퍼티, 다음 줄로 이어진 태그 이름까지 검사하도록 수정 — 켜 두었다면 검사 범위가 넓어져 새 경고가 나올 수 있음</li>
+</ul>
+<p>릴리스 공지: <a href="https://github.com/oxc-project/oxc/blob/main/npm/oxlint/CHANGELOG.md">npm/oxlint/CHANGELOG.md</a></p>
+<h4 id="nextjs-1651">Next.js 16.5.1<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#nextjs-1651"><span class="icon icon-link"></span></a></h4>
+<p>서버렌더링 React 프레임워크입니다.</p>
+<ul>
+<li>번들된 Next.js SDK의 Go 모듈 검증이 실패하던 문제 수정</li>
+<li>Ubuntu 26.04에서 node-file-trace 의존성 설치가 실패하던 문제 수정</li>
+<li>Go 라우트 진단과 프록시 패키징 수정 백포트</li>
+<li>나머지는 문서 백포트</li>
+</ul>
+<p>릴리스 공지: 없음</p>
+<h4 id="nuxt-ui-4132">Nuxt UI 4.13.2<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#nuxt-ui-4132"><span class="icon icon-link"></span></a></h4>
+<p>UI 라이브러리입니다.</p>
+<ul>
+<li>마크다운을 그리는 prose 컴포넌트 Accordion과 Tabs가 신뢰할 수 없는 <code>items</code>에 담겨 온 컴포넌트를 무시하도록 변경</li>
+<li><code>items</code> 이외의 속성은 그대로 유지</li>
+</ul>
+<p>릴리스 공지: 없음</p>
+<h4 id="deno-v299">Deno v2.9.9<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#deno-v299"><span class="icon icon-link"></span></a></h4>
+<p>TypeScript 런타임입니다.</p>
+<ul>
+<li>Deno가 유지하던 TypeScript 포크를 버리고 원본 <code>typescript@6.0.3</code> 위에서 동작</li>
+<li><code>deno check</code>가 고정된 버전의 네이티브 TypeScript 컴파일러를 내려받아 기본으로 사용 — 타입 검사기가 바뀌어 새 진단이 나올 수 있음</li>
+<li>원본 TypeScript 설정을 만들어 주는 <code>deno sync-types</code> 하위 명령을 unstable로 추가</li>
+<li><code>deno.json</code> 스키마에 <code>deploy.buildTimeout</code>·<code>deploy.runtime.memoryLimit</code> 추가</li>
+<li>권한 관련 수정 여러 건 — 소스맵을 디스크에서 읽을 때 읽기 권한 요구, fd 기반 <code>fstat</code>·<code>futimes</code>에서 경로 권한 검사 등</li>
+<li>ES 모듈을 대상으로 할 때 <code>export =</code>가 타입 오류 (BREAKING으로 표시됨)</li>
+</ul>
+<p>릴리스 공지: <a href="https://github.com/denoland/deno/blob/main/Releases.md">Releases.md</a></p>
+<h4 id="fastapi-01680--01670--01660">FastAPI 0.168.0 · 0.167.0 · 0.166.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#fastapi-01680--01670--01660"><span class="icon icon-link"></span></a></h4>
+<p>Python 웹 프레임워크입니다.</p>
+<ul>
+<li><strong>0.166.0</strong> — 앱의 시작·종료 주기에 맞춰 사는 lifespan 의존성 추가, 문서에 이것으로 HTTP 클라이언트 하나를 공유하는 방법 수록</li>
+<li><strong>0.167.0</strong> — <code>dependencies=</code> 목록에 <code>Annotated</code> 의존성을 그대로 넣을 수 있음</li>
+<li><strong>0.168.0</strong> — <code>@contextmanager</code>·<code>@asynccontextmanager</code>로 만든 함수를 의존성으로 쓸 수 있음</li>
+</ul>
+<p>릴리스 공지: <a href="https://github.com/fastapi/fastapi/blob/master/docs/en/docs/release-notes.md">release-notes.md</a></p>
+<h4 id="grafana-1340--1333--1328--13112--13015--12417">Grafana 13.4.0 · 13.3.3 · 13.2.8 · 13.1.12 · 13.0.15 · 12.4.17<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#grafana-1340--1333--1328--13112--13015--12417"><span class="icon icon-link"></span></a></h4>
+<p>메트릭 대시보드입니다.</p>
+<ul>
+<li><strong>보안 수정 (여섯 라인)</strong>
+<ul>
+<li>13.4.0 — CVE-2026-88965</li>
+<li>13.3.3·13.2.8 — 여기에 CVE-2026-111006 추가</li>
+<li>12.4.17 — CVE-2026-89048까지 수정</li>
+</ul>
+</li>
+<li><strong>13.4.0</strong>
+<ul>
+<li>새로 디자인한 홈페이지가 모든 사용자에게 표시</li>
+<li>새 쿼리 에디터(<code>queryEditorNext</code>)가 GA(정식 제공)</li>
+<li>즐겨찾기 폴더가 모두에게 켜짐</li>
+<li>시리즈가 너무 많은 Prometheus 쿼리를 실패시키는 <code>series_limit</code> 옵션 추가</li>
+<li>플레이리스트의 대시보드별 간격 추가</li>
+<li>로그 패널의 위쪽 무한 스크롤 추가</li>
+<li>Jaeger 익스포터와 Jaeger text-map 전파가 deprecated(곧 없어질 예정)로 표시</li>
+<li>로그 상세의 표시 필드 컨트롤 deprecated</li>
+</ul>
+</li>
+<li><code>foldersAppPlatformAPI</code>·<code>provisioningFolderMetadata</code> 기능 토글 제거 — 설정에 남아 있다면 정리 필요</li>
+</ul>
+<p>릴리스 공지: <a href="https://github.com/grafana/grafana/blob/main/CHANGELOG.md">CHANGELOG.md</a></p>
+<h4 id="grafana-tempo-v312--v306--v21011">Grafana Tempo v3.1.2 · v3.0.6 · v2.10.11<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#grafana-tempo-v312--v306--v21011"><span class="icon icon-link"></span></a></h4>
+<p>분산 트레이싱 백엔드입니다.</p>
+<ul>
+<li>세 라인의 보안 패치</li>
+<li><strong>v3.1.2</strong>
+<ul>
+<li>조작된 스트림을 풀 때 메모리를 과하게 잡던 brotli 올림 (CVE-2026-111497)</li>
+<li>조작된 프레임에서 패닉이 나던 klauspost/compress 올림 (CVE-2026-116591)</li>
+<li>go-jose 올림 (CVE-2026-116585~116587)</li>
+<li>OpenTelemetry 로그 SDK 올림 — 속성 길이 제한 우회 (CVE-2026-128085)</li>
+<li><code>golang.org/x/net</code>·<code>x/crypto</code> 올림</li>
+<li>Go 1.27.4로 빌드</li>
+<li>사용자 설정 override를 다시 읽는 중에 상태 엔드포인트를 읽으면 생기던 경쟁 조건 수정</li>
+</ul>
+</li>
+<li>Tempo Operator가 <code>grafana-community</code> 조직으로 옮겨져 커뮤니티가 유지보수 — Operator로 배포한다면 저장소 주소 변경 필요</li>
+</ul>
+<p>릴리스 공지: <a href="https://github.com/grafana/tempo/blob/v3.1.2/CHANGELOG.md">CHANGELOG.md</a></p>
+<h4 id="homebrew-7021">Homebrew 7.0.21<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#homebrew-7021"><span class="icon icon-link"></span></a></h4>
+<p>macOS 패키지 매니저입니다.</p>
+<ul>
+<li><code>brew doctor</code>가 <code>brew link</code>를 막는 충돌의 이름 표시</li>
+<li><code>brew doctor</code>가 formula/cask 중복 경고를 다시 표시</li>
+<li><code>brew autoremove</code>가 지운 formula를 되살리는 방법 안내</li>
+<li>cask가 대기 중인 다운로드 뒤에 의존성 확인</li>
+<li>macOS cask ZIP을 파일마다 옮기지 않고 풀도록 변경</li>
+<li>링크 없이 쓰이는 의존성을 지우지 않음</li>
+<li>dry run 중에 tap 신뢰 상태가 바뀌지 않음</li>
+<li><code>brew bundle</code>이 Go 모듈 버전 조회를 재사용하고 검사 중 crate를 내려받지 않음</li>
+</ul>
+<p>릴리스 공지: 없음</p>
+<h4 id="-메이저-omarchy-v461">🔺 메이저 Omarchy v4.6.1<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#-메이저-omarchy-v461"><span class="icon icon-link"></span></a></h4>
+<p>Arch Linux Hyprland 설정입니다.</p>
+<ul>
+<li>Secure Boot가 꺼져 있으면 UEFI 설정으로 재부팅</li>
+<li>부팅 순서를 정하기 전에 끊어진 BootOrder 항목 제거</li>
+<li>Btrfs fstab 마이그레이션이 빈 파일을 쓰지 않도록 막음</li>
+<li>ASUS ProArt P16·Zenbook A16·Vivobook S 14, HP OmniBook, Snapdragon X2 기기, T2 Mac 팬 곡선 같은 개별 노트북 대응 다수</li>
+<li>구형 AMD GPU에서 Chromium이 죽던 문제에 대한 우회 추가</li>
+<li>업데이트 중 인증이 만료되면 sudo를 다시 인증</li>
+<li>SDDM 자동 로그인 설정을 greetd로 모두 옮김</li>
+</ul>
+<p>릴리스 공지: 없음</p>
+<h4 id="react-native-0890">React Native 0.89.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#react-native-0890"><span class="icon icon-link"></span></a></h4>
+<p>모바일 앱 프레임워크입니다.</p>
+<ul>
+<li><code>useAppState()</code> 훅 추가 — 앱이 포그라운드인지 백그라운드인지 구독</li>
+<li>Android 13 이상에서 <code>Text</code>에 <code>lineBreak</code>·<code>wordBreak</code> props 사용 가능 — CSS의 <code>line-break</code>·<code>word-break</code>에 해당</li>
+<li><strong>Breaking</strong>
+<ul>
+<li><code>react-native/assets-registry</code> 제거 — <code>react-native</code>의 <code>AssetRegistry</code>를 써야 함</li>
+<li><code>react-native/community-cli-plugin</code>이 자동으로 잡히지 않음 — <code>devDependencies</code>에 직접 넣어야 함</li>
+<li>Babel 프리셋에서 <code>plugin-transform-destructuring</code>이 꺼짐</li>
+<li>New Architecture에서 bridgeless가 항상 켜짐 — Android의 <code>DefaultNewArchitectureEntryPoint.bridgelessEnabled</code>·<code>fabricEnabled</code> 등과 iOS의 <code>bridgelessEnabled</code> 초기화 메서드 제거</li>
+</ul>
+</li>
+<li><code>unstable_batchedUpdates</code>가 deprecated로 표시</li>
+<li>미리 생성한 JNI codegen을 배포하는 라이브러리는 0.89의 codegen으로 다시 생성하기 전까지 빌드 실패</li>
+<li>iOS에서 <code>RCTBridgeModule.h</code>에 null 가능성 표기 추가 — Swift의 <code>constantsToExport</code> 재정의를 <code>-> [AnyHashable : Any]</code>로 고쳐야 함</li>
+<li><code>USE_FRAMEWORKS</code>를 쓰면 <code>&#x3C;cxxreact/...></code> 헤더 경로 확인 필요</li>
+<li>Community CLI 21.x 필요</li>
+</ul>
+<p>릴리스 공지: <a href="https://github.com/facebook/react-native/blob/main/CHANGELOG.md">CHANGELOG.md</a></p>
+<h4 id="vite-842">Vite 8.4.2<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#vite-842"><span class="icon icon-link"></span></a></h4>
+<p>프론트엔드 빌드 도구입니다.</p>
+<ul>
+<li>CLI 시작 중 오류가 나면 어느 플러그인에서 났는지 이름 표시</li>
+<li><code>@vitejs/devtools</code> 0.9를 peer 의존성으로 허용</li>
+<li><code>#snippet</code>을 쓰는 Svelte 컴포넌트의 import를 의존성 스캐너가 놓치던 문제 수정</li>
+<li><code>build.sourcemap</code>이 꺼져 있으면 네이티브 변환의 소스맵 생성을 건너뜀 — 빌드가 조금 빨라짐</li>
+</ul>
+<p>릴리스 공지: <a href="https://github.com/vitejs/vite/blob/main/packages/vite/CHANGELOG.md">packages/vite/CHANGELOG.md</a></p>
+<h4 id="angular-2233">Angular 22.3.3<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#angular-2233"><span class="icon icon-link"></span></a></h4>
+<p>JavaScript 프레임워크입니다.</p>
+<ul>
+<li><code>resource.reload()</code>가 params 오류에서 idle로 바뀌던 문제 수정</li>
+<li>스트리밍 resource가 reloading 상태에 갇히던 문제 수정</li>
+<li>리액티브 폼을 reset한 뒤 변환된 값이 어긋나던 문제 수정</li>
+<li><code>NgControl</code>의 <code>valueAccessor</code>가 늦게 초기화되던 문제 수정</li>
+<li><code>httpResource</code>의 동등 비교 함수에 <code>undefined</code>가 넘어가던 문제 수정</li>
+<li>하이드레이션을 쓰지 않으면 <code>TransferState</code>가 번들에서 빠짐</li>
+</ul>
+<p>릴리스 공지: <a href="https://github.com/angular/angular/blob/main/CHANGELOG.md">CHANGELOG.md</a></p>
+<h4 id="eslint-10170">ESLint 10.17.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#eslint-10170"><span class="icon icon-link"></span></a></h4>
+<p>JavaScript 코드 분석 도구입니다.</p>
+<ul>
+<li>suppressions 파일로 억제해 둔 규칙은 <code>--fix</code>가 자동 수정하지 않음 — 나중에 고치려고 미뤄 둔 위반이 뜻하지 않게 수정되지 않음</li>
+<li><code>no-proto</code>가 구조 분해 패턴의 <code>__proto__</code>도 보고</li>
+<li><strong>자동 수정이 코드를 깨뜨리던 경우 여럿 수정</strong>
+<ul>
+<li><code>arrow-body-style</code>의 ASI(세미콜론 자동 삽입) 문제</li>
+<li><code>typeof</code> 비교에 대한 <code>eqeqeq</code>의 안전하지 않은 수정</li>
+<li><code>one-var</code>가 TypeScript <code>declare</code>를 지우던 문제</li>
+<li><code>logical-assignment-operators</code>의 세미콜론 누락</li>
+</ul>
+</li>
+<li><code>--no-inline-config</code>와 <code>--quiet</code>가 캐시 유효성에 반영</li>
+<li>설정 병합과 토큰 인덱스 처리 속도 개선</li>
+<li>AST 노드 타입 선택자가 대소문자를 가리지 않고 매칭 — 커스텀 규칙이나 <code>no-restricted-syntax</code>의 선택자가 의도보다 넓게 잡힐 수 있음</li>
+</ul>
+<p>릴리스 공지: <a href="https://github.com/eslint/eslint/blob/main/CHANGELOG.md">CHANGELOG.md</a></p>
+<h4 id="-메이저-hono-502--41326">🔺 메이저 Hono 5.0.2 · 4.13.26<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#-메이저-hono-502--41326"><span class="icon icon-link"></span></a></h4>
+<p>엣지용 웹 프레임워크입니다.</p>
+<ul>
+<li><strong>5.0.0 (메이저)</strong>
+<ul>
+<li><code>hono</code>가 ESM 전용으로 배포되고 CommonJS 빌드 제거</li>
+<li>Node.js 22.12 이상 필요</li>
+<li><code>hono/&#x3C;runtime></code> 아래에 있던 런타임 어댑터를 <code>@hono/*</code> 패키지로 분리</li>
+<li><code>hono/cloudflare-pages</code>를 대체 없이 제거</li>
+<li>핸들러가 문자열이나 일반 객체를 던지면 <code>Error</code>로 감싸 <code>onError</code>로 보냄</li>
+<li><code>c.json(undefined)</code>가 빈 본문 대신 <code>TypeError</code>를 던짐</li>
+<li><code>c.req.json()</code>이 <code>any</code> 대신 <code>unknown</code>을 반환</li>
+<li>서명 쿠키가 쿠키 이름까지 함께 서명하도록 변경 — v4에서 발급한 서명 쿠키는 v5에서 검증에 실패해 쿠키가 없는 것처럼 처리됨</li>
+<li>와일드카드 <code>*</code> 매칭 규칙이 모든 라우터에서 같아짐</li>
+<li>TypeScript는 <code>moduleResolution</code>을 <code>bundler</code>·<code>node16</code>·<code>nodenext</code> 중 하나로 바꿔야 함</li>
+<li><code>app.fire()</code>·<code>app.mount()</code>·<code>req.routePath</code> 같은 deprecated 기능 제거</li>
+</ul>
+</li>
+<li><strong>5.0.1 · 5.0.2</strong> — 정규식 매개변수와 <code>__proto__</code> 매개변수 거부 같은 라우터 수정, AWS Lambda 어댑터 수정</li>
+<li><strong>5.0.2 · 4.13.25</strong> — 비공개 보안 권고에서 병합된 수정으로 보이는 커밋 포함</li>
+</ul>
+<p>릴리스 공지: <a href="https://github.com/honojs/hono/blob/main/docs/MIGRATION.md">docs/MIGRATION.md</a></p>
+<h4 id="kubernetes-v1374--v1368--v13512">Kubernetes v1.37.4 · v1.36.8 · v1.35.12<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#kubernetes-v1374--v1368--v13512"><span class="icon icon-link"></span></a></h4>
+<p>컨테이너 오케스트레이션 도구입니다.</p>
+<ul>
+<li><strong>v1.37.4 · v1.36.8</strong> — <code>golang.org/x/net</code> v0.62.0과 <code>golang.org/x/text</code> v0.43.0으로 올려 CVE-2026-78663 등에 대응 (v1.37.4는 CVE-2026-78661·CVE-2026-97045도 명시)</li>
+<li>client-go의 metadata 클라이언트가 경로 조각으로 쓸 수 없는 네임스페이스·이름 값을 거부</li>
+<li>kube-controller-manager의 가비지 컬렉터가 리다이렉트를 따라가지 않음</li>
+<li>DRA(동적 자원 할당)에서 admin access가 있는 ResourceClaim이 같은 파드의 다음 ResourceClaim을 막던 1.34 이후의 버그 수정</li>
+<li>외부 컨트롤러가 등록한 노드에서 파드가 잘못 거부되던 문제 수정</li>
+<li>파싱된 JSONPath 템플릿을 여러 고루틴에서 평가할 때의 안전성 문제 수정</li>
+<li><strong>v1.35.12</strong> — 손상된 subpath 마운트 지점에서 kubelet이 복구하는 수정 추가</li>
+</ul>
+<p>릴리스 공지: <a href="https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.37.md">CHANGELOG-1.37.md</a> · <a href="https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.36.md">CHANGELOG-1.36.md</a> · <a href="https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.35.md">CHANGELOG-1.35.md</a></p>
+<h4 id="react-router-854">React Router 8.5.4<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#react-router-854"><span class="icon icon-link"></span></a></h4>
+<p>React 라우팅 라이브러리입니다.</p>
+<ul>
+<li>fetcher 리다이렉트 뒤 내비게이션이 <code>Expected fetcher</code> 오류와 함께 <code>loading</code> 상태에 갇히던 문제 수정</li>
+<li><code>revalidate()</code> 중 fetcher의 loader가 리다이렉트하면 끝나지 않던 문제 수정</li>
+<li>연속 리다이렉트를 거쳐도 <code>shouldRevalidate</code>가 fetcher 제출 정보(<code>formMethod</code>/<code>formData</code>)를 받음</li>
+<li>제출 리다이렉트 뒤 loader가 낸 307/308이 그 제출을 대상에 다시 보내지 않고 <code>GET</code>으로 불러옴</li>
+<li>부모 경로와 문자열 접두사만 겹치는 절대 경로 자식 라우트(예: <code>/user</code> 아래의 <code>/users</code>)는 더 이상 조용히 매칭되지 않고 문서에 적힌 오류를 던짐</li>
+</ul>
+<p>릴리스 공지: <a href="https://github.com/remix-run/react-router/blob/main/packages/react-router/CHANGELOG.md">packages/react-router/CHANGELOG.md</a></p>
+<h4 id="rspack-237">Rspack 2.3.7<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#rspack-237"><span class="icon icon-link"></span></a></h4>
+<p>웹 번들러입니다.</p>
+<ul>
+<li>CSS Modules에서 <code>!important</code>, <code>var(... from ...)</code>, grid shorthand, <code>customIdents</code>·<code>dashedIdents</code>의 스코프 처리 수정 — 클래스 이름 스코프가 달라질 수 있음</li>
+<li>알려진 순수 전역 함수 호출과 한 단계짜리 ESM 네임스페이스 멤버 접근을 부작용 없는 것으로 보아 트리 셰이킹 개선</li>
+<li>버전을 선언하지 않은 공유 패키지를 Module Federation이 제공하지 못하던 문제 수정</li>
+<li>HMR이 꺼져 있을 때 스타일시트 로딩 런타임 축소</li>
+</ul>
+<p>릴리스 공지: 없음</p>
+<h4 id="spring-tools-550">Spring Tools 5.5.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#spring-tools-550"><span class="icon icon-link"></span></a></h4>
+<p>Spring 코딩 환경 도구입니다.</p>
+<ul>
+<li><strong>논리 구조 뷰</strong>
+<ul>
+<li>git 기준점과 비교해 바뀐 요소를 diff로 표시</li>
+<li>프로젝트 의존성의 요소(Modulith 프로젝트 포함)를 함께 표시</li>
+<li>포함된 의존성 수 표시</li>
+</ul>
+</li>
+<li><strong>검증</strong>
+<ul>
+<li><code>application.properties</code>·<code>application.yml</code>과 애노테이션 속성의 풀리지 않는 <code>${...}</code> 플레이스홀더에 경고 — 새로 켜지는 검사라 기존 프로젝트에 경고가 늘 수 있음</li>
+<li><code>@ModelAttribute</code> 검증 추가</li>
+<li>네이티브 <code>@Query</code> 검증에 쓸 SQL 방언을 고르는 설정 추가</li>
+</ul>
+</li>
+<li>큰 멀티 루트 워크스페이스에서 파일 저장 후 IDE가 멈추던 문제 수정</li>
+<li>여러 프로젝트가 한 git 저장소를 나눠 쓸 때 구조 뷰가 메모리를 다 쓰던 문제 수정</li>
+</ul>
+<p>릴리스 공지: <a href="https://github.com/spring-projects/spring-tools/blob/5.5.0.RELEASE/vscode-extensions/vscode-spring-boot/CHANGELOG.md">vscode-spring-boot/CHANGELOG.md</a></p>
+<h4 id="argo-cd-v366--v3512--v3418">Argo CD v3.6.6 · v3.5.12 · v3.4.18<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#argo-cd-v366--v3512--v3418"><span class="icon icon-link"></span></a></h4>
+<p>Kubernetes 배포 도구입니다.</p>
+<ul>
+<li>ApplicationSet의 <code>maxUpdate</code>가 음수일 때 애플리케이션 하나만 허용하도록 수정</li>
+<li>Helm의 Azure ACR 워크로드 ID 인증이 설정된 프록시를 사용</li>
+<li>2단계 캐시가 같은 내용 쓰기를 건너뛸 때 TTL을 갱신하지 않던 문제 수정</li>
+<li>Redis가 데이터를 잃은 뒤 캐시 키를 다시 쓰지 않던 문제 수정</li>
+<li>HPA 메트릭이 잠깐 실패해도 바로 비정상으로 보지 않도록 유예 구간 추가</li>
+<li><strong>v3.6.6</strong> — 이름으로 고른 프로젝트 대상에 부정(negated) 네임스페이스가 적용되지 않던 문제 수정</li>
+</ul>
+<p>릴리스 공지: 없음</p>
+<h4 id="biome-2611">Biome 2.6.11<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#biome-2611"><span class="icon icon-link"></span></a></h4>
+<p>프론트엔드 툴체인입니다.</p>
+<ul>
+<li><strong>nursery(실험 단계) 규칙 여섯 개 추가</strong>
+<ul>
+<li><code>noUnsafeMemberAccess</code> — <code>any</code> 타입 값의 프로퍼티 접근 보고</li>
+<li><code>useAwaitInsteadOfThen</code> — 함수 안의 <code>.then()</code>·<code>.catch()</code> 대신 <code>await</code> 권장</li>
+<li><code>useSetHas</code> — 반복해서 <code>includes()</code>를 부르는 배열을 <code>Set</code>으로 바꾸라고 알림</li>
+<li><code>useConsistentGenericConstructors</code> — 제네릭 타입 인자를 한쪽에만 쓰게 함</li>
+<li><code>usePromiseParamNames</code> — <code>new Promise()</code> 콜백 매개변수 이름 검사</li>
+<li><code>usePackageJsonValidOs</code> — <code>package.json</code>의 <code>os</code> 필드 검사</li>
+</ul>
+</li>
+<li><code>biome migrate</code>가 프로미스를 내보내는 JavaScript 설정 파일도 읽음</li>
+</ul>
+<p>릴리스 공지: <a href="https://github.com/biomejs/biome/blob/main/packages/@biomejs/biome/CHANGELOG.md">CHANGELOG.md</a></p>
+<h4 id="flutter-3503">Flutter 3.50.3<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#flutter-3503"><span class="icon icon-link"></span></a></h4>
+<p>네이티브 앱 프레임워크입니다.</p>
+<ul>
+<li>Android에서 Impeller OpenGLES로 <code>toImageSync()</code>를 쓸 때 앱 생명주기 변화에 따라 간헐적으로 죽던 문제 수정</li>
+<li>Impeller/Vulkan에서 <code>Picture.toImage</code> 뒤 <code>Image.toByteData</code>가 빈 화면이나 덜 그려진 픽셀을 돌려주던 문제 수정</li>
+<li>Linux Wayland에서 디스플레이 배율을 쓰면 내용이 창 일부만 채우던 문제 수정</li>
+<li>라우트나 다이얼로그 안의 Material <code>Slider</code>가 접근성 트리를 멈추게 하던 문제 수정</li>
+<li>Gradle <code>distributionUrl</code>에 하이픈이 있으면 Android 빌드 실패를 Java/Gradle 비호환으로 잘못 알리던 문제 수정</li>
+</ul>
+<p>릴리스 공지: <a href="https://github.com/flutter/flutter/blob/3.50.3/CHANGELOG.md">CHANGELOG.md</a></p>
+<h4 id="go-go1275--go12612">Go go1.27.5 · go1.26.12<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#go-go1275--go12612"><span class="icon icon-link"></span></a></h4>
+<p>프로그래밍 언어입니다.</p>
+<ul>
+<li>MIME 미디어 타입 해석과 <code>mime/multipart</code>의 과다 메모리 할당 수정</li>
+<li>HTTP/2 트레일러 중복 제거의 O(N²) 동작 수정</li>
+<li><code>encoding/json</code>의 반복적인 오류 할당 수정 (1.27)</li>
+<li><code>cmd/go</code>가 sum.golang.org 응답에 Ed25519와 함께 ML-DSA 서명 요구</li>
+<li><code>crypto/tls</code>가 P-384를 두 번째 기본 키 공유로 보냄</li>
+<li><code>crypto/tls</code>에 <code>tlskex</code>·<code>tlsauth</code> GODEBUG 설정 추가</li>
+<li>컴파일러의 루프 관련 잘못된 최적화 몇 건 수정</li>
+<li><code>net/http</code>가 프록시 연결에 HTTP/2를 쓰던 문제 수정</li>
+</ul>
+<p>릴리스 공지: 없음</p>
+<h4 id="gradle-994--8149">Gradle 9.9.4 · 8.14.9<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#gradle-994--8149"><span class="icon icon-link"></span></a></h4>
+<p>Java 빌드 도구입니다.</p>
+<ul>
+<li><strong>보안 취약점 두 건 수정 (두 라인 모두)</strong>
+<ul>
+<li>Kotlin DSL 플러그인 접근자에서 코드 주입이 가능하던 문제 (GHSA-586q-8676-p43g, 9.3 Critical)</li>
+<li>저장소 콘텐츠 필터 <code>includeModule</code>이 정규식으로 매칭되던 문제 (GHSA-882j-w269-vr32, 8.9 High) — 정규식처럼 동작하던 값을 넣어 두었다면 필터 결과가 달라질 수 있음</li>
+</ul>
+</li>
+<li><strong>알려진 취약점이 있는 번들 의존성 올림</strong>
+<ul>
+<li>Apache Commons Codec 1.23.0 (CVE-2026-119078)</li>
+<li>Apache MINA SSHD 2.20.1 (CVE-2026-94002 등 4건)</li>
+<li>dd-plist 1.31</li>
+</ul>
+</li>
+<li><strong>8.14.9</strong>
+<ul>
+<li><code>GRADLE_USER_HOME</code>이 ImDisk RAM 디스크에 있으면 시작하지 못하던 문제의 수정 백포트</li>
+<li>맞지 않는 Java 버전을 쓸 때의 알아보기 어려운 오류 메시지 수정</li>
+</ul>
+</li>
+</ul>
+<p>릴리스 공지: <a href="https://github.com/gradle/gradle/blob/v9.9.4/platforms/documentation/docs/src/docs/release/notes.md">9.9.4 notes.md</a> · <a href="https://github.com/gradle/gradle/blob/v8.14.9/platforms/documentation/docs/src/docs/release/notes.md">8.14.9 notes.md</a></p>
+<h4 id="lima-v231">Lima v2.3.1<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#lima-v231"><span class="icon icon-link"></span></a></h4>
+<p>Linux 가상 머신 도구입니다.</p>
+<ul>
+<li>호스트 에이전트가 시작 직후 게스트 에이전트에 더 빨리 다시 연결하고 요구 사항 확인도 더 빨리 재시도</li>
+<li>게스트 에이전트가 바인드만 하고 listen하지 않는 TCP 포트(Podman v6) 감지</li>
+<li>실행 중인 인스턴스의 스냅숏을 복원한 뒤 ssh를 다시 연결</li>
+<li>QEMU 드라이버의 경쟁 조건과 닫힌 채널로 보내던 문제 수정</li>
+<li>Rosetta에서의 nil 포인터 참조 수정</li>
+<li><code>Accept</code>가 계속 실패할 때 CPU를 돌리던 문제 수정</li>
+<li>번들 nerdctl을 v2.4.3으로 올림</li>
+</ul>
+<p>릴리스 공지: 없음</p>
+<h4 id="ollama-v04022">ollama v0.40.22<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#ollama-v04022"><span class="icon icon-link"></span></a></h4>
+<p>로컬 오픈 모델 실행 도구입니다.</p>
+<ul>
+<li>API와 데스크톱 앱, MLX 러너가 끝까지 오지 않은 chat·generate 스트림을 불완전한 것으로 보고 — 스트림이 끊겼을 때 조용히 끝나던 것이 오류로 보고될 수 있음</li>
+<li><strong>MLX 러너</strong>
+<ul>
+<li>stop 시퀀스를 지킴</li>
+<li>배치 디코딩 속도 개선</li>
+<li>쓰지 않는 디스크 캐시를 만료시킴</li>
+</ul>
+</li>
+<li>DeepSeek V4.1 Flash 추가</li>
+<li>OpenAI 호환 API가 도구 호출이 있는 응답에서도 어시스턴트 텍스트 유지</li>
+<li>pull·push 핸들러의 패닉을 복구하는 서버 수정</li>
+</ul>
+<p>릴리스 공지: 없음</p>
+<h4 id="rolldown-150">Rolldown 1.5.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#rolldown-150"><span class="icon icon-link"></span></a></h4>
+<p>JS/TS 번들러입니다.</p>
+<ul>
+<li>dev 모드가 pull 방식 HMR 전달과 지연 컴파일로 변경 (BREAKING으로 표시) — dev 모드 API를 직접 쓰는 도구는 바뀐 HMR 전달 방식에 맞춰 고쳐야 함</li>
+<li><code>.wasm</code> 파일과 외부 모듈에 대한 source phase import 지원</li>
+<li>resolve 훅과 플러그인 컨텍스트가 source phase를 전달받음</li>
+<li><code>experimentalInlineCommonChunks</code>가 <code>inlineChunks</code>로 이름 변경</li>
+<li><code>inlineChunks.maxDuplicatedSize</code> 기본값이 50 KiB가 됨</li>
+<li><code>experimental.onDemandWrapping</code> 노출</li>
+<li>동적 import의 네임스페이스 동일성 유지, 이름이 바뀐 바인딩의 <code>{ __proto__ }</code> 처리, CJS 기본 import 뒤 <code>cjs.default.x</code> 해석 같은 출력 정확성 수정 다수</li>
+</ul>
+<p>릴리스 공지: <a href="https://github.com/rolldown/rolldown/blob/main/CHANGELOG.md">CHANGELOG.md</a></p>
+<h4 id="-메이저-storybook-1105">🔺 메이저 Storybook 11.0.5<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#-메이저-storybook-1105"><span class="icon icon-link"></span></a></h4>
+<p>UI 컴포넌트 개발 도구입니다.</p>
+<ul>
+<li><strong>속도 개선</strong>
+<ul>
+<li>큰 프로젝트에서 파일을 고친 뒤 dev 서버가 멈추는 시간이 39초에서 2.2초로 감소</li>
+<li>dev 서버가 composed refs 확인과 업데이트 확인을 기다리지 않고 시작</li>
+<li>docgen 워커의 힙 크기를 머신에 맞춰 잡아 빌드가 95.6초에서 58.2초로 감소</li>
+</ul>
+</li>
+<li>매니저 청크 디렉토리 이름을 <code>sb-manager-chunks</code>로 바꿔 GitHub Pages에서 404가 나던 문제 수정</li>
+<li>서버 docgen이 쓸 tsconfig를 고르는 <code>typescript.docgenTsconfig</code> 옵션 추가</li>
+<li>제거된 <code>viewport.defaultViewport</code> 파라미터의 자동 마이그레이션 추가</li>
+<li>테스트에서 애니메이션을 멈춘 동안 CSS 트랜지션이 즉시 끝나도록 변경</li>
+</ul>
+<p>릴리스 공지: <a href="https://github.com/storybookjs/storybook/blob/next/CHANGELOG.md">CHANGELOG.md</a></p>
+<h4 id="valkey-922--915--909--8113--8014--7217">Valkey 9.2.2 · 9.1.5 · 9.0.9 · 8.1.13 · 8.0.14 · 7.2.17<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#valkey-922--915--909--8113--8014--7217"><span class="icon icon-link"></span></a></h4>
+<p>키/밸류 스토어입니다.</p>
+<ul>
+<li>9.2.2·9.1.5는 업그레이드 긴급도가 SECURITY로 표시</li>
+<li><strong>CVE 여덟 건 수정</strong>
+<ul>
+<li><code>RESTORE</code>가 만료된 필드가 중복된 해시를 읽을 때의 use-after-free (CVE-2026-125940)</li>
+<li><code>FUNCTION RESTORE</code>로 닿을 수 있는 4 GiB 초과 인자의 힙 버퍼 오버플로 (CVE-2026-125941)</li>
+<li>스크립트 디버거의 메모리 오류 두 건 (CVE-2026-125939, CVE-2026-125943)</li>
+<li>Sentinel hello 메시지가 primary 비밀번호를 노출하고 모니터링을 공격자 주소로 돌릴 수 있던 문제 (CVE-2026-125944)</li>
+<li>줄바꿈을 이용한 Sentinel 설정 주입 (CVE-2026-125945)</li>
+<li><code>HSETEX</code> 필드 수의 정수 오버플로 (CVE-2026-125946)</li>
+<li>함수가 <code>CLUSTER REPLICATE NO ONE</code>을 부를 때의 use-after-free (CVE-2026-125947)</li>
+</ul>
+</li>
+<li>복제본과 AOF가 primary와 어긋나던 문제, 클러스터 모드 크래시 등 버그 수정 다수</li>
+<li><strong>9.2.2</strong> — <code>nodes.conf</code>에 replicaof 순환이 있으면 시작을 거부</li>
+</ul>
+<p>릴리스 공지: <a href="https://github.com/valkey-io/valkey/blob/9.2.2/00-RELEASENOTES">9.2.2 00-RELEASENOTES</a> · <a href="https://github.com/valkey-io/valkey/blob/9.1.5/00-RELEASENOTES">9.1.5 00-RELEASENOTES</a></p>
+<h4 id="vue-router-571--570">Vue Router 5.7.1 · 5.7.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#vue-router-571--570"><span class="icon icon-link"></span></a></h4>
+<p>Vue.js 라우팅 라이브러리입니다.</p>
+<ul>
+<li><strong>5.7.0 (실험적 API의 breaking 변경)</strong>
+<ul>
+<li>스크롤 복원의 기본 키가 <code>to.path + to.hash</code>에서 히스토리 항목 키를 포함한 값으로 변경</li>
+<li>기본값 없는 선택적 쿼리 매개변수의 타입에 <code>null</code> 포함</li>
+<li><code>format: 'array'</code>와 함께 쓰는 파서는 <code>[]</code>에 대해 예외를 던지면 안 됨</li>
+<li>데이터 로더는 <code>@pinia/colada@^2.0.2</code> 필요</li>
+<li>colada 로더의 <code>refetchOnMount</code> 기본값이 <code>false</code>가 됨</li>
+</ul>
+</li>
+<li><strong>5.7.0 (새 기능)</strong>
+<ul>
+<li>페이지 트리 빌더</li>
+<li><code>EditableTree.insertFile()</code></li>
+<li>실험적 <code>createDynamicResolver</code>·<code>createNavigationHistory</code></li>
+<li>Vapor 모드 <code>RouterView</code>의 SSR 하이드레이션</li>
+</ul>
+</li>
+<li><strong>5.7.1</strong>
+<ul>
+<li>클래식 Router 타입에서 빠졌던 <code>RouterHistory</code>를 되돌림</li>
+<li>소스맵을 내지 않는 빌드에서 unplugin 변환 소스맵을 건너뜀</li>
+</ul>
+</li>
+</ul>
+<p>릴리스 공지: <a href="https://github.com/vuejs/router/blob/main/packages/router/CHANGELOG.md">packages/router/CHANGELOG.md</a></p>
+<h3 id="마무리">마무리<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#마무리"><span class="icon icon-link"></span></a></h3>
+<p>pnpm은 12.28.0부터 pnpm 13이 읽지 않을 설정에 경고를 내기 시작했으니, 13이 나오기 전에 <code>pnpm-workspace.yaml</code>을 정리해 둘 만합니다. Grafana 13.4.0이 Jaeger 익스포터와 text-map 전파를 deprecated로 표시했으므로, Jaeger 형식으로 트레이스를 내보내고 있다면 대체 방법을 준비해야 합니다.</p>13:["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"post-prose","dangerouslySetInnerHTML":{"__html":"$22"}}]}]
+14:["$","nav",null,{"aria-label":"이전 글 / 다음 글","className":"border-line mt-11 grid grid-cols-1 gap-3.5 border-t pt-7 sm:grid-cols-2","children":[["$","$L11",null,{"href":"/ko/posts/2026-12-06-package-release-weekly","className":"group border-line bg-surface hover:border-accent flex flex-col gap-1.5 rounded-xl border px-[18px] py-4 transition-colors","rel":"prev","children":[["$","span",null,{"className":"text-accent flex items-center gap-1.5 font-mono text-[12px]","children":[["$","$L23",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"h-3.5 w-3.5","aria-hidden":"true"}],"이전 글"]}],["$","span",null,{"className":"text-ink group-hover:text-accent text-[15px] leading-snug font-bold","children":"이번 주 패키지 릴리스 정리 — 2026-12-06"}]]}],["$","span",null,{"aria-hidden":"true"}]]}]
+15:["$","div",null,{"className":"hidden lg:block","children":["$","$L24",null,{"headings":[{"id":"️-한-줄-요약","text":"✍️ 한 줄 요약","depth":2},{"id":"이번-주-한눈에-보기","text":"이번 주 한눈에 보기","depth":2},{"id":"패키지별-변경-내용","text":"패키지별 변경 내용","depth":2},{"id":"nodejs-v26150--v24240--v22240","text":"Node.js v26.15.0 · v24.24.0 · v22.24.0","depth":3},{"id":"astro-751--750","text":"astro 7.5.1 · 7.5.0","depth":3},{"id":"clickhouse-v268637-lts","text":"ClickHouse v26.8.63.7-lts","depth":3},{"id":"zed-v1320","text":"Zed v1.32.0","depth":3},{"id":"pnpm-12290--12280","text":"pnpm 12.29.0 · 12.28.0","depth":3},{"id":"-메이저-electron-4570--44122--4392","text":"🔺 메이저 Electron 45.7.0 · 44.12.2 · 43.9.2","depth":3},{"id":"oxlint-1970","text":"Oxlint 1.97.0","depth":3},{"id":"nextjs-1651","text":"Next.js 16.5.1","depth":3},{"id":"nuxt-ui-4132","text":"Nuxt UI 4.13.2","depth":3},{"id":"deno-v299","text":"Deno v2.9.9","depth":3},{"id":"fastapi-01680--01670--01660","text":"FastAPI 0.168.0 · 0.167.0 · 0.166.0","depth":3},{"id":"grafana-1340--1333--1328--13112--13015--12417","text":"Grafana 13.4.0 · 13.3.3 · 13.2.8 · 13.1.12 · 13.0.15 · 12.4.17","depth":3},{"id":"grafana-tempo-v312--v306--v21011","text":"Grafana Tempo v3.1.2 · v3.0.6 · v2.10.11","depth":3},{"id":"homebrew-7021","text":"Homebrew 7.0.21","depth":3},{"id":"-메이저-omarchy-v461","text":"🔺 메이저 Omarchy v4.6.1","depth":3},{"id":"react-native-0890","text":"React Native 0.89.0","depth":3},{"id":"vite-842","text":"Vite 8.4.2","depth":3},{"id":"angular-2233","text":"Angular 22.3.3","depth":3},{"id":"eslint-10170","text":"ESLint 10.17.0","depth":3},{"id":"-메이저-hono-502--41326","text":"🔺 메이저 Hono 5.0.2 · 4.13.26","depth":3},{"id":"kubernetes-v1374--v1368--v13512","text":"Kubernetes v1.37.4 · v1.36.8 · v1.35.12","depth":3},{"id":"react-router-854","text":"React Router 8.5.4","depth":3},{"id":"rspack-237","text":"Rspack 2.3.7","depth":3},{"id":"spring-tools-550","text":"Spring Tools 5.5.0","depth":3},{"id":"argo-cd-v366--v3512--v3418","text":"Argo CD v3.6.6 · v3.5.12 · v3.4.18","depth":3},{"id":"biome-2611","text":"Biome 2.6.11","depth":3},{"id":"flutter-3503","text":"Flutter 3.50.3","depth":3},{"id":"go-go1275--go12612","text":"Go go1.27.5 · go1.26.12","depth":3},{"id":"gradle-994--8149","text":"Gradle 9.9.4 · 8.14.9","depth":3},{"id":"lima-v231","text":"Lima v2.3.1","depth":3},{"id":"ollama-v04022","text":"ollama v0.40.22","depth":3},{"id":"rolldown-150","text":"Rolldown 1.5.0","depth":3},{"id":"-메이저-storybook-1105","text":"🔺 메이저 Storybook 11.0.5","depth":3},{"id":"valkey-922--915--909--8113--8014--7217","text":"Valkey 9.2.2 · 9.1.5 · 9.0.9 · 8.1.13 · 8.0.14 · 7.2.17","depth":3},{"id":"vue-router-571--570","text":"Vue Router 5.7.1 · 5.7.0","depth":3},{"id":"마무리","text":"마무리","depth":2}],"title":"목차"}]}]
+16:["$","script","script-0",{"src":"/_next/static/chunks/43zhedf-8k_d8.js","async":true}]
+17:["$","$L25",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@26"}]}]
+21:true
+9:300
+26:null
+9:C
+20:0
+b:"$undefined"
+7:"$undefined"
+1f:"$undefined"
+18:"$undefined"

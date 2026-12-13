@@ -6,7 +6,16 @@
     <description>SeungAh Hong&apos;s Tech Blog — notes on what I learn and think about while building, sharing hands-on experience and technical knowledge.</description>
     <language>en</language>
     <atom:link href="https://seungahhong.github.io/en/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 05 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Weekly Package Releases — 2026-12-13</title>
+      <link>https://seungahhong.github.io/en/posts/2026-12-13-package-release-weekly/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/en/posts/2026-12-13-package-release-weekly/</guid>
+      <pubDate>Sat, 12 Dec 2026 15:00:00 GMT</pubDate>
+      <description>Three Node.js LTS lines, six Valkey lines, Gradle, Grafana and Kubernetes all shipped security releases at once, and Hono shipped major version 5.0, which is…</description>
+      <dc:creator>SeungAh Hong</dc:creator>
+      <category>Weekly Releases</category>
+    </item>
     <item>
       <title>A Prompt That Carves Prompts — Principles and Evidence of Meta-Prompting</title>
       <link>https://seungahhong.github.io/en/posts/2026-12-06-meta-prompting-harness/</link>

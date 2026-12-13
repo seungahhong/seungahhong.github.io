@@ -1,0 +1,806 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/1kp1oeb8_fly1.js"
+5:I[20884,["$4"],"default"]
+6:I[92766,["$4"],"default"]
+e:"/_next/static/chunks/2dd595mbgv4py.js"
+f:"/_next/static/chunks/43zhedf-8k_d8.js"
+10:I[53403,["$4","$e","$f"],"default"]
+11:I[89861,["$4","$e","$f"],""]
+1a:"ViewportBoundary"
+1b:I[21876,["$4"],"$1a"]
+1c:"MetadataBoundary"
+1d:I[21876,["$4"],"$1c"]
+1e:"$Sreact.suspense"
+1f:I[54903,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+d:T625,{"@context":"https://schema.org","@type":"BlogPosting","headline":"Weekly Package Releases — 2026-12-13","description":"Three Node.js LTS lines, six Valkey lines, Gradle, Grafana and Kubernetes all shipped security releases at once, and Hono shipped major version 5.0, which is…","datePublished":"2026-12-13T00:00:00+09:00","dateModified":"2026-12-13T00:00:00+09:00","inLanguage":"en","url":"https://seungahhong.github.io/en/posts/2026-12-13-package-release-weekly/","mainEntityOfPage":{"@type":"WebPage","@id":"https://seungahhong.github.io/en/posts/2026-12-13-package-release-weekly/"},"image":"https://seungahhong.github.io/blog-assets/2026/12/assets/13/thumbnail.en.png","keywords":[],"articleSection":"Weekly Releases","wordCount":5244,"timeRequired":"PT27M","isPartOf":{"@id":"https://seungahhong.github.io/en/#blog"},"author":{"@type":"Person","@id":"https://seungahhong.github.io/#person","name":"SeungAh Hong","url":"https://seungah-portfolio.vercel.app","jobTitle":"Frontend Engineer","sameAs":["https://github.com/seungahhong","https://www.linkedin.com/in/seungahhong/","https://seungah-portfolio.vercel.app","https://material-debt-c1c.notion.site/39b2a3cc75bb80b1a4c0cacbf6af8cd1"]},"publisher":{"@type":"Person","@id":"https://seungahhong.github.io/#person","name":"SeungAh Hong","url":"https://seungah-portfolio.vercel.app","jobTitle":"Frontend Engineer","sameAs":["https://github.com/seungahhong","https://www.linkedin.com/in/seungahhong/","https://seungah-portfolio.vercel.app","https://material-debt-c1c.notion.site/39b2a3cc75bb80b1a4c0cacbf6af8cd1"]}}c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$d"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://seungahhong.github.io/en/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Posts\",\"item\":\"https://seungahhong.github.io/en/posts/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Weekly Package Releases — 2026-12-13\",\"item\":\"https://seungahhong.github.io/en/posts/2026-12-13-package-release-weekly/\"}]}"}}],["$","$L10",null,{}],["$","div",null,{"className":"max-w-deck mx-auto px-[18px] pb-10 md:px-[34px]","children":["$","div",null,{"className":"grid grid-cols-1 gap-12 lg:grid-cols-[minmax(0,1fr)_236px]","children":[["$","article",null,{"className":"max-w-article min-w-0","children":[["$","header",null,{"className":"border-line border-b pt-10 pb-7","children":[["$","nav",null,{"aria-label":"breadcrumb","className":"text-faint font-mono text-[12px]","children":["$","ol",null,{"className":"flex flex-wrap items-center gap-1.5","children":[["$","li",null,{"children":["$","$L11",null,{"href":"/en","className":"text-muted hover:text-accent","children":"Home"}]}],["$","li",null,{"aria-hidden":"true","children":"/"}],["$","li",null,{"children":["$","$L11",null,{"href":"/en/posts","className":"text-muted hover:text-accent","children":"Posts"}]}],["$","li",null,{"aria-hidden":"true","children":"/"}],["$","li",null,{"children":["$","span",null,{"className":"text-accent","children":"Weekly Releases"}]}],["$","li",null,{"aria-hidden":"true","children":"/"}],["$","li",null,{"aria-current":"page","className":"text-muted max-w-[40ch] truncate","children":"Weekly Package Releases — 2026-12-13"}]]}]}],"$L12","$L13",false,false]}],"$L14","$L15"]}],"$L16"]}]}]],["$L17"],"$L18"]}],"p":"$@19","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"2026-12-13-package-release-weekly","s":[]},"h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"posts","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":{"n":"lang","t":"d","k":"en","s":["about","blog"]},"h":32,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Weekly Package Releases — 2026-12-13 · SeungAh Hong · Tech Blog"}],["$","meta","1",{"name":"description","content":"Three Node.js LTS lines, six Valkey lines, Gradle, Grafana and Kubernetes all shipped security releases at once, and Hono shipped major version 5.0, which is…"}],["$","link","2",{"rel":"author","href":"https://seungah-portfolio.vercel.app"}],["$","meta","3",{"name":"author","content":"SeungAh Hong"}],["$","meta","4",{"name":"creator","content":"홍승아"}],["$","meta","5",{"name":"publisher","content":"홍승아"}],["$","meta","6",{"name":"googlebot","content":"max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","link","7",{"rel":"canonical","href":"https://seungahhong.github.io/en/posts/2026-12-13-package-release-weekly/"}],["$","link","8",{"rel":"alternate","hrefLang":"ko","href":"https://seungahhong.github.io/ko/posts/2026-12-13-package-release-weekly/"}],["$","link","9",{"rel":"alternate","hrefLang":"en","href":"https://seungahhong.github.io/en/posts/2026-12-13-package-release-weekly/"}],["$","link","10",{"rel":"alternate","hrefLang":"x-default","href":"https://seungahhong.github.io/ko/posts/2026-12-13-package-release-weekly/"}],["$","link","11",{"rel":"alternate","type":"application/rss+xml","href":"https://seungahhong.github.io/en/rss.xml"}],["$","meta","12",{"name":"google-site-verification","content":"DafIPWtLpIjdEIuERhMFfutDl2IoaF8b6CQTBYF6qsQ"}],["$","meta","13",{"name":"naver-site-verification","content":"ab246841529a97bcf76ac7ed42d5a5c457a381bc"}],["$","meta","14",{"property":"og:title","content":"Weekly Package Releases — 2026-12-13"}],["$","meta","15",{"property":"og:description","content":"Three Node.js LTS lines, six Valkey lines, Gradle, Grafana and Kubernetes all shipped security releases at once, and Hono shipped major version 5.0, which is…"}],["$","meta","16",{"property":"og:url","content":"https://seungahhong.github.io/en/posts/2026-12-13-package-release-weekly/"}],["$","meta","17",{"property":"og:site_name","content":"SeungAh Hong · Tech Blog"}],["$","meta","18",{"property":"og:locale","content":"en_US"}],["$","meta","19",{"property":"og:image","content":"https://seungahhong.github.io/blog-assets/2026/12/assets/13/thumbnail.en.png"}],["$","meta","20",{"property":"og:image:alt","content":"Weekly Package Releases — 2026-12-13"}],["$","meta","21",{"property":"og:locale:alternate","content":"ko_KR"}],["$","meta","22",{"property":"og:type","content":"article"}],["$","meta","23",{"property":"article:published_time","content":"2026-12-13T00:00:00+09:00"}],["$","meta","24",{"property":"article:modified_time","content":"2026-12-13T00:00:00+09:00"}],["$","meta","25",{"property":"article:author","content":"https://seungah-portfolio.vercel.app"}],["$","meta","26",{"property":"article:section","content":"Weekly Releases"}],["$","meta","27",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","28",{"name":"twitter:title","content":"Weekly Package Releases — 2026-12-13"}],["$","meta","29",{"name":"twitter:description","content":"Three Node.js LTS lines, six Valkey lines, Gradle, Grafana and Kubernetes all shipped security releases at once, and Hono shipped major version 5.0, which is…"}],["$","meta","30",{"name":"twitter:image","content":"https://seungahhong.github.io/blog-assets/2026/12/assets/13/thumbnail.en.png"}],["$","link","31",{"rel":"icon","href":"/favicon.svg","type":"image/svg+xml"}],["$","$L1f","32",{}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$9"}},"a":"$@21","u":"$@22","b":"PBFsbTrKLiw8koDELVrF0"}
+24:I[25682,["$4","$e","$f"],"default"]
+25:I[27722,["$4","$e","$f"],"default"]
+26:I[21876,["$4"],"OutletBoundary"]
+12:["$","h1",null,{"className":"text-ink my-4 text-[clamp(24px,3vw,34px)] leading-[1.22] font-extrabold tracking-tight","children":"Weekly Package Releases — 2026-12-13"}]
+13:["$","div",null,{"className":"flex flex-wrap items-center gap-2.5","children":[["$","span",null,{"className":"grid h-[26px] w-[26px] place-items-center rounded-full text-[11px] font-bold text-white","style":{"background":"linear-gradient(135deg, var(--signal), var(--accent))"},"aria-hidden":"true","children":"S"}],["$","span",null,{"className":"text-ink text-[13.5px] font-semibold","children":"SeungAh Hong"}],["$","span",null,{"className":"text-line","aria-hidden":"true","children":"·"}],["$","time",null,{"dateTime":"2026-12-13","className":"meta-mono","children":"12/13/2026"}],["$","span",null,{"className":"text-line","aria-hidden":"true","children":"·"}],["$","span",null,{"className":"meta-mono","children":[27,"min read"]}]]}]
+23:Tc477,<h3 id="️-tldr">✍️ TL;DR<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#️-tldr"><span class="icon icon-link"></span></a></h3>
+<p>Three Node.js LTS lines, six Valkey lines, Gradle, Grafana and Kubernetes all shipped security releases at once, and Hono shipped major version 5.0, which is ESM only and moves the runtime adapters into <code>@hono/*</code> packages.</p>
+<h3 id="this-week-at-a-glance">This Week at a Glance<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#this-week-at-a-glance"><span class="icon icon-link"></span></a></h3>
+<p>The period is 2026-12-06 to 2026-12-13 (KST). We confirmed new changes in 35 of the 87 tracked packages.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Package</th><th>Version</th><th>Release notice</th><th>Changes</th></tr></thead><tbody><tr><td>Node.js (JavaScript runtime)</td><td>v26.15.0 (LTS) · v24.24.0 (LTS) · v22.24.0 (LTS)</td><td><a href="https://github.com/nodejs/node/blob/main/doc/changelogs/CHANGELOG_V26.md#26.15.0">Yes</a></td><td>Security release: 15–17 CVEs fixed in TLS, HTTP/2, crypto and more, 4 of them High</td></tr><tr><td>astro (JavaScript web framework)</td><td>7.5.1 · 7.5.0</td><td><a href="https://github.com/withastro/astro/blob/main/packages/astro/CHANGELOG.md">Yes</a></td><td><code>serverIslands.routePrefix</code>, relocatable build output, experimental collection metadata</td></tr><tr><td>ClickHouse (columnar database)</td><td>v26.8.63.7-lts (7 patches)</td><td><a href="https://github.com/ClickHouse/ClickHouse/tree/master/docs/changelogs">Yes</a></td><td>Uniform credential masking, privilege checks for <code>dictHas</code> and others, fixed KeeperMap path, crash fixes</td></tr><tr><td>Zed (code editor)</td><td>v1.32.0</td><td>None</td><td>Staged/unstaged solo diff in the Git panel, negation patterns in the Linux sandbox, GPU memory leak fix</td></tr><tr><td>pnpm (Node.js package manager)</td><td>12.29.0 · 12.28.0</td><td><a href="https://github.com/pnpm/pnpm/blob/v12.29.0/.changeset/changelogs/pnpm%4012.29.0.md">Yes</a></td><td><code>install --filter</code> for selected dependencies, <code>rustup</code> tool, warnings ahead of pnpm 13, security fixes</td></tr><tr><td>🔺 Major Electron (desktop app platform)</td><td>45.7.0 · 44.12.2 · 43.9.2</td><td>None</td><td>84 fixes from Chromium, V8 and others (45), Ctrl+C handling restored on Windows (45, 44)</td></tr><tr><td>Oxlint (JS/TS linter)</td><td>1.97.0</td><td><a href="https://github.com/oxc-project/oxc/blob/main/npm/oxlint/CHANGELOG.md">Yes</a></td><td>Three new JSDoc rules, wider <code>require-param</code> checks</td></tr><tr><td>Next.js (server-rendering React framework)</td><td>16.5.1</td><td>None</td><td>Go module verification of the bundled SDK, dependency install on Ubuntu 26.04, Go route diagnostics fixes</td></tr><tr><td>Nuxt UI (UI library)</td><td>4.13.2</td><td>None</td><td>prose Accordion and Tabs ignore components from untrusted <code>items</code></td></tr><tr><td>Deno (TypeScript runtime)</td><td>v2.9.9</td><td><a href="https://github.com/denoland/deno/blob/main/Releases.md">Yes</a></td><td>Drops the TypeScript fork and type-checks with native tsc, <code>export =</code> is now an error</td></tr><tr><td>FastAPI (Python web framework)</td><td>0.168.0 · 0.167.0 · 0.166.0</td><td><a href="https://github.com/fastapi/fastapi/blob/master/docs/en/docs/release-notes.md">Yes</a></td><td>Lifespan dependencies, <code>Annotated</code> in <code>dependencies=</code>, context manager dependencies</td></tr><tr><td>Grafana (metrics dashboard)</td><td>13.4.0 · 13.3.3 · 13.2.8 · 13.1.12 · 13.0.15 · 12.4.17</td><td><a href="https://github.com/grafana/grafana/blob/main/CHANGELOG.md">Yes</a></td><td>Security fixes including CVE-2026-88965, new homepage and query editor GA, Jaeger exporter deprecated</td></tr><tr><td>Grafana Tempo (distributed tracing backend)</td><td>v3.1.2 · v3.0.6 · v2.10.11</td><td><a href="https://github.com/grafana/tempo/blob/v3.1.2/CHANGELOG.md">Yes</a></td><td>Dependency CVEs in brotli, go-jose, x/net and others, Tempo Operator moved to the community</td></tr><tr><td>Homebrew (macOS package manager)</td><td>7.0.21 (2 patches)</td><td>None</td><td><code>doctor</code> names link conflicts, <code>autoremove</code> shows how to restore, faster installs and audits</td></tr><tr><td>🔺 Major Omarchy (Arch Linux Hyprland setup)</td><td>v4.6.1</td><td>None</td><td>Secure Boot and boot order fixes, hardware support for ASUS, HP and Snapdragon laptops</td></tr><tr><td>React Native (mobile app framework)</td><td>0.89.0</td><td><a href="https://github.com/facebook/react-native/blob/main/CHANGELOG.md">Yes</a></td><td><code>useAppState()</code> hook, line-breaking props for Android <code>Text</code>, many removals such as <code>assets-registry</code></td></tr><tr><td>Vite (frontend build tool)</td><td>8.4.2</td><td><a href="https://github.com/vitejs/vite/blob/main/packages/vite/CHANGELOG.md">Yes</a></td><td>Plugin name on CLI startup errors, Svelte <code>#snippet</code> scan fix</td></tr><tr><td>Angular (JavaScript framework)</td><td>22.3.3</td><td><a href="https://github.com/angular/angular/blob/main/CHANGELOG.md">Yes</a></td><td>Fixes for stuck <code>resource</code> reloads, form reset value sync and <code>NgControl</code> initialization</td></tr><tr><td>ESLint (JavaScript code analysis tool)</td><td>10.17.0</td><td><a href="https://github.com/eslint/eslint/blob/main/CHANGELOG.md">Yes</a></td><td>Autofix skipped for rules suppressed in the suppressions file, many autofix safety fixes</td></tr><tr><td>🔺 Major Hono (web framework for the edge)</td><td>5.0.2 (2 patches) · 4.13.26</td><td><a href="https://github.com/honojs/hono/blob/main/docs/MIGRATION.md">Yes</a></td><td>Major 5: ESM only and Node 22.12+, adapters split into <code>@hono/*</code>, signed cookie format changed</td></tr><tr><td>Kubernetes (container orchestration)</td><td>v1.37.4 · v1.36.8 · v1.35.12</td><td><a href="https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.37.md">Yes</a></td><td>x/net and x/text CVEs, DRA admin access bug, garbage collector no longer follows redirects</td></tr><tr><td>React Router (React routing library)</td><td>8.5.4</td><td><a href="https://github.com/remix-run/react-router/blob/main/packages/react-router/CHANGELOG.md">Yes</a></td><td>Stuck <code>loading</code> after fetcher redirects, 307/308 re-submission, error for absolute child routes</td></tr><tr><td>Rspack (web bundler)</td><td>2.3.7</td><td>None</td><td>CSS Modules scoping fixes, tree shaking of pure global calls, performance work</td></tr><tr><td>Spring Tools (Spring coding tools)</td><td>5.5.0</td><td><a href="https://github.com/spring-projects/spring-tools/blob/5.5.0.RELEASE/vscode-extensions/vscode-spring-boot/CHANGELOG.md">Yes</a></td><td>Git baseline diff and dependency elements in the structure view, <code>${...}</code> placeholder warnings</td></tr><tr><td>Argo CD (Kubernetes deployment tool)</td><td>v3.6.6 · v3.5.12 · v3.4.18</td><td>None</td><td>Negated namespaces applied to project destinations, cache TTL and Redis data loss recovery fixes</td></tr><tr><td>Biome (frontend toolchain)</td><td>2.6.11</td><td><a href="https://github.com/biomejs/biome/blob/main/packages/@biomejs/biome/CHANGELOG.md">Yes</a></td><td>Six new nursery rules (<code>noUnsafeMemberAccess</code>, <code>useSetHas</code> and others)</td></tr><tr><td>Flutter (native app framework)</td><td>3.50.3</td><td><a href="https://github.com/flutter/flutter/blob/3.50.3/CHANGELOG.md">Yes</a></td><td>Fixes for Impeller crashes and blank images on Android, Wayland scaling, frozen accessibility tree</td></tr><tr><td>Go (programming language)</td><td>go1.27.5 · go1.26.12</td><td>None</td><td>Excessive allocation fixes in MIME and HTTP/2, ML-DSA signature required for sum.golang.org, compiler fixes</td></tr><tr><td>Gradle (Java build tool)</td><td>9.9.4 · 8.14.9</td><td><a href="https://github.com/gradle/gradle/blob/v9.9.4/platforms/documentation/docs/src/docs/release/notes.md">Yes</a></td><td>Two security fixes including code injection in Kotlin DSL plugin accessors (Critical 9.3)</td></tr><tr><td>Lima (Linux virtual machines)</td><td>v2.3.1</td><td>None</td><td>Faster guest agent reconnect, Podman v6 port detection, QEMU driver race condition fixes</td></tr><tr><td>ollama (local open model runner)</td><td>v0.40.22</td><td>None</td><td>Cut-off streams reported as incomplete, stop sequences and batched decoding in the MLX runner</td></tr><tr><td>Rolldown (JS/TS bundler)</td><td>1.5.0</td><td><a href="https://github.com/rolldown/rolldown/blob/main/CHANGELOG.md">Yes</a></td><td>Breaking: pull-based HMR and lazy compilation in dev mode, source phase imports, <code>inlineChunks</code></td></tr><tr><td>🔺 Major Storybook (UI component development tool)</td><td>11.0.5 (3 patches)</td><td><a href="https://github.com/storybookjs/storybook/blob/next/CHANGELOG.md">Yes</a></td><td>Dev server freeze after a file edit cut from 39 s to 2.2 s, faster startup, new automigration</td></tr><tr><td>Valkey (key/value store)</td><td>9.2.2 · 9.1.5 · 9.0.9 · 8.1.13 · 8.0.14 · 7.2.17</td><td><a href="https://github.com/valkey-io/valkey/blob/9.2.2/00-RELEASENOTES">Yes</a></td><td>Security release: 8 CVEs fixed in the script debugger, RESTORE, Sentinel and more</td></tr><tr><td>Vue Router (Vue.js routing library)</td><td>5.7.1 · 5.7.0</td><td><a href="https://github.com/vuejs/router/blob/main/packages/router/CHANGELOG.md">Yes</a></td><td>Breaking changes to experimental APIs, page tree builder, Vapor SSR hydration</td></tr></tbody></table>
+<h3 id="changes-by-package">Changes by Package<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#changes-by-package"><span class="icon icon-link"></span></a></h3>
+<h4 id="nodejs-v26150--v24240--v22240">Node.js v26.15.0 · v24.24.0 · v22.24.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#nodejs-v26150--v24240--v22240"><span class="icon icon-link"></span></a></h4>
+<p>A JavaScript runtime.</p>
+<ul>
+<li>Security fixes on three LTS lines — 17 on the 26 line, 16 on the 24 line, 15 on the 22 line</li>
+<li><strong>Four rated High</strong>
+<ul>
+<li>A <code>FileHandle</code> being released during in-flight HTTP/2 reads (CVE-2026-143941)</li>
+<li><code>authorized</code> not being reset on TLS renegotiation (CVE-2026-143942)</li>
+<li>Verification of bracketed IPv6 server identities (CVE-2026-143943)</li>
+<li>Prompts appearing while parsing public PEM (CVE-2026-143948)</li>
+</ul>
+</li>
+<li><strong>Medium and Low fixes, such as</strong>
+<ul>
+<li>TLS session resumption, CRL application and the handling of an empty <code>ca</code> list</li>
+<li>HTTP/2 termination detection after GOAWAY and memory retention</li>
+<li>Redaction of credentials in unparsable proxy URLs</li>
+<li>A check of the heap snapshot destination in the permission model (CVE-2026-123873, Low)</li>
+</ul>
+</li>
+<li>Many of the fixes make TLS verification stricter — check that connections still work if your code uses an empty <code>ca</code> list, PSK or external sessions</li>
+<li>OpenSSL 3.5.10, llhttp 9.5.0 and undici updated</li>
+</ul>
+<p>Release notice: <a href="https://github.com/nodejs/node/blob/main/doc/changelogs/CHANGELOG_V26.md#26.15.0">CHANGELOG_V26.md</a> · <a href="https://github.com/nodejs/node/blob/main/doc/changelogs/CHANGELOG_V24.md#24.24.0">CHANGELOG_V24.md</a> · <a href="https://github.com/nodejs/node/blob/main/doc/changelogs/CHANGELOG_V22.md#22.24.0">CHANGELOG_V22.md</a></p>
+<h4 id="astro-751--750">astro 7.5.1 · 7.5.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#astro-751--750"><span class="icon icon-link"></span></a></h4>
+<p>A JavaScript web framework.</p>
+<ul>
+<li><strong>7.5.0</strong>
+<ul>
+<li>New <code>serverIslands.routePrefix</code> option — changes the path prefix of server island requests, so when several Astro apps share one domain the path tells which app a request belongs to</li>
+<li>The server code generated by <code>astro build</code> no longer contains absolute paths from the build machine — a <code>dist/</code> built in CI can be moved to another server or another operating system and run there; keep <code>node_modules/</code> next to <code>dist/</code> when deploying relocated output</li>
+<li>Experimental <code>experimental.collectionMetadata</code> added — finds collections without knowing their names</li>
+<li>Experimental support for keeping build-time content collections in a storage driver such as SQLite</li>
+<li>Fixed <code>&#x3C;ClientRouter /></code> writing to the browser history on every scroll, which could make internal links stop working for 10 seconds in Safari</li>
+<li>Fixed the <code>file()</code> loader passing on an empty collection when its data file fails to parse — <code>astro build</code> now fails if a data file of the loader is broken</li>
+</ul>
+</li>
+<li><strong>7.5.1</strong> — fixes <code>astro dev --background</code> failing to start when <code>--root</code> is a relative path</li>
+</ul>
+<p>Release notice: <a href="https://github.com/withastro/astro/blob/main/packages/astro/CHANGELOG.md">packages/astro/CHANGELOG.md</a></p>
+<h4 id="clickhouse-v268637-lts">ClickHouse v26.8.63.7-lts<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#clickhouse-v268637-lts"><span class="icon icon-link"></span></a></h4>
+<p>A columnar database.</p>
+<ul>
+<li><strong>Access control</strong>
+<ul>
+<li>Credentials in URLs and connection strings are now masked the same way in query logs, server logs, error messages, <code>EXPLAIN</code> and system tables</li>
+<li>Functions such as <code>dictHas</code> and <code>dictGetHierarchy</code> check the privilege during query analysis as <code>dictGet</code> does</li>
+<li><code>KeeperMap</code> always appends the root path to <code>keeper_map_path_prefix</code>, so a table can no longer use arbitrary Keeper nodes</li>
+</ul>
+</li>
+<li>Fixed server crashes in a <code>JOIN</code> that spills to disk, in deeply nested queries and when loading vector similarity indexes on inactive parts</li>
+<li>Fixed wrong results when a <code>WHERE</code> predicate was pushed to the other side of a <code>JOIN</code> whose keys have different types</li>
+<li>The last patch updates the base image of the distroless Docker images for glibc CVE-2026-136270</li>
+<li><code>enable_block_number_column</code> and <code>enable_block_offset_column</code> can now be set only when the table is created</li>
+<li><code>RESTORE</code> into a MergeTree table with <code>table_readonly = 1</code> is rejected</li>
+<li><code>output_format_compression_level</code> no longer changes the HTTP response compression level</li>
+</ul>
+<p>Release notice: <a href="https://github.com/ClickHouse/ClickHouse/tree/master/docs/changelogs">docs/changelogs</a></p>
+<h4 id="zed-v1320">Zed v1.32.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#zed-v1320"><span class="icon icon-link"></span></a></h4>
+<p>A code editor.</p>
+<ul>
+<li>First stable release of the 1.32 line</li>
+<li>The solo diff view can show only staged or only unstaged changes</li>
+<li>Tab reuse and multi-selection in file diffs improved</li>
+<li>The Git panel always renders its tab bar</li>
+<li>The Linux sandbox gained negation patterns</li>
+<li>The debugger keeps Chrome open when debug targets exit</li>
+<li>Fixed GPU sprite atlas memory leaks for images and animations</li>
+<li>Fixed inlay hints duplicating when a language server restarts</li>
+<li>Fixed buffers not being reopened in language servers when their worktree root moves</li>
+</ul>
+<p>Release notice: None</p>
+<h4 id="pnpm-12290--12280">pnpm 12.29.0 · 12.28.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#pnpm-12290--12280"><span class="icon icon-link"></span></a></h4>
+<p>A Node.js package manager.</p>
+<ul>
+<li><strong>12.29.0</strong>
+<ul>
+<li><code>pnpm install --filter ".>eslint"</code> names direct dependencies and installs only those from the lockfile — a CI job can fetch just the tools it needs</li>
+<li>A <code>crate:</code> entry in <code>devDependencies</code> builds the executables of a Rust crate and links them into <code>node_modules/.bin</code></li>
+<li><code>rustup@tool:*</code> installs rustup itself as a tool</li>
+<li><code>dependenciesMeta.&#x3C;name>.optional</code> marks a dependency optional in any dependency group</li>
+</ul>
+</li>
+<li><strong>12.28.0</strong>
+<ul>
+<li>Supports global installs of <code>aqua:</code> and <code>gh-release:</code> tools (<code>pnpm add -g</code>)</li>
+<li>Warns, with what to use instead, about settings in <code>pnpm-workspace.yaml</code> that pnpm 13 will not read (<code>auditConfig</code>, <code>peerDependencyRules</code>, <code>updateConfig</code> and others)</li>
+</ul>
+</li>
+<li><strong>Security fixes</strong>
+<ul>
+<li>Fixed a stack overflow that crafted JSON, such as a malicious registry response, could trigger by bypassing the nesting limit (RUSTSEC-2026-0650)</li>
+<li>The default reporter strips control characters from project paths so that a directory name cannot manipulate the install output</li>
+</ul>
+</li>
+<li>An install that fails with <code>ERR_PNPM_PEER_DEP_ISSUES</code> under <code>strictPeerDependencies</code> no longer saves <code>pnpm-lock.yaml</code></li>
+</ul>
+<p>Release notice: <a href="https://github.com/pnpm/pnpm/blob/v12.29.0/.changeset/changelogs/pnpm%4012.29.0.md">pnpm@12.29.0</a> · <a href="https://github.com/pnpm/pnpm/blob/v12.28.0/.changeset/changelogs/pnpm%4012.28.0.md">pnpm@12.28.0</a></p>
+<h4 id="-major-electron-4570--44122--4392">🔺 Major Electron 45.7.0 · 44.12.2 · 43.9.2<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#-major-electron-4570--44122--4392"><span class="icon icon-link"></span></a></h4>
+<p>A desktop app platform.</p>
+<ul>
+<li><strong>45.7.0</strong>
+<ul>
+<li>Brings in 84 selected fixes from ANGLE, Chromium, Dawn, ICU, Skia, V8 and WebRTC</li>
+<li>Switches the source hash of the V8 code cache to BoringSSL</li>
+</ul>
+</li>
+<li><strong>45 · 44 lines</strong> — restore Ctrl+C handling for the browser process on Windows</li>
+<li><strong>44.12.2</strong> — that fix and internal patch cleanup only</li>
+<li><strong>43.9.2</strong> — internal patch cleanup only</li>
+</ul>
+<p>Release notice: None</p>
+<h4 id="oxlint-1970">Oxlint 1.97.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#oxlint-1970"><span class="icon icon-link"></span></a></h4>
+<p>A JS/TS linter.</p>
+<ul>
+<li><strong>Three JSDoc rules added</strong>
+<ul>
+<li><code>require-hyphen-before-param-description</code> — enforces a hyphen before parameter descriptions</li>
+<li><code>require-asterisk-prefix</code> — enforces an asterisk on each JSDoc line</li>
+<li><code>no-bad-blocks</code> — reports incorrect JSDoc comment openers</li>
+</ul>
+</li>
+<li><code>require-param</code> fixed to also check rest parameters, TypeScript parameter properties and tag names continued on the next line — if it is enabled, its wider checks may produce new warnings</li>
+</ul>
+<p>Release notice: <a href="https://github.com/oxc-project/oxc/blob/main/npm/oxlint/CHANGELOG.md">npm/oxlint/CHANGELOG.md</a></p>
+<h4 id="nextjs-1651">Next.js 16.5.1<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#nextjs-1651"><span class="icon icon-link"></span></a></h4>
+<p>A server-rendering React framework.</p>
+<ul>
+<li>Fixed Go module verification failing for the bundled Next.js SDK</li>
+<li>Fixed the node-file-trace dependency install failing on Ubuntu 26.04</li>
+<li>Backported fixes to Go route diagnostics and proxy packaging</li>
+<li>The rest is documentation backports</li>
+</ul>
+<p>Release notice: None</p>
+<h4 id="nuxt-ui-4132">Nuxt UI 4.13.2<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#nuxt-ui-4132"><span class="icon icon-link"></span></a></h4>
+<p>A UI library.</p>
+<ul>
+<li>The prose components Accordion and Tabs, which render Markdown, now ignore components that arrive in untrusted <code>items</code></li>
+<li>Attributes other than <code>items</code> are kept</li>
+</ul>
+<p>Release notice: None</p>
+<h4 id="deno-v299">Deno v2.9.9<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#deno-v299"><span class="icon icon-link"></span></a></h4>
+<p>A TypeScript runtime.</p>
+<ul>
+<li>Drops the TypeScript fork Deno maintained and runs on stock <code>typescript@6.0.3</code></li>
+<li><code>deno check</code> downloads a pinned native TypeScript compiler and uses it by default — the type checker changed, so new diagnostics may appear</li>
+<li><code>deno sync-types</code> subcommand, which generates a stock TypeScript config, added as unstable</li>
+<li>The <code>deno.json</code> schema gained <code>deploy.buildTimeout</code> and <code>deploy.runtime.memoryLimit</code></li>
+<li>Several permission fixes, such as requiring read permission to resolve source maps from disk and checking path permissions in fd-based <code>fstat</code> and <code>futimes</code></li>
+<li><code>export =</code> is now a type error when targeting ES modules (marked BREAKING)</li>
+</ul>
+<p>Release notice: <a href="https://github.com/denoland/deno/blob/main/Releases.md">Releases.md</a></p>
+<h4 id="fastapi-01680--01670--01660">FastAPI 0.168.0 · 0.167.0 · 0.166.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#fastapi-01680--01670--01660"><span class="icon icon-link"></span></a></h4>
+<p>A Python web framework.</p>
+<ul>
+<li><strong>0.166.0</strong> — adds lifespan dependencies, which live for the startup-to-shutdown cycle of the app; the docs now show how to share one HTTP client with them</li>
+<li><strong>0.167.0</strong> — <code>Annotated</code> dependencies can be put directly into <code>dependencies=</code> lists</li>
+<li><strong>0.168.0</strong> — functions made with <code>@contextmanager</code> and <code>@asynccontextmanager</code> can be used as dependencies</li>
+</ul>
+<p>Release notice: <a href="https://github.com/fastapi/fastapi/blob/master/docs/en/docs/release-notes.md">release-notes.md</a></p>
+<h4 id="grafana-1340--1333--1328--13112--13015--12417">Grafana 13.4.0 · 13.3.3 · 13.2.8 · 13.1.12 · 13.0.15 · 12.4.17<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#grafana-1340--1333--1328--13112--13015--12417"><span class="icon icon-link"></span></a></h4>
+<p>A metrics dashboard.</p>
+<ul>
+<li><strong>Security fixes (six lines)</strong>
+<ul>
+<li>13.4.0 — CVE-2026-88965</li>
+<li>13.3.3 and 13.2.8 — also CVE-2026-111006</li>
+<li>12.4.17 — additionally CVE-2026-89048</li>
+</ul>
+</li>
+<li><strong>13.4.0</strong>
+<ul>
+<li>The redesigned homepage is shown to all users</li>
+<li>The new query editor (<code>queryEditorNext</code>) is GA (generally available)</li>
+<li>Starred folders are enabled for everyone</li>
+<li>Adds a <code>series_limit</code> option that fails Prometheus queries with too many series</li>
+<li>Adds per-dashboard intervals in playlists</li>
+<li>Adds infinite scrolling in the top direction in the logs panel</li>
+<li>The Jaeger exporter and Jaeger text-map propagation are deprecated (scheduled for removal)</li>
+<li>The displayed fields controls in log details are deprecated</li>
+</ul>
+</li>
+<li>The <code>foldersAppPlatformAPI</code> and <code>provisioningFolderMetadata</code> feature toggles were removed — clean them up if they remain in your configuration</li>
+</ul>
+<p>Release notice: <a href="https://github.com/grafana/grafana/blob/main/CHANGELOG.md">CHANGELOG.md</a></p>
+<h4 id="grafana-tempo-v312--v306--v21011">Grafana Tempo v3.1.2 · v3.0.6 · v2.10.11<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#grafana-tempo-v312--v306--v21011"><span class="icon icon-link"></span></a></h4>
+<p>A distributed tracing backend.</p>
+<ul>
+<li>Security patches on three lines</li>
+<li><strong>v3.1.2</strong>
+<ul>
+<li>Updates brotli, which allocated excessive memory when decompressing crafted streams (CVE-2026-111497)</li>
+<li>Updates klauspost/compress, which panicked on crafted frames (CVE-2026-116591)</li>
+<li>Updates go-jose (CVE-2026-116585 to 116587)</li>
+<li>Updates the OpenTelemetry log SDK — attribute length limit bypass (CVE-2026-128085)</li>
+<li>Updates <code>golang.org/x/net</code> and <code>x/crypto</code></li>
+<li>Built with Go 1.27.4</li>
+<li>Fixes a race condition when status endpoints are read while user-configurable overrides reload</li>
+</ul>
+</li>
+<li>The Tempo Operator moved to the <code>grafana-community</code> organization and is community maintained — update the repository address if you deploy with the Operator</li>
+</ul>
+<p>Release notice: <a href="https://github.com/grafana/tempo/blob/v3.1.2/CHANGELOG.md">CHANGELOG.md</a></p>
+<h4 id="homebrew-7021">Homebrew 7.0.21<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#homebrew-7021"><span class="icon icon-link"></span></a></h4>
+<p>A macOS package manager.</p>
+<ul>
+<li><code>brew doctor</code> names the conflicts that block <code>brew link</code></li>
+<li><code>brew doctor</code> shows duplicate formula/cask warnings again</li>
+<li><code>brew autoremove</code> shows how to restore the formulae it removed</li>
+<li>Casks check dependencies after the queued download</li>
+<li>macOS cask ZIPs are staged without moving each file</li>
+<li>Dependencies that kegs use without linking are kept</li>
+<li>Tap trust no longer changes during dry runs</li>
+<li><code>brew bundle</code> reuses Go module version lookups and avoids crate downloads during checks</li>
+</ul>
+<p>Release notice: None</p>
+<h4 id="-major-omarchy-v461">🔺 Major Omarchy v4.6.1<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#-major-omarchy-v461"><span class="icon icon-link"></span></a></h4>
+<p>An Arch Linux Hyprland setup.</p>
+<ul>
+<li>Reboots to UEFI settings when Secure Boot is off</li>
+<li>Drops dangling BootOrder entries before setting the boot order</li>
+<li>Guards the Btrfs fstab migration against empty writes</li>
+<li>Much per-laptop work, such as the ASUS ProArt P16, Zenbook A16 and Vivobook S 14, HP OmniBook, Snapdragon X2 devices and the T2 Mac fan curve</li>
+<li>Adds a workaround for Chromium crashing on older AMD GPUs</li>
+<li>Re-authenticates sudo when update authorization expires</li>
+<li>Carries over all SDDM autologin configs to greetd</li>
+</ul>
+<p>Release notice: None</p>
+<h4 id="react-native-0890">React Native 0.89.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#react-native-0890"><span class="icon icon-link"></span></a></h4>
+<p>A mobile app framework.</p>
+<ul>
+<li><code>useAppState()</code> hook added — subscribes to whether the app is in the foreground or background</li>
+<li>On Android 13 and later <code>Text</code> accepts <code>lineBreak</code> and <code>wordBreak</code> props — they correspond to CSS <code>line-break</code> and <code>word-break</code></li>
+<li><strong>Breaking</strong>
+<ul>
+<li><code>react-native/assets-registry</code> removed — use <code>AssetRegistry</code> from <code>react-native</code></li>
+<li><code>react-native/community-cli-plugin</code> is no longer auto-detected — it must be listed in <code>devDependencies</code></li>
+<li><code>plugin-transform-destructuring</code> is turned off in the Babel preset</li>
+<li>Bridgeless is always enabled in the New Architecture — <code>DefaultNewArchitectureEntryPoint.bridgelessEnabled</code>, <code>fabricEnabled</code> and others on Android and the <code>bridgelessEnabled</code> initializers on iOS were removed</li>
+</ul>
+</li>
+<li><code>unstable_batchedUpdates</code> is marked deprecated</li>
+<li>Libraries that ship pre-generated JNI codegen fail to build until they regenerate it with 0.89's codegen</li>
+<li>On iOS, <code>RCTBridgeModule.h</code> now has nullability annotations — a Swift override of <code>constantsToExport</code> must be declared <code>-> [AnyHashable : Any]</code></li>
+<li>With <code>USE_FRAMEWORKS</code> the <code>&#x3C;cxxreact/...></code> header paths need checking</li>
+<li>Community CLI 21.x is required</li>
+</ul>
+<p>Release notice: <a href="https://github.com/facebook/react-native/blob/main/CHANGELOG.md">CHANGELOG.md</a></p>
+<h4 id="vite-842">Vite 8.4.2<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#vite-842"><span class="icon icon-link"></span></a></h4>
+<p>A frontend build tool.</p>
+<ul>
+<li>CLI startup errors now show the name of the plugin they came from</li>
+<li><code>@vitejs/devtools</code> 0.9 is allowed as a peer dependency</li>
+<li>Fixed the dependency scanner missing imports in Svelte components that use <code>#snippet</code></li>
+<li>Native transform sourcemaps are skipped when <code>build.sourcemap</code> is false — builds are slightly faster</li>
+</ul>
+<p>Release notice: <a href="https://github.com/vitejs/vite/blob/main/packages/vite/CHANGELOG.md">packages/vite/CHANGELOG.md</a></p>
+<h4 id="angular-2233">Angular 22.3.3<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#angular-2233"><span class="icon icon-link"></span></a></h4>
+<p>A JavaScript framework.</p>
+<ul>
+<li>Fixed <code>resource.reload()</code> switching to idle on a params error</li>
+<li>Fixed a streaming resource getting stuck in the reloading state</li>
+<li>Fixed transformed values going out of sync after a reactive form reset</li>
+<li>Fixed the <code>valueAccessor</code> of <code>NgControl</code> being initialized late</li>
+<li><code>httpResource</code> no longer passes <code>undefined</code> to its equality function</li>
+<li><code>TransferState</code> is tree-shaken from the bundle when hydration is not used</li>
+</ul>
+<p>Release notice: <a href="https://github.com/angular/angular/blob/main/CHANGELOG.md">CHANGELOG.md</a></p>
+<h4 id="eslint-10170">ESLint 10.17.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#eslint-10170"><span class="icon icon-link"></span></a></h4>
+<p>A JavaScript code analysis tool.</p>
+<ul>
+<li><code>--fix</code> now skips autofixes for rules suppressed in the suppressions file — violations you postponed are not fixed by accident</li>
+<li><code>no-proto</code> also reports <code>__proto__</code> in destructuring patterns</li>
+<li><strong>Fixed several cases where an autofix broke code</strong>
+<ul>
+<li>ASI (automatic semicolon insertion) issues in <code>arrow-body-style</code></li>
+<li>The unsafe <code>eqeqeq</code> fix for <code>typeof</code> comparisons</li>
+<li><code>one-var</code> dropping TypeScript <code>declare</code></li>
+<li>A missing semicolon in <code>logical-assignment-operators</code></li>
+</ul>
+</li>
+<li><code>--no-inline-config</code> and <code>--quiet</code> are now part of cache validity</li>
+<li>Config merging and token index handling are faster</li>
+<li>AST node type selectors now match case-insensitively — selectors in custom rules or <code>no-restricted-syntax</code> may match more than intended</li>
+</ul>
+<p>Release notice: <a href="https://github.com/eslint/eslint/blob/main/CHANGELOG.md">CHANGELOG.md</a></p>
+<h4 id="-major-hono-502--41326">🔺 Major Hono 5.0.2 · 4.13.26<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#-major-hono-502--41326"><span class="icon icon-link"></span></a></h4>
+<p>A web framework for the edge.</p>
+<ul>
+<li><strong>5.0.0 (major)</strong>
+<ul>
+<li><code>hono</code> is published as ESM only and the CommonJS build is gone</li>
+<li>Node.js 22.12 or later is required</li>
+<li>The runtime adapters under <code>hono/&#x3C;runtime></code> moved to <code>@hono/*</code> packages</li>
+<li><code>hono/cloudflare-pages</code> was removed without a replacement</li>
+<li>A string or plain object thrown from a handler is wrapped in an <code>Error</code> and sent to <code>onError</code></li>
+<li><code>c.json(undefined)</code> throws a <code>TypeError</code> instead of returning an empty body</li>
+<li><code>c.req.json()</code> returns <code>unknown</code> instead of <code>any</code></li>
+<li>Signed cookies now sign the cookie name together with the value — signed cookies issued by v4 fail verification in v5 and are treated as missing</li>
+<li>Wildcard <code>*</code> matching follows the same rules in every router</li>
+<li>With TypeScript, <code>moduleResolution</code> must be changed to <code>bundler</code>, <code>node16</code> or <code>nodenext</code></li>
+<li>Deprecated features such as <code>app.fire()</code>, <code>app.mount()</code> and <code>req.routePath</code> were removed</li>
+</ul>
+</li>
+<li><strong>5.0.1 · 5.0.2</strong> — router fixes, such as rejecting certain regex parameters and a parameter named <code>__proto__</code>, and AWS Lambda adapter fixes</li>
+<li><strong>5.0.2 · 4.13.25</strong> — include commits that appear to be fixes merged from a private security advisory</li>
+</ul>
+<p>Release notice: <a href="https://github.com/honojs/hono/blob/main/docs/MIGRATION.md">docs/MIGRATION.md</a></p>
+<h4 id="kubernetes-v1374--v1368--v13512">Kubernetes v1.37.4 · v1.36.8 · v1.35.12<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#kubernetes-v1374--v1368--v13512"><span class="icon icon-link"></span></a></h4>
+<p>A container orchestration tool.</p>
+<ul>
+<li><strong>v1.37.4 · v1.36.8</strong> — update <code>golang.org/x/net</code> to v0.62.0 and <code>golang.org/x/text</code> to v0.43.0 to address CVE-2026-78663 and related vulnerabilities (v1.37.4 also names CVE-2026-78661 and CVE-2026-97045)</li>
+<li>The client-go metadata client now rejects namespace and name values that are not valid path segments</li>
+<li>The kube-controller-manager garbage collector no longer follows redirects</li>
+<li>Fixed a bug since 1.34 in DRA (dynamic resource allocation) where a ResourceClaim with admin access blocked a later ResourceClaim in the same pod</li>
+<li>Fixed false pod rejections on nodes registered by external controllers</li>
+<li>Fixed the safety of evaluating a parsed JSONPath template from multiple goroutines</li>
+<li><strong>v1.35.12</strong> — additionally lets kubelet recover from corrupted subpath mount points</li>
+</ul>
+<p>Release notice: <a href="https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.37.md">CHANGELOG-1.37.md</a> · <a href="https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.36.md">CHANGELOG-1.36.md</a> · <a href="https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.35.md">CHANGELOG-1.35.md</a></p>
+<h4 id="react-router-854">React Router 8.5.4<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#react-router-854"><span class="icon icon-link"></span></a></h4>
+<p>A React routing library.</p>
+<ul>
+<li>Fixed navigations stuck in a <code>loading</code> state with an <code>Expected fetcher</code> error after a fetcher redirect</li>
+<li>Fixed a redirect from a fetcher's loader during <code>revalidate()</code> never completing</li>
+<li><code>shouldRevalidate</code> now receives the fetcher submission (<code>formMethod</code>/<code>formData</code>) through consecutive redirects</li>
+<li>A 307/308 from a loader after a submission redirect no longer re-submits that submission to the target but loads it with a <code>GET</code></li>
+<li>An absolute child route path that shares only a string prefix with its parent path (for example <code>/users</code> nested under <code>/user</code>) is no longer silently matched and now throws the documented error</li>
+</ul>
+<p>Release notice: <a href="https://github.com/remix-run/react-router/blob/main/packages/react-router/CHANGELOG.md">packages/react-router/CHANGELOG.md</a></p>
+<h4 id="rspack-237">Rspack 2.3.7<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#rspack-237"><span class="icon icon-link"></span></a></h4>
+<p>A web bundler.</p>
+<ul>
+<li>CSS Modules scoping fixed for <code>!important</code>, <code>var(... from ...)</code>, the grid shorthand, and <code>customIdents</code> and <code>dashedIdents</code> — class name scoping may change</li>
+<li>Calls to known pure globals and single-level ESM namespace member access are treated as side-effect-free, which improves tree shaking</li>
+<li>Module Federation can now provide a shared package that declares no version</li>
+<li>The stylesheet loading runtime is trimmed when HMR is disabled</li>
+</ul>
+<p>Release notice: None</p>
+<h4 id="spring-tools-550">Spring Tools 5.5.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#spring-tools-550"><span class="icon icon-link"></span></a></h4>
+<p>Coding tools for Spring.</p>
+<ul>
+<li><strong>Logical structure view</strong>
+<ul>
+<li>Shows changed elements as a diff against a git baseline</li>
+<li>Includes elements from project dependencies (also for Modulith projects)</li>
+<li>Shows the number of included dependencies</li>
+</ul>
+</li>
+<li><strong>Validation</strong>
+<ul>
+<li>Warns about unresolved <code>${...}</code> placeholders in <code>application.properties</code>, <code>application.yml</code> and annotation attributes — the check is newly enabled, so existing projects may show more warnings</li>
+<li>Adds validation for <code>@ModelAttribute</code></li>
+<li>Adds a preference to pick the SQL dialect used to validate native <code>@Query</code> statements</li>
+</ul>
+</li>
+<li>Fixed the IDE hanging after saving files in large multi-root workspaces</li>
+<li>Fixed the structure view running out of memory when many projects share one git repository</li>
+</ul>
+<p>Release notice: <a href="https://github.com/spring-projects/spring-tools/blob/5.5.0.RELEASE/vscode-extensions/vscode-spring-boot/CHANGELOG.md">vscode-spring-boot/CHANGELOG.md</a></p>
+<h4 id="argo-cd-v366--v3512--v3418">Argo CD v3.6.6 · v3.5.12 · v3.4.18<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#argo-cd-v366--v3512--v3418"><span class="icon icon-link"></span></a></h4>
+<p>A Kubernetes deployment tool.</p>
+<ul>
+<li>ApplicationSet now admits one application when <code>maxUpdate</code> is negative</li>
+<li>Helm's Azure ACR workload identity auth uses the configured proxy</li>
+<li>Fixed the two-level cache not refreshing TTLs when it skips identical writes</li>
+<li>Fixed cache keys not being rewritten after Redis loses its data</li>
+<li>A grace window was added so that a transient HPA metric failure is not treated as unhealthy right away</li>
+<li><strong>v3.6.6</strong> — additionally fixes negated namespaces not being applied to project destinations selected by name</li>
+</ul>
+<p>Release notice: None</p>
+<h4 id="biome-2611">Biome 2.6.11<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#biome-2611"><span class="icon icon-link"></span></a></h4>
+<p>A frontend toolchain.</p>
+<ul>
+<li><strong>Six nursery (experimental) rules added</strong>
+<ul>
+<li><code>noUnsafeMemberAccess</code> — reports property accesses on values typed as <code>any</code></li>
+<li><code>useAwaitInsteadOfThen</code> — suggests <code>await</code> instead of <code>.then()</code> and <code>.catch()</code> inside functions</li>
+<li><code>useSetHas</code> — reports arrays that should become a <code>Set</code> when <code>includes()</code> is called on them repeatedly</li>
+<li><code>useConsistentGenericConstructors</code> — requires generic type arguments to be written in one place</li>
+<li><code>usePromiseParamNames</code> — checks the parameter names of the <code>new Promise()</code> callback</li>
+<li><code>usePackageJsonValidOs</code> — checks the <code>os</code> field of <code>package.json</code></li>
+</ul>
+</li>
+<li><code>biome migrate</code> now also loads JavaScript configuration files that export a promise</li>
+</ul>
+<p>Release notice: <a href="https://github.com/biomejs/biome/blob/main/packages/@biomejs/biome/CHANGELOG.md">CHANGELOG.md</a></p>
+<h4 id="flutter-3503">Flutter 3.50.3<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#flutter-3503"><span class="icon icon-link"></span></a></h4>
+<p>A native app framework.</p>
+<ul>
+<li>Fixed an intermittent crash on app lifecycle changes when using <code>toImageSync()</code> with Impeller OpenGLES on Android</li>
+<li>Fixed <code>Image.toByteData</code> after <code>Picture.toImage</code> returning blank or partly drawn pixels on Impeller/Vulkan</li>
+<li>Fixed content filling only part of the window with display scaling on Linux Wayland</li>
+<li>Fixed a Material <code>Slider</code> inside a route or dialog freezing the accessibility tree</li>
+<li>An Android build failure is no longer misreported as a Java/Gradle incompatibility when the Gradle <code>distributionUrl</code> contains a hyphen</li>
+</ul>
+<p>Release notice: <a href="https://github.com/flutter/flutter/blob/3.50.3/CHANGELOG.md">CHANGELOG.md</a></p>
+<h4 id="go-go1275--go12612">Go go1.27.5 · go1.26.12<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#go-go1275--go12612"><span class="icon icon-link"></span></a></h4>
+<p>A programming language.</p>
+<ul>
+<li>Fixed excessive memory allocation in MIME media type decoding and <code>mime/multipart</code></li>
+<li>Fixed O(N²) behavior in HTTP/2 trailer deduplication</li>
+<li>Fixed repeated error allocation in <code>encoding/json</code> (1.27)</li>
+<li><code>cmd/go</code> now requires an ML-DSA signature alongside Ed25519 for sum.golang.org</li>
+<li><code>crypto/tls</code> sends P-384 as the second default key share</li>
+<li><code>crypto/tls</code> adds the <code>tlskex</code> and <code>tlsauth</code> GODEBUG settings</li>
+<li>Fixed a few incorrect loop-related compiler optimizations</li>
+<li>Fixed <code>net/http</code> using HTTP/2 for proxy connections</li>
+</ul>
+<p>Release notice: None</p>
+<h4 id="gradle-994--8149">Gradle 9.9.4 · 8.14.9<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#gradle-994--8149"><span class="icon icon-link"></span></a></h4>
+<p>A Java build tool.</p>
+<ul>
+<li><strong>Two security vulnerabilities fixed (both lines)</strong>
+<ul>
+<li>Code injection in Kotlin DSL plugin accessors (GHSA-586q-8676-p43g, 9.3 Critical)</li>
+<li>The repository content filter <code>includeModule</code> matching by regular expression (GHSA-882j-w269-vr32, 8.9 High) — the filter result may change if you passed values that behaved like regular expressions</li>
+</ul>
+</li>
+<li><strong>Bundled dependencies with known vulnerabilities upgraded</strong>
+<ul>
+<li>Apache Commons Codec 1.23.0 (CVE-2026-119078)</li>
+<li>Apache MINA SSHD 2.20.1 (four CVEs including CVE-2026-94002)</li>
+<li>dd-plist 1.31</li>
+</ul>
+</li>
+<li><strong>8.14.9</strong>
+<ul>
+<li>Backports the fix for Gradle failing to start when <code>GRADLE_USER_HOME</code> is on an ImDisk RAM disk</li>
+<li>Improves an obscure error message shown when the wrong Java version is used</li>
+</ul>
+</li>
+</ul>
+<p>Release notice: <a href="https://github.com/gradle/gradle/blob/v9.9.4/platforms/documentation/docs/src/docs/release/notes.md">9.9.4 notes.md</a> · <a href="https://github.com/gradle/gradle/blob/v8.14.9/platforms/documentation/docs/src/docs/release/notes.md">8.14.9 notes.md</a></p>
+<h4 id="lima-v231">Lima v2.3.1<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#lima-v231"><span class="icon icon-link"></span></a></h4>
+<p>A tool for Linux virtual machines.</p>
+<ul>
+<li>The host agent reconnects to the guest agent sooner right after start and retries requirement checks sooner</li>
+<li>The guest agent detects TCP ports that are bound but not listening (Podman v6)</li>
+<li>ssh is reconnected after restoring a snapshot of a running instance</li>
+<li>Fixed a race condition and a send on a closed channel in the QEMU driver</li>
+<li>Fixed a nil pointer dereference under Rosetta</li>
+<li>Fixed spinning when <code>Accept</code> keeps failing</li>
+<li>The bundled nerdctl was updated to v2.4.3</li>
+</ul>
+<p>Release notice: None</p>
+<h4 id="ollama-v04022">ollama v0.40.22<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#ollama-v04022"><span class="icon icon-link"></span></a></h4>
+<p>A tool for running open models locally.</p>
+<ul>
+<li>The API, the desktop app and the MLX runner now report chat and generate streams that did not arrive in full as incomplete — a stream that used to end silently when cut off may now be reported as an error</li>
+<li><strong>MLX runner</strong>
+<ul>
+<li>Honors stop sequences</li>
+<li>Faster batched decoding</li>
+<li>Expires unused disk caches</li>
+</ul>
+</li>
+<li>DeepSeek V4.1 Flash added</li>
+<li>The OpenAI-compatible API keeps assistant text in responses with tool calls</li>
+<li>A server fix recovers panics in the pull and push handlers</li>
+</ul>
+<p>Release notice: None</p>
+<h4 id="rolldown-150">Rolldown 1.5.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#rolldown-150"><span class="icon icon-link"></span></a></h4>
+<p>A JS/TS bundler.</p>
+<ul>
+<li>Dev mode switched to pull-based HMR delivery and lazy compilation (marked BREAKING) — tools that use Rolldown's dev mode API directly need to adapt to the new HMR delivery</li>
+<li>Source phase imports of <code>.wasm</code> files and external modules are supported</li>
+<li>The source phase is passed to the resolve hooks and the plugin context</li>
+<li><code>experimentalInlineCommonChunks</code> was renamed to <code>inlineChunks</code></li>
+<li><code>inlineChunks.maxDuplicatedSize</code> defaults to 50 KiB</li>
+<li><code>experimental.onDemandWrapping</code> is exposed</li>
+<li>Many output correctness fixes, such as preserving dynamic import namespace identity, handling <code>{ __proto__ }</code> when its binding is renamed, and resolving <code>cjs.default.x</code> after a default import from CJS</li>
+</ul>
+<p>Release notice: <a href="https://github.com/rolldown/rolldown/blob/main/CHANGELOG.md">CHANGELOG.md</a></p>
+<h4 id="-major-storybook-1105">🔺 Major Storybook 11.0.5<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#-major-storybook-1105"><span class="icon icon-link"></span></a></h4>
+<p>A UI component development tool.</p>
+<ul>
+<li><strong>Speed improvements</strong>
+<ul>
+<li>In large projects the dev server's freeze after a file edit dropped from 39 s to 2.2 s</li>
+<li>The dev server starts without waiting for the composed refs check and the update check</li>
+<li>Sizing the docgen worker's heap from the machine cut a build from 95.6 s to 58.2 s</li>
+</ul>
+</li>
+<li>The manager chunk directory was renamed to <code>sb-manager-chunks</code> to fix a 404 on GitHub Pages</li>
+<li>Adds a <code>typescript.docgenTsconfig</code> option to select the tsconfig of server docgen</li>
+<li>Adds an automigration for the removed <code>viewport.defaultViewport</code> parameter</li>
+<li>CSS transitions are now instant while animations are paused in tests</li>
+</ul>
+<p>Release notice: <a href="https://github.com/storybookjs/storybook/blob/next/CHANGELOG.md">CHANGELOG.md</a></p>
+<h4 id="valkey-922--915--909--8113--8014--7217">Valkey 9.2.2 · 9.1.5 · 9.0.9 · 8.1.13 · 8.0.14 · 7.2.17<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#valkey-922--915--909--8113--8014--7217"><span class="icon icon-link"></span></a></h4>
+<p>A key/value store.</p>
+<ul>
+<li>9.2.2 and 9.1.5 are marked with upgrade urgency SECURITY</li>
+<li><strong>Eight CVEs fixed</strong>
+<ul>
+<li>A use-after-free when <code>RESTORE</code> loads a hash with a duplicate expired field (CVE-2026-125940)</li>
+<li>A heap buffer overflow on arguments over 4 GiB reachable through <code>FUNCTION RESTORE</code> (CVE-2026-125941)</li>
+<li>Two memory errors in the script debugger (CVE-2026-125939, CVE-2026-125943)</li>
+<li>Sentinel hello messages disclosing the primary's password and redirecting monitoring to an attacker address (CVE-2026-125944)</li>
+<li>Sentinel configuration injection through a newline (CVE-2026-125945)</li>
+<li>An integer overflow in the <code>HSETEX</code> field count (CVE-2026-125946)</li>
+<li>A use-after-free when a function calls <code>CLUSTER REPLICATE NO ONE</code> (CVE-2026-125947)</li>
+</ul>
+</li>
+<li>Many bug fixes, such as replicas and the AOF diverging from the primary and crashes in cluster mode</li>
+<li><strong>9.2.2</strong> — the server now refuses to start with a <code>nodes.conf</code> that contains a replicaof cycle</li>
+</ul>
+<p>Release notice: <a href="https://github.com/valkey-io/valkey/blob/9.2.2/00-RELEASENOTES">9.2.2 00-RELEASENOTES</a> · <a href="https://github.com/valkey-io/valkey/blob/9.1.5/00-RELEASENOTES">9.1.5 00-RELEASENOTES</a></p>
+<h4 id="vue-router-571--570">Vue Router 5.7.1 · 5.7.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#vue-router-571--570"><span class="icon icon-link"></span></a></h4>
+<p>A Vue.js routing library.</p>
+<ul>
+<li><strong>5.7.0 (breaking changes to experimental APIs)</strong>
+<ul>
+<li>The default key for scroll restoration changed from <code>to.path + to.hash</code> to a value that includes the history entry key</li>
+<li>The type of optional query params without a default now includes <code>null</code></li>
+<li>A parser used with <code>format: 'array'</code> must not throw for <code>[]</code></li>
+<li>Data loaders require <code>@pinia/colada@^2.0.2</code></li>
+<li><code>refetchOnMount</code> defaults to <code>false</code> in colada loaders</li>
+</ul>
+</li>
+<li><strong>5.7.0 (new features)</strong>
+<ul>
+<li>Page tree builder</li>
+<li><code>EditableTree.insertFile()</code></li>
+<li>Experimental <code>createDynamicResolver</code> and <code>createNavigationHistory</code></li>
+<li>SSR hydration in <code>RouterView</code> for Vapor mode</li>
+</ul>
+</li>
+<li><strong>5.7.1</strong>
+<ul>
+<li>Adds <code>RouterHistory</code> back to the classic Router types</li>
+<li>Skips unplugin transform sourcemaps when builds don't emit them</li>
+</ul>
+</li>
+</ul>
+<p>Release notice: <a href="https://github.com/vuejs/router/blob/main/packages/router/CHANGELOG.md">packages/router/CHANGELOG.md</a></p>
+<h3 id="wrapping-up">Wrapping Up<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#wrapping-up"><span class="icon icon-link"></span></a></h3>
+<p>pnpm started warning in 12.28.0 about settings that pnpm 13 will not read, so it is worth cleaning up <code>pnpm-workspace.yaml</code> before 13 arrives. Grafana 13.4.0 marked the Jaeger exporter and text-map propagation as deprecated, so if you export traces in the Jaeger format, prepare an alternative.</p>14:["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"post-prose","dangerouslySetInnerHTML":{"__html":"$23"}}]}]
+15:["$","nav",null,{"aria-label":"Previous / Next","className":"border-line mt-11 grid grid-cols-1 gap-3.5 border-t pt-7 sm:grid-cols-2","children":[["$","$L11",null,{"href":"/en/posts/2026-12-06-meta-prompting-harness","className":"group border-line bg-surface hover:border-accent flex flex-col gap-1.5 rounded-xl border px-[18px] py-4 transition-colors","rel":"prev","children":[["$","span",null,{"className":"text-accent flex items-center gap-1.5 font-mono text-[12px]","children":[["$","$L24",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"h-3.5 w-3.5","aria-hidden":"true"}],"Previous"]}],["$","span",null,{"className":"text-ink group-hover:text-accent text-[15px] leading-snug font-bold","children":"A Prompt That Carves Prompts — Principles and Evidence of Meta-Prompting"}]]}],["$","span",null,{"aria-hidden":"true"}]]}]
+16:["$","div",null,{"className":"hidden lg:block","children":["$","$L25",null,{"headings":[{"id":"️-tldr","text":"✍️ TL;DR","depth":2},{"id":"this-week-at-a-glance","text":"This Week at a Glance","depth":2},{"id":"changes-by-package","text":"Changes by Package","depth":2},{"id":"nodejs-v26150--v24240--v22240","text":"Node.js v26.15.0 · v24.24.0 · v22.24.0","depth":3},{"id":"astro-751--750","text":"astro 7.5.1 · 7.5.0","depth":3},{"id":"clickhouse-v268637-lts","text":"ClickHouse v26.8.63.7-lts","depth":3},{"id":"zed-v1320","text":"Zed v1.32.0","depth":3},{"id":"pnpm-12290--12280","text":"pnpm 12.29.0 · 12.28.0","depth":3},{"id":"-major-electron-4570--44122--4392","text":"🔺 Major Electron 45.7.0 · 44.12.2 · 43.9.2","depth":3},{"id":"oxlint-1970","text":"Oxlint 1.97.0","depth":3},{"id":"nextjs-1651","text":"Next.js 16.5.1","depth":3},{"id":"nuxt-ui-4132","text":"Nuxt UI 4.13.2","depth":3},{"id":"deno-v299","text":"Deno v2.9.9","depth":3},{"id":"fastapi-01680--01670--01660","text":"FastAPI 0.168.0 · 0.167.0 · 0.166.0","depth":3},{"id":"grafana-1340--1333--1328--13112--13015--12417","text":"Grafana 13.4.0 · 13.3.3 · 13.2.8 · 13.1.12 · 13.0.15 · 12.4.17","depth":3},{"id":"grafana-tempo-v312--v306--v21011","text":"Grafana Tempo v3.1.2 · v3.0.6 · v2.10.11","depth":3},{"id":"homebrew-7021","text":"Homebrew 7.0.21","depth":3},{"id":"-major-omarchy-v461","text":"🔺 Major Omarchy v4.6.1","depth":3},{"id":"react-native-0890","text":"React Native 0.89.0","depth":3},{"id":"vite-842","text":"Vite 8.4.2","depth":3},{"id":"angular-2233","text":"Angular 22.3.3","depth":3},{"id":"eslint-10170","text":"ESLint 10.17.0","depth":3},{"id":"-major-hono-502--41326","text":"🔺 Major Hono 5.0.2 · 4.13.26","depth":3},{"id":"kubernetes-v1374--v1368--v13512","text":"Kubernetes v1.37.4 · v1.36.8 · v1.35.12","depth":3},{"id":"react-router-854","text":"React Router 8.5.4","depth":3},{"id":"rspack-237","text":"Rspack 2.3.7","depth":3},{"id":"spring-tools-550","text":"Spring Tools 5.5.0","depth":3},{"id":"argo-cd-v366--v3512--v3418","text":"Argo CD v3.6.6 · v3.5.12 · v3.4.18","depth":3},{"id":"biome-2611","text":"Biome 2.6.11","depth":3},{"id":"flutter-3503","text":"Flutter 3.50.3","depth":3},{"id":"go-go1275--go12612","text":"Go go1.27.5 · go1.26.12","depth":3},{"id":"gradle-994--8149","text":"Gradle 9.9.4 · 8.14.9","depth":3},{"id":"lima-v231","text":"Lima v2.3.1","depth":3},{"id":"ollama-v04022","text":"ollama v0.40.22","depth":3},{"id":"rolldown-150","text":"Rolldown 1.5.0","depth":3},{"id":"-major-storybook-1105","text":"🔺 Major Storybook 11.0.5","depth":3},{"id":"valkey-922--915--909--8113--8014--7217","text":"Valkey 9.2.2 · 9.1.5 · 9.0.9 · 8.1.13 · 8.0.14 · 7.2.17","depth":3},{"id":"vue-router-571--570","text":"Vue Router 5.7.1 · 5.7.0","depth":3},{"id":"wrapping-up","text":"Wrapping Up","depth":2}],"title":"Contents"}]}]
+17:["$","script","script-0",{"src":"/_next/static/chunks/43zhedf-8k_d8.js","async":true}]
+18:["$","$L26",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+22:true
+9:300
+27:null
+9:C
+21:0
+b:"$undefined"
+7:"$undefined"
+20:"$undefined"
+19:"$undefined"

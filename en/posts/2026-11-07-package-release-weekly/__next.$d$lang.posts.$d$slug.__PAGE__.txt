@@ -15,21 +15,20 @@ f:"/_next/static/chunks/43zhedf-8k_d8.js"
 8:X
 8:C
 9:X
-d:T622,{"@context":"https://schema.org","@type":"BlogPosting","headline":"Weekly Package Releases — 2026-11-07","description":"Next.js (16.4.5 and 15.5.29) shipped security-minded fixes such as stripping internal cookie headers from edge responses. Nuxt 4.6.4 added dev-server Host…","datePublished":"2026-11-07T00:00:00+09:00","dateModified":"2026-11-07T00:00:00+09:00","inLanguage":"en","url":"https://seungahhong.github.io/en/posts/2026-11-07-package-release-weekly/","mainEntityOfPage":{"@type":"WebPage","@id":"https://seungahhong.github.io/en/posts/2026-11-07-package-release-weekly/"},"image":"https://seungahhong.github.io/blog-assets/2026/11/assets/07/thumbnail.en.png","keywords":[],"articleSection":"Weekly Releases","wordCount":3325,"timeRequired":"PT17M","isPartOf":{"@id":"https://seungahhong.github.io/en/#blog"},"author":{"@type":"Person","@id":"https://seungahhong.github.io/#person","name":"SeungAh Hong","url":"https://seungah-portfolio.vercel.app","jobTitle":"Frontend Engineer","sameAs":["https://github.com/seungahhong","https://www.linkedin.com/in/seungahhong/","https://seungah-portfolio.vercel.app","https://material-debt-c1c.notion.site/39b2a3cc75bb80b1a4c0cacbf6af8cd1"]},"publisher":{"@type":"Person","@id":"https://seungahhong.github.io/#person","name":"SeungAh Hong","url":"https://seungah-portfolio.vercel.app","jobTitle":"Frontend Engineer","sameAs":["https://github.com/seungahhong","https://www.linkedin.com/in/seungahhong/","https://seungah-portfolio.vercel.app","https://material-debt-c1c.notion.site/39b2a3cc75bb80b1a4c0cacbf6af8cd1"]}}c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$d"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://seungahhong.github.io/en/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Posts\",\"item\":\"https://seungahhong.github.io/en/posts/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Weekly Package Releases — 2026-11-07\",\"item\":\"https://seungahhong.github.io/en/posts/2026-11-07-package-release-weekly/\"}]}"}}],["$","$L10",null,{}],["$","div",null,{"className":"max-w-deck mx-auto px-[18px] pb-10 md:px-[34px]","children":["$","div",null,{"className":"grid grid-cols-1 gap-12 lg:grid-cols-[minmax(0,1fr)_236px]","children":[["$","article",null,{"className":"max-w-article min-w-0","children":[["$","header",null,{"className":"border-line border-b pt-10 pb-7","children":[["$","nav",null,{"aria-label":"breadcrumb","className":"text-faint font-mono text-[12px]","children":["$","ol",null,{"className":"flex flex-wrap items-center gap-1.5","children":[["$","li",null,{"children":["$","$L11",null,{"href":"/en","className":"text-muted hover:text-accent","children":"Home"}]}],["$","li",null,{"aria-hidden":"true","children":"/"}],["$","li",null,{"children":["$","$L11",null,{"href":"/en/posts","className":"text-muted hover:text-accent","children":"Posts"}]}],["$","li",null,{"aria-hidden":"true","children":"/"}],["$","li",null,{"children":["$","span",null,{"className":"text-accent","children":"Weekly Releases"}]}],["$","li",null,{"aria-hidden":"true","children":"/"}],["$","li",null,{"aria-current":"page","className":"text-muted max-w-[40ch] truncate","children":"Weekly Package Releases — 2026-11-07"}]]}]}],"$L12","$L13",false,false]}],"$L14","$L15"]}],"$L16"]}]}]],["$L17"],"$L18"]}],"p":"$@19","v":null,"s":"$9"}}]]
+d:T622,{"@context":"https://schema.org","@type":"BlogPosting","headline":"Weekly Package Releases — 2026-11-07","description":"Next.js (16.4.5 and 15.5.29) shipped security-minded fixes such as stripping internal cookie headers from edge responses. Nuxt 4.6.4 added dev-server Host…","datePublished":"2026-11-07T00:00:00+09:00","dateModified":"2026-12-13T00:00:00+09:00","inLanguage":"en","url":"https://seungahhong.github.io/en/posts/2026-11-07-package-release-weekly/","mainEntityOfPage":{"@type":"WebPage","@id":"https://seungahhong.github.io/en/posts/2026-11-07-package-release-weekly/"},"image":"https://seungahhong.github.io/blog-assets/2026/11/assets/07/thumbnail.en.png","keywords":[],"articleSection":"Weekly Releases","wordCount":2473,"timeRequired":"PT13M","isPartOf":{"@id":"https://seungahhong.github.io/en/#blog"},"author":{"@type":"Person","@id":"https://seungahhong.github.io/#person","name":"SeungAh Hong","url":"https://seungah-portfolio.vercel.app","jobTitle":"Frontend Engineer","sameAs":["https://github.com/seungahhong","https://www.linkedin.com/in/seungahhong/","https://seungah-portfolio.vercel.app","https://material-debt-c1c.notion.site/39b2a3cc75bb80b1a4c0cacbf6af8cd1"]},"publisher":{"@type":"Person","@id":"https://seungahhong.github.io/#person","name":"SeungAh Hong","url":"https://seungah-portfolio.vercel.app","jobTitle":"Frontend Engineer","sameAs":["https://github.com/seungahhong","https://www.linkedin.com/in/seungahhong/","https://seungah-portfolio.vercel.app","https://material-debt-c1c.notion.site/39b2a3cc75bb80b1a4c0cacbf6af8cd1"]}}c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$d"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://seungahhong.github.io/en/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Posts\",\"item\":\"https://seungahhong.github.io/en/posts/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Weekly Package Releases — 2026-11-07\",\"item\":\"https://seungahhong.github.io/en/posts/2026-11-07-package-release-weekly/\"}]}"}}],["$","$L10",null,{}],["$","div",null,{"className":"max-w-deck mx-auto px-[18px] pb-10 md:px-[34px]","children":["$","div",null,{"className":"grid grid-cols-1 gap-12 lg:grid-cols-[minmax(0,1fr)_236px]","children":[["$","article",null,{"className":"max-w-article min-w-0","children":[["$","header",null,{"className":"border-line border-b pt-10 pb-7","children":[["$","nav",null,{"aria-label":"breadcrumb","className":"text-faint font-mono text-[12px]","children":["$","ol",null,{"className":"flex flex-wrap items-center gap-1.5","children":[["$","li",null,{"children":["$","$L11",null,{"href":"/en","className":"text-muted hover:text-accent","children":"Home"}]}],["$","li",null,{"aria-hidden":"true","children":"/"}],["$","li",null,{"children":["$","$L11",null,{"href":"/en/posts","className":"text-muted hover:text-accent","children":"Posts"}]}],["$","li",null,{"aria-hidden":"true","children":"/"}],["$","li",null,{"children":["$","span",null,{"className":"text-accent","children":"Weekly Releases"}]}],["$","li",null,{"aria-hidden":"true","children":"/"}],["$","li",null,{"aria-current":"page","className":"text-muted max-w-[40ch] truncate","children":"Weekly Package Releases — 2026-11-07"}]]}]}],"$L12","$L13",false,false]}],"$L14","$L15"]}],"$L16"]}]}]],["$L17"],"$L18"]}],"p":"$@19","v":null,"s":"$9"}}]]
 a:[["children",{"s":{"n":"slug","t":"d","k":"2026-11-07-package-release-weekly","s":[]},"h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
 2:[["children",{"s":"posts","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
 1:[["children",{"s":{"n":"lang","t":"d","k":"en","s":["about","blog"]},"h":32,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Weekly Package Releases — 2026-11-07 · SeungAh Hong · Tech Blog"}],["$","meta","1",{"name":"description","content":"Next.js (16.4.5 and 15.5.29) shipped security-minded fixes such as stripping internal cookie headers from edge responses. Nuxt 4.6.4 added dev-server Host…"}],["$","link","2",{"rel":"author","href":"https://seungah-portfolio.vercel.app"}],["$","meta","3",{"name":"author","content":"SeungAh Hong"}],["$","meta","4",{"name":"creator","content":"홍승아"}],["$","meta","5",{"name":"publisher","content":"홍승아"}],["$","meta","6",{"name":"googlebot","content":"max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","link","7",{"rel":"canonical","href":"https://seungahhong.github.io/en/posts/2026-11-07-package-release-weekly/"}],["$","link","8",{"rel":"alternate","hrefLang":"ko","href":"https://seungahhong.github.io/ko/posts/2026-11-07-package-release-weekly/"}],["$","link","9",{"rel":"alternate","hrefLang":"en","href":"https://seungahhong.github.io/en/posts/2026-11-07-package-release-weekly/"}],["$","link","10",{"rel":"alternate","hrefLang":"x-default","href":"https://seungahhong.github.io/ko/posts/2026-11-07-package-release-weekly/"}],["$","link","11",{"rel":"alternate","type":"application/rss+xml","href":"https://seungahhong.github.io/en/rss.xml"}],["$","meta","12",{"name":"google-site-verification","content":"DafIPWtLpIjdEIuERhMFfutDl2IoaF8b6CQTBYF6qsQ"}],["$","meta","13",{"name":"naver-site-verification","content":"ab246841529a97bcf76ac7ed42d5a5c457a381bc"}],["$","meta","14",{"property":"og:title","content":"Weekly Package Releases — 2026-11-07"}],["$","meta","15",{"property":"og:description","content":"Next.js (16.4.5 and 15.5.29) shipped security-minded fixes such as stripping internal cookie headers from edge responses. Nuxt 4.6.4 added dev-server Host…"}],["$","meta","16",{"property":"og:url","content":"https://seungahhong.github.io/en/posts/2026-11-07-package-release-weekly/"}],["$","meta","17",{"property":"og:site_name","content":"SeungAh Hong · Tech Blog"}],["$","meta","18",{"property":"og:locale","content":"en_US"}],["$","meta","19",{"property":"og:image","content":"https://seungahhong.github.io/blog-assets/2026/11/assets/07/thumbnail.en.png"}],["$","meta","20",{"property":"og:image:alt","content":"Weekly Package Releases — 2026-11-07"}],["$","meta","21",{"property":"og:locale:alternate","content":"ko_KR"}],["$","meta","22",{"property":"og:type","content":"article"}],["$","meta","23",{"property":"article:published_time","content":"2026-11-07T00:00:00+09:00"}],["$","meta","24",{"property":"article:modified_time","content":"2026-11-07T00:00:00+09:00"}],["$","meta","25",{"property":"article:author","content":"https://seungah-portfolio.vercel.app"}],["$","meta","26",{"property":"article:section","content":"Weekly Releases"}],["$","meta","27",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","28",{"name":"twitter:title","content":"Weekly Package Releases — 2026-11-07"}],["$","meta","29",{"name":"twitter:description","content":"Next.js (16.4.5 and 15.5.29) shipped security-minded fixes such as stripping internal cookie headers from edge responses. Nuxt 4.6.4 added dev-server Host…"}],["$","meta","30",{"name":"twitter:image","content":"https://seungahhong.github.io/blog-assets/2026/11/assets/07/thumbnail.en.png"}],["$","link","31",{"rel":"icon","href":"/favicon.svg","type":"image/svg+xml"}],["$","$L1f","32",{}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$9"}},"a":"$@21","u":"$@22","b":"eOCd3ExDQn8s1Tv2qS7Z4"}
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Weekly Package Releases — 2026-11-07 · SeungAh Hong · Tech Blog"}],["$","meta","1",{"name":"description","content":"Next.js (16.4.5 and 15.5.29) shipped security-minded fixes such as stripping internal cookie headers from edge responses. Nuxt 4.6.4 added dev-server Host…"}],["$","link","2",{"rel":"author","href":"https://seungah-portfolio.vercel.app"}],["$","meta","3",{"name":"author","content":"SeungAh Hong"}],["$","meta","4",{"name":"creator","content":"홍승아"}],["$","meta","5",{"name":"publisher","content":"홍승아"}],["$","meta","6",{"name":"googlebot","content":"max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","link","7",{"rel":"canonical","href":"https://seungahhong.github.io/en/posts/2026-11-07-package-release-weekly/"}],["$","link","8",{"rel":"alternate","hrefLang":"ko","href":"https://seungahhong.github.io/ko/posts/2026-11-07-package-release-weekly/"}],["$","link","9",{"rel":"alternate","hrefLang":"en","href":"https://seungahhong.github.io/en/posts/2026-11-07-package-release-weekly/"}],["$","link","10",{"rel":"alternate","hrefLang":"x-default","href":"https://seungahhong.github.io/ko/posts/2026-11-07-package-release-weekly/"}],["$","link","11",{"rel":"alternate","type":"application/rss+xml","href":"https://seungahhong.github.io/en/rss.xml"}],["$","meta","12",{"name":"google-site-verification","content":"DafIPWtLpIjdEIuERhMFfutDl2IoaF8b6CQTBYF6qsQ"}],["$","meta","13",{"name":"naver-site-verification","content":"ab246841529a97bcf76ac7ed42d5a5c457a381bc"}],["$","meta","14",{"property":"og:title","content":"Weekly Package Releases — 2026-11-07"}],["$","meta","15",{"property":"og:description","content":"Next.js (16.4.5 and 15.5.29) shipped security-minded fixes such as stripping internal cookie headers from edge responses. Nuxt 4.6.4 added dev-server Host…"}],["$","meta","16",{"property":"og:url","content":"https://seungahhong.github.io/en/posts/2026-11-07-package-release-weekly/"}],["$","meta","17",{"property":"og:site_name","content":"SeungAh Hong · Tech Blog"}],["$","meta","18",{"property":"og:locale","content":"en_US"}],["$","meta","19",{"property":"og:image","content":"https://seungahhong.github.io/blog-assets/2026/11/assets/07/thumbnail.en.png"}],["$","meta","20",{"property":"og:image:alt","content":"Weekly Package Releases — 2026-11-07"}],["$","meta","21",{"property":"og:locale:alternate","content":"ko_KR"}],["$","meta","22",{"property":"og:type","content":"article"}],["$","meta","23",{"property":"article:published_time","content":"2026-11-07T00:00:00+09:00"}],["$","meta","24",{"property":"article:modified_time","content":"2026-12-13T00:00:00+09:00"}],["$","meta","25",{"property":"article:author","content":"https://seungah-portfolio.vercel.app"}],["$","meta","26",{"property":"article:section","content":"Weekly Releases"}],["$","meta","27",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","28",{"name":"twitter:title","content":"Weekly Package Releases — 2026-11-07"}],["$","meta","29",{"name":"twitter:description","content":"Next.js (16.4.5 and 15.5.29) shipped security-minded fixes such as stripping internal cookie headers from edge responses. Nuxt 4.6.4 added dev-server Host…"}],["$","meta","30",{"name":"twitter:image","content":"https://seungahhong.github.io/blog-assets/2026/11/assets/07/thumbnail.en.png"}],["$","link","31",{"rel":"icon","href":"/favicon.svg","type":"image/svg+xml"}],["$","$L1f","32",{}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$9"}},"a":"$@21","u":"$@22","b":"PBFsbTrKLiw8koDELVrF0"}
 24:I[25682,["$4","$e","$f"],"default"]
 25:I[27722,["$4","$e","$f"],"default"]
 26:I[21876,["$4"],"OutletBoundary"]
 12:["$","h1",null,{"className":"text-ink my-4 text-[clamp(24px,3vw,34px)] leading-[1.22] font-extrabold tracking-tight","children":"Weekly Package Releases — 2026-11-07"}]
-13:["$","div",null,{"className":"flex flex-wrap items-center gap-2.5","children":[["$","span",null,{"className":"grid h-[26px] w-[26px] place-items-center rounded-full text-[11px] font-bold text-white","style":{"background":"linear-gradient(135deg, var(--signal), var(--accent))"},"aria-hidden":"true","children":"S"}],["$","span",null,{"className":"text-ink text-[13.5px] font-semibold","children":"SeungAh Hong"}],["$","span",null,{"className":"text-line","aria-hidden":"true","children":"·"}],["$","time",null,{"dateTime":"2026-11-07","className":"meta-mono","children":"11/07/2026"}],["$","span",null,{"className":"text-line","aria-hidden":"true","children":"·"}],["$","span",null,{"className":"meta-mono","children":[17,"min read"]}]]}]
-23:T7593,<h3 id="️-one-line-summary">✍️ One-line summary<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#️-one-line-summary"><span class="icon icon-link"></span></a></h3>
+13:["$","div",null,{"className":"flex flex-wrap items-center gap-2.5","children":[["$","span",null,{"className":"grid h-[26px] w-[26px] place-items-center rounded-full text-[11px] font-bold text-white","style":{"background":"linear-gradient(135deg, var(--signal), var(--accent))"},"aria-hidden":"true","children":"S"}],["$","span",null,{"className":"text-ink text-[13.5px] font-semibold","children":"SeungAh Hong"}],["$","span",null,{"className":"text-line","aria-hidden":"true","children":"·"}],["$","time",null,{"dateTime":"2026-11-07","className":"meta-mono","children":"11/07/2026"}],["$","span",null,{"className":"text-line","aria-hidden":"true","children":"·"}],["$","span",null,{"className":"meta-mono","children":[13,"min read"]}]]}]
+23:T657d,<h3 id="️-one-line-summary">✍️ One-line summary<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#️-one-line-summary"><span class="icon icon-link"></span></a></h3>
 <p>Next.js (16.4.5 and 15.5.29) shipped security-minded fixes such as stripping internal cookie headers from edge responses. Nuxt 4.6.4 added dev-server Host header validation and narrowed when <code>x-forwarded-proto</code> is trusted, and Hono 4.13.16 tightened JWT signature checks and fixed router and <code>mount</code> path handling. Rolldown 1.3.0 carries a breaking change (a change that requires fixing existing code): the CLI now rejects <code>--input</code> combined with positional entries. Omarchy reached 4.5.0 (🔺 major line).</p>
 <h3 id="this-week-at-a-glance">This week at a glance<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#this-week-at-a-glance"><span class="icon icon-link"></span></a></h3>
-<p>The period is 2026-10-31 to 2026-11-07 (KST). Of the 87 tracked packages, 28 had changes we could verify. Packages left out because their changes could not be read are listed in the closing section.</p>
-<p>GitHub release pages were not readable this week. For packages with a CHANGELOG file we read that file; for the rest we read the change history (commit titles) up to the new tag. For those, the release-notice column says <code>None</code>.</p>
+<p>The period is 2026-10-31 to 2026-11-07 (KST). We confirmed changes in 28 of the 87 tracked packages.</p>
 
 
 
@@ -213,150 +212,344 @@ a:[["children",{"s":{"n":"slug","t":"d","k":"2026-11-07-package-release-weekly",
 <h3 id="changes-by-package">Changes by package<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#changes-by-package"><span class="icon icon-link"></span></a></h3>
 <h4 id="astro-747">astro 7.4.7<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#astro-747"><span class="icon icon-link"></span></a></h4>
 <p>A JavaScript web framework.</p>
-<p><strong>What changed</strong> — Three patch releases landed. 7.4.7 fixed the image endpoint treating directories whose names differ only by letter case as being inside the build folder. 7.4.6 fixed <code>astro check</code> exiting with code 0 despite errors, the <code>glob()</code> loader's file handling, an unnecessary page reload on first load, and i18n fallback for on-demand rendered pages. 7.4.5 covered background commands such as <code>astro dev status</code>, handling of <code>import.meta.env</code> values, and requests with invalid percent-encoded paths.</p>
-<p><strong>What to check when upgrading</strong> — If you run <code>astro check</code> in CI, errors that used to pass may now fail, so run it once. Otherwise it is safe to upgrade as is.</p>
+<ul>
+<li><strong>7.4.7</strong> — fixes the image endpoint treating directories whose names differ only by letter case as being inside the build folder</li>
+<li><strong>7.4.6</strong>
+<ul>
+<li>Fixed <code>astro check</code> exiting with code 0 despite errors — in CI, errors that used to pass may now fail</li>
+<li>Fixed the <code>glob()</code> loader's file handling</li>
+<li>Fixed an unnecessary page reload on first load</li>
+<li>Fixed i18n fallback for on-demand rendered pages</li>
+</ul>
+</li>
+<li><strong>7.4.5</strong> — changes to the following
+<ul>
+<li>Background commands such as <code>astro dev status</code></li>
+<li>Handling of <code>import.meta.env</code> values</li>
+<li>Requests with invalid percent-encoded paths</li>
+</ul>
+</li>
+</ul>
 <p>Release notice: <a href="https://github.com/withastro/astro/blob/main/packages/astro/CHANGELOG.md">CHANGELOG</a></p>
 <h4 id="pnpm-v12180--v112811">pnpm v12.18.0 · v11.28.11<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#pnpm-v12180--v112811"><span class="icon icon-link"></span></a></h4>
 <p>A Node.js package manager.</p>
-<p><strong>What changed</strong> — According to the change history, 12.18.0 centers on publishing and installing packages with per-platform variants. Variants uploaded from several machines can be published as one version, and a version made only of variants can be installed. <code>supportedArchitectures</code> is read as platform tags, and <code>pack --json</code> prints each archive's integrity value and size. A warning for undeclared required peer providers was added, and bugs in resolving relative <code>file:</code> peer paths, root overrides and catalog paths were fixed.</p>
-<p><strong>What to check when upgrading</strong> — This summary comes from the change history only, so we could not confirm whether there are breaking changes. The 11.x line is a patch bump to 11.28.11; if you are moving to 12, check the official migration guide separately.</p>
+<ul>
+<li><strong>v12.18.0</strong> — publishes and installs packages with per-platform variants (variants uploaded from several machines can be published as one version, and a version made only of variants can be installed)</li>
+<li><code>supportedArchitectures</code> is read as platform tags</li>
+<li><code>pack --json</code> prints each archive's integrity value and size</li>
+<li>Warning added for undeclared required peer providers</li>
+<li>Fixed bugs in resolving relative <code>file:</code> peer paths, root overrides and catalog paths</li>
+</ul>
 <p>Release notice: None</p>
 <h4 id="electron-v4523--v44102--v4387">Electron v45.2.3 · v44.10.2 · v43.8.7<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#electron-v4523--v44102--v4387"><span class="icon icon-link"></span></a></h4>
 <p>A platform for building desktop apps with web technologies.</p>
-<p><strong>What changed</strong> — The 45.x line moved from 2.0 through 2.3, and the latest 45.2.3 pulled in 120 changes from angle, chromium, dawn, ffmpeg, pdfium, skia and v8. One fix that affects app code: <code>removeInsertedCSS()</code> was also removing user-origin stylesheets. The 44.x and 43.x lines got the same kind of Chromium patches. In the docs, the Experimental label was dropped from the deprecated BrowserView APIs.</p>
-<p><strong>What to check when upgrading</strong> — Because many Chromium patches are included, check rendering and PDF viewing after upgrading. We did not read any API change notice.</p>
+<ul>
+<li><strong>v45.2.3</strong> — pulls in 120 changes from angle, chromium, dawn, ffmpeg, pdfium, skia and v8</li>
+<li>Fixed <code>removeInsertedCSS()</code> also removing user-origin stylesheets</li>
+<li><strong>44.x · 43.x</strong> — the same kind of Chromium patches</li>
+<li>Experimental label dropped from the deprecated BrowserView APIs in the docs</li>
+</ul>
 <p>Release notice: None</p>
 <h4 id="oxfmt-v0760--v0770">Oxfmt v0.76.0 · v0.77.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#oxfmt-v0760--v0770"><span class="icon icon-link"></span></a></h4>
 <p>A JS/TS formatter.</p>
-<p><strong>What changed</strong> — The 0.77.0 history includes an entry marked <code>!</code> (breaking) that routes <code>parser:vue</code> files through the new HTML-family formatter, plus formatting of Vue template expressions and handlers as JS. It also preserves <code>doctype</code> case in embedded content and fixes Vite+ config root resolution.</p>
-<p><strong>What to check when upgrading</strong> — If you format Vue files, check whether the diff changes after upgrading. As a 0.x version, even minor bumps may change output.</p>
+<ul>
+<li><strong>v0.77.0</strong>
+<ul>
+<li><code>parser:vue</code> files are routed through the new HTML-family formatter, in an entry marked <code>!</code> (breaking) — Vue files may show a diff after upgrading</li>
+<li>Vue template expressions and handlers are formatted as JS</li>
+<li><code>doctype</code> case is preserved in embedded content</li>
+<li>Fixed Vite+ config root resolution</li>
+</ul>
+</li>
+</ul>
 <p>Release notice: None</p>
 <h4 id="oxlint-v1910--v1920">Oxlint v1.91.0 · v1.92.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#oxlint-v1910--v1920"><span class="icon icon-link"></span></a></h4>
 <p>A JS/TS linter.</p>
-<p><strong>What changed</strong> — 1.91.0 added <code>allow</code> and <code>allowPattern</code> options to <code>react/capitalized-calls</code>, and 1.92.0 added an <code>ignoreDeclarationMerge</code> option to <code>eslint/no-redeclare</code>. Both are options that add exceptions to existing rules.</p>
-<p><strong>What to check when upgrading</strong> — Safe to upgrade as is.</p>
+<ul>
+<li><strong>v1.91.0</strong> — adds <code>allow</code> and <code>allowPattern</code> options to <code>react/capitalized-calls</code>, for exceptions to the rule</li>
+<li><strong>v1.92.0</strong> — adds an <code>ignoreDeclarationMerge</code> option to <code>eslint/no-redeclare</code>, for exceptions to the rule</li>
+</ul>
 <p>Release notice: <a href="https://github.com/oxc-project/oxc/blob/main/npm/oxlint/CHANGELOG.md">CHANGELOG</a></p>
 <h4 id="nextjs-v1645--v1644--v15529">Next.js v16.4.5 · v16.4.4 · v15.5.29<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#nextjs-v1645--v1644--v15529"><span class="icon icon-link"></span></a></h4>
 <p>A server-rendering React framework.</p>
-<p><strong>What changed</strong> — 16.4.5 strips internal middleware cookie headers from edge responses and fixes stale compressed framing on forwarded fetch responses. It also fixes shared-shell poisoning from request-supplied placeholder params, the cache key when <code>'use cache'</code> is used with binary arguments, and cache reuse across different root params. <code>next/image</code> no longer misdetects AVIF/HEIC. 16.4.4 switched from <code>jsonwebtoken</code> to <code>fast-jwt</code>. 15.5.29 carries the cookie header, fetch framing and image detection fixes.</p>
-<p><strong>What to check when upgrading</strong> — Apps that use caching or middleware should upgrade soon. We read only the change history, so we could not confirm CVE numbers.</p>
+<ul>
+<li><strong>v16.4.5</strong>
+<ul>
+<li>Strips internal middleware cookie headers from edge responses</li>
+<li>Fixes stale compressed framing on forwarded fetch responses</li>
+<li>Fixes shared-shell poisoning from request-supplied placeholder params</li>
+<li>Fixes the cache key when <code>'use cache'</code> is used with binary arguments</li>
+<li>Fixes cache reuse across different root params</li>
+<li><code>next/image</code> no longer misdetects AVIF/HEIC</li>
+</ul>
+</li>
+<li><strong>v16.4.4</strong> — switches from <code>jsonwebtoken</code> to <code>fast-jwt</code></li>
+<li><strong>v15.5.29</strong> — carries the cookie header, fetch framing and image detection fixes</li>
+</ul>
 <p>Release notice: None</p>
 <h4 id="nx-2405-3-patches">Nx 24.0.5 (3 patches)<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#nx-2405-3-patches"><span class="icon icon-link"></span></a></h4>
 <p>A monorepo build system.</p>
-<p><strong>What changed</strong> — 24.0.3 through 24.0.5 contain many hardening-style fixes. The graph server now answers only local same-origin requests, Nx Cloud credentials and task arguments are kept out of analytics and URLs, and git handling in <code>nx import</code> and git/commit-derived input in <code>nx release</code> were hardened. Cache restores stay inside task outputs, a run now fails when a continuous task exits non-zero, and <code>nx migrate</code> validates the metadata it fetches.</p>
-<p><strong>What to check when upgrading</strong> — Abnormal exits of continuous tasks (for example, a running server) now fail the run, so check your CI.</p>
+<ul>
+<li>The graph server answers only local same-origin requests</li>
+<li>Nx Cloud credentials and task arguments are kept out of analytics and URLs</li>
+<li>Hardened git handling in <code>nx import</code></li>
+<li>Hardened git/commit-derived input in <code>nx release</code></li>
+<li>Cache restores stay inside task outputs</li>
+<li>A run fails when a continuous task (for example, a running server) exits non-zero</li>
+<li><code>nx migrate</code> validates the metadata it fetches</li>
+</ul>
 <p>Release notice: None</p>
 <h4 id="homebrew-7012">Homebrew 7.0.12<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#homebrew-7012"><span class="icon icon-link"></span></a></h4>
 <p>A macOS package manager.</p>
-<p><strong>What changed</strong> — <code>brew info</code> now shows missing libraries even without dependencies and checks the latest runtime dependencies first. Rate-limited attestation lookups are not retried, and unchanged generated files are no longer reported as errors.</p>
-<p><strong>What to check when upgrading</strong> — Safe to upgrade as is.</p>
+<ul>
+<li><code>brew info</code> shows missing libraries even without dependencies</li>
+<li><code>brew info</code> checks the latest runtime dependencies first</li>
+<li>Rate-limited attestation lookups are not retried</li>
+<li>Unchanged generated files are no longer reported as errors</li>
+</ul>
 <p>Release notice: None</p>
 <h4 id="-major-omarchy-v450">🔺 Major Omarchy v4.5.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#-major-omarchy-v450"><span class="icon icon-link"></span></a></h4>
 <p>An Arch Linux setup that layers a Hyprland configuration on top. It is marked because its major number is higher than this report's baseline (v3.8.0).</p>
-<p><strong>What changed</strong> — Notion was added to the install menu, and agent and fingerprint setup prompts now appear once the machine is online rather than after the first update. Empty-result and long-message display in the clipboard panel and emoji picker was fixed, as was a problem where a Hyprland replaced by an update would not reload the new config. Support for the 2017 iMac 5K was added.</p>
-<p><strong>What to check when upgrading</strong> — Migrations run during the update, so back up your settings first.</p>
+<ul>
+<li>Notion added to the install menu</li>
+<li>Agent and fingerprint setup prompts appear once the machine is online rather than after the first update</li>
+<li>Fixed empty-result and long-message display in the clipboard panel and emoji picker</li>
+<li>Fixed a Hyprland replaced by an update not reloading the new config</li>
+<li>Support for the 2017 iMac 5K added</li>
+<li>Migrations run during the update</li>
+</ul>
 <p>Release notice: None</p>
 <h4 id="vite-v836">Vite v8.3.6<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#vite-v836"><span class="icon icon-link"></span></a></h4>
 <p>A frontend build tool.</p>
-<p><strong>What changed</strong> — Fixed handling when plugin container close calls overlap, CSS dependency collection for dynamic imports with queries, and the stability of chunk import map hashes. In the experimental bundled-dev mode it now allows named imports from Node built-ins and reloads when an entry cannot be re-run.</p>
-<p><strong>What to check when upgrading</strong> — Safe to upgrade as is.</p>
+<ul>
+<li>Fixed handling when plugin container close calls overlap</li>
+<li>Fixed CSS dependency collection for dynamic imports with queries</li>
+<li>Fixed the stability of chunk import map hashes</li>
+<li><strong>Experimental bundled-dev mode</strong>
+<ul>
+<li>Allows named imports from Node built-ins</li>
+<li>Reloads when an entry cannot be re-run</li>
+</ul>
+</li>
+</ul>
 <p>Release notice: <a href="https://github.com/vitejs/vite/blob/main/packages/vite/CHANGELOG.md">CHANGELOG</a></p>
 <h4 id="angular-2225--21226--20335">Angular 22.2.5 · 21.2.26 · 20.3.35<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#angular-2225--21226--20335"><span class="icon icon-link"></span></a></h4>
 <p>A JavaScript framework.</p>
-<p><strong>What changed</strong> — 22.2.5 adds a <code>debugName</code> option to <code>rxResource</code>, removes the attribute when an img/video <code>src</code> is null, and escapes comment markers. In forms, compat fields now reflect required validators and <code>FormValueControl</code> supports <code>updateOn</code> blur and submit. The router reads <code>focusReset</code> from navigation extras. 21.x and 20.x have one fix: compile only the template contents of a downgraded component.</p>
-<p><strong>What to check when upgrading</strong> — Safe to upgrade as is.</p>
+<ul>
+<li><strong>22.2.5</strong>
+<ul>
+<li>Adds a <code>debugName</code> option to <code>rxResource</code></li>
+<li>Removes the attribute when an img/video <code>src</code> is null</li>
+<li>Escapes comment markers</li>
+<li>Forms: compat fields reflect required validators</li>
+<li>Forms: <code>FormValueControl</code> supports <code>updateOn</code> blur and submit</li>
+<li>Router: reads <code>focusReset</code> from navigation extras</li>
+</ul>
+</li>
+<li><strong>21.x · 20.x</strong> — one fix: compile only the template contents of a downgraded component</li>
+</ul>
 <p>Release notice: <a href="https://github.com/angular/angular/blob/main/CHANGELOG.md">CHANGELOG</a></p>
 <h4 id="hono-v41316-2-patches">Hono v4.13.16 (2 patches)<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#hono-v41316-2-patches"><span class="icon icon-link"></span></a></h4>
 <p>A web framework for edge environments.</p>
-<p><strong>What changed</strong> — JWT now rejects a signature segment outside the base64url alphabet and a header containing <code>crit</code>. Several entries appear to be fixes merged from private security advisories; they change how <code>mount</code> builds the forwarded path, how RegExpRouter handles line terminators and wildcard middleware coverage, and how the CSS helper escapes closing tags.</p>
-<p><strong>What to check when upgrading</strong> — We did not read the advisory numbers. If you use the JWT middleware, <code>mount</code> or wildcard routes, upgrading soon is advisable.</p>
+<ul>
+<li>JWT rejects a signature segment outside the base64url alphabet and a header containing <code>crit</code></li>
+<li><strong>Fixes that appear to be merged from private security advisories</strong>
+<ul>
+<li>Changes how <code>mount</code> builds the forwarded path</li>
+<li>Changes how RegExpRouter handles line terminators</li>
+<li>Changes RegExpRouter's wildcard middleware coverage</li>
+<li>Changes how the CSS helper escapes closing tags</li>
+</ul>
+</li>
+</ul>
 <p>Release notice: None</p>
 <h4 id="istio-1314--1308">Istio 1.31.4 · 1.30.8<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#istio-1314--1308"><span class="icon icon-link"></span></a></h4>
 <p>A service mesh.</p>
-<p><strong>What changed</strong> — 1.31.4 fixed istiod crashing on malformed debug resource names and on nil to/from entries in an ambient authorization policy. It makes authority and Host header matching in authorization policies case-insensitive, binds the xDS proxy cluster ID to the authenticated cluster, and fixes source IP matching on HBONE internal listeners. 1.30.8 appears to be a backport release in the same family, but we did not confirm it item by item.</p>
-<p><strong>What to check when upgrading</strong> — Host matching in authorization policies is now case-insensitive, so confirm it matches your policy intent.</p>
+<ul>
+<li><strong>1.31.4</strong>
+<ul>
+<li>Fixed istiod crashing on malformed debug resource names</li>
+<li>Fixed istiod crashing on nil to/from entries in an ambient authorization policy</li>
+<li>Authority and Host header matching in authorization policies is now case-insensitive</li>
+<li>The xDS proxy cluster ID is bound to the authenticated cluster</li>
+<li>Fixed source IP matching on HBONE internal listeners</li>
+</ul>
+</li>
+</ul>
 <p>Release notice: None</p>
 <h4 id="nuxt-v464">Nuxt v4.6.4<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#nuxt-v464"><span class="icon icon-link"></span></a></h4>
 <p>A server-rendering Vue.js framework.</p>
-<p><strong>What changed</strong> — The dev server now rejects unexpected Host headers and a <code>devServer.allowedHosts</code> setting was added. <code>x-forwarded-proto</code> is trusted only when opted in, and details of untrusted thrown errors are no longer exposed. Wildcard tails in case-insensitive route rules, paths with encoded slashes and the island hash encoding were fixed.</p>
-<p><strong>What to check when upgrading</strong> — If you open the dev server through another domain or a tunnel, you may need to set <code>devServer.allowedHosts</code>.</p>
+<ul>
+<li>The dev server rejects unexpected Host headers</li>
+<li><code>devServer.allowedHosts</code> setting added — you may need to set it if you open the dev server through another domain or a tunnel</li>
+<li><code>x-forwarded-proto</code> is trusted only when opted in</li>
+<li>Details of untrusted thrown errors are no longer exposed</li>
+<li>Fixed wildcard tails in case-insensitive route rules</li>
+<li>Fixed paths with encoded slashes</li>
+<li>Fixed the island hash encoding</li>
+</ul>
 <p>Release notice: None</p>
 <h4 id="rspack-v231">Rspack v2.3.1<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#rspack-v231"><span class="icon icon-link"></span></a></h4>
 <p>A Rust-based web bundler.</p>
-<p><strong>What changed</strong> — Fixed the Module Federation runtime's async startup handlers, HMR chunk version validation, inclusion of shared initial chunks in the CSS runtime, and source maps now preserve missing source contents as <code>null</code>. <code>split-chunks</code> keeps type and layer filters on the native path, improving performance.</p>
-<p><strong>What to check when upgrading</strong> — Safe to upgrade as is.</p>
+<ul>
+<li>Fixed the Module Federation runtime's async startup handlers</li>
+<li>Fixed HMR chunk version validation</li>
+<li>Fixed inclusion of shared initial chunks in the CSS runtime</li>
+<li>Source maps now preserve missing source contents as <code>null</code></li>
+<li><code>split-chunks</code> keeps type and layer filters on the native path, improving performance</li>
+</ul>
 <p>Release notice: None</p>
 <h4 id="visual-studio-code-11450--11451--11452">Visual Studio Code 1.145.0 · 1.145.1 · 1.145.2<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#visual-studio-code-11450--11451--11452"><span class="icon icon-link"></span></a></h4>
 <p>A code editor.</p>
-<p><strong>What changed</strong> — The 1.145.2 history concentrates on the agent host (file approval scopes, engine snapshots, signed-out Agents window startup), chat performance, and a search bug that split surrogate pairs. We did not read the 1.145.0 feature list.</p>
-<p><strong>What to check when upgrading</strong> — With auto-update there is nothing to do.</p>
+<ul>
+<li><strong>1.145.2</strong> — changes to the following
+<ul>
+<li>Agent host (file approval scopes, engine snapshots, signed-out Agents window startup)</li>
+<li>Chat performance</li>
+<li>A search bug that split surrogate pairs</li>
+</ul>
+</li>
+</ul>
 <p>Release notice: None</p>
 <h4 id="vitest-v510">Vitest v5.1.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#vitest-v510"><span class="icon icon-link"></span></a></h4>
 <p>A Vite-based unit test framework.</p>
-<p><strong>What changed</strong> — You can now interactively review and update failed snapshots. Experimental additions are a <code>message</code> option for <code>vi.waitFor</code> and <code>vi.waitUntil</code> and a trace timeline for Node tests. <code>rootDir</code> is preserved in project paths, and browser mode fails the run when a tester cannot connect.</p>
-<p><strong>What to check when upgrading</strong> — Browser mode now fails on connection errors it used to skip silently, so check your CI.</p>
+<ul>
+<li>Failed snapshots can be reviewed and updated interactively</li>
+<li><strong>Experimental</strong>
+<ul>
+<li><code>message</code> option for <code>vi.waitFor</code> and <code>vi.waitUntil</code></li>
+<li>Trace timeline for Node tests</li>
+</ul>
+</li>
+<li><code>rootDir</code> is preserved in project paths</li>
+<li>Browser mode fails the run when a tester cannot connect — connection errors it used to skip silently</li>
+</ul>
 <p>Release notice: None</p>
 <h4 id="argo-cd-v360--v361--v357--v3413--v3319">Argo CD v3.6.0 · v3.6.1 · v3.5.7 · v3.4.13 · v3.3.19<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#argo-cd-v360--v361--v357--v3413--v3319"><span class="icon icon-link"></span></a></h4>
 <p>A Kubernetes deployment tool.</p>
-<p><strong>What changed</strong> — 3.6.1 fixed the controller panicking when the server-side diff applier fails, an empty action list for Rollouts without status, and the UI ignoring <code>--rootpath/--basehref</code>. The summary panel now shows a CronJob's last scheduled and successful times. 3.5.7, 3.4.13 and 3.3.19 are older-line patches released the same day; we did not read their contents.</p>
-<p><strong>What to check when upgrading</strong> — We did not read the 3.6.0 migration notes, so if you are coming from 3.5, check the official upgrade documentation.</p>
+<ul>
+<li><strong>v3.6.1</strong>
+<ul>
+<li>Fixed the controller panicking when the server-side diff applier fails</li>
+<li>Fixed an empty action list for Rollouts without status</li>
+<li>Fixed the UI ignoring <code>--rootpath/--basehref</code></li>
+</ul>
+</li>
+<li>The summary panel shows a CronJob's last scheduled and successful times</li>
+</ul>
 <p>Release notice: None</p>
 <h4 id="bazel-932">Bazel 9.3.2<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#bazel-932"><span class="icon icon-link"></span></a></h4>
 <p>A build tool.</p>
-<p><strong>What changed</strong> — Fixed linux-sandbox actions being killed prematurely, removed the remote endpoint and instance flags from the action execution salt, and restored server JAR recompression in the Java rules.</p>
-<p><strong>What to check when upgrading</strong> — The execution salt changed, so the cache may be repopulated once on the first build.</p>
+<ul>
+<li>Fixed linux-sandbox actions being killed prematurely</li>
+<li>Removed the remote endpoint and instance flags from the action execution salt — the cache may be repopulated once on the first build</li>
+<li>Restored server JAR recompression in the Java rules</li>
+</ul>
 <p>Release notice: <a href="https://github.com/bazelbuild/bazel/blob/9.3.2/CHANGELOG.md">CHANGELOG</a></p>
 <h4 id="biome-v265--v266">Biome v2.6.5 · v2.6.6<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#biome-v265--v266"><span class="icon icon-link"></span></a></h4>
 <p>A frontend toolchain.</p>
-<p><strong>What changed</strong> — Both releases added many nursery (experimental) lint rules. 2.6.5 added rules that catch patterns such as array <code>forEach</code> and <code>await</code> inside <code>Promise.all</code>, and 2.6.6 added <code>noArrayMethodsOnArguments</code>, <code>noConstantComparisons</code>, <code>noErasingOperation</code>, <code>noNegatedArrayPredicate</code>, <code>noNumberArgumentOutOfRange</code>, <code>noSharedBranchCode</code> and more.</p>
-<p><strong>What to check when upgrading</strong> — Nursery rules do nothing unless you enable them, so it is safe to upgrade as is.</p>
+<ul>
+<li><strong>v2.6.5</strong> — adds many nursery (experimental) lint rules, including rules that catch patterns such as array <code>forEach</code> and <code>await</code> inside <code>Promise.all</code></li>
+<li><strong>v2.6.6</strong> — adds many nursery (experimental) lint rules, including <code>noArrayMethodsOnArguments</code>, <code>noConstantComparisons</code>, <code>noErasingOperation</code>, <code>noNegatedArrayPredicate</code>, <code>noNumberArgumentOutOfRange</code>, <code>noSharedBranchCode</code> and more</li>
+</ul>
 <p>Release notice: <a href="https://github.com/biomejs/biome/blob/main/packages/@biomejs/biome/CHANGELOG.md">CHANGELOG</a></p>
 <h4 id="gradle-990">Gradle 9.9.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#gradle-990"><span class="icon icon-link"></span></a></h4>
 <p>A Java build tool.</p>
-<p><strong>What changed</strong> — Kotlin DSL scripts are now compiled with the Kotlin Build Tools API, making recompilation after changing <code>buildSrc</code> or an included build up to 65% faster in large multi-project builds. The <code>--tests</code> filter now applies to JUnit Platform tests that are not declared as methods, such as ArchUnit rules, and the wrapper task keeps your customized properties across upgrades. The Problems API groups problems by area, and Windows Terminal shows build progress on the taskbar. The User Manual is now available as Markdown and has a new chapter on securing builds.</p>
-<p><strong>What to check when upgrading</strong> — Check the deprecations and breaking changes in the Gradle 9.x upgrade guide. For compatible JDK and Groovy ranges, see the official compatibility notes.</p>
+<ul>
+<li>Kotlin DSL scripts are compiled with the Kotlin Build Tools API — recompilation after changing <code>buildSrc</code> or an included build is up to 65% faster in large multi-project builds</li>
+<li>The <code>--tests</code> filter applies to JUnit Platform tests that are not declared as methods, such as ArchUnit rules</li>
+<li>The wrapper task keeps your customized properties across upgrades</li>
+<li>The Problems API groups problems by area</li>
+<li>Windows Terminal shows build progress on the taskbar</li>
+<li>The User Manual is available as Markdown</li>
+<li>The User Manual has a new chapter on securing builds</li>
+</ul>
 <p>Release notice: <a href="https://github.com/gradle/gradle/blob/v9.9.0/platforms/documentation/docs/src/docs/release/notes.md">Release notes</a></p>
 <h4 id="lima-v230">Lima v2.3.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#lima-v230"><span class="icon icon-link"></span></a></h4>
 <p>A tool for easily running Linux virtual machines.</p>
-<p><strong>What changed</strong> — Native WSL2 mounts are supported through path translation and boot-time bind mounting. A problem where sudoers entries could be satisfied by merged arguments was closed, QEMU now runs in the instance directory instead of the current directory, and changing the VM type of an existing instance prints a warning. The docs now state that overlapping mounts are not supported.</p>
-<p><strong>What to check when upgrading</strong> — If you use overlapping mounts, review them.</p>
+<ul>
+<li>Native WSL2 mounts are supported through path translation and boot-time bind mounting</li>
+<li>Closed a problem where sudoers entries could be satisfied by merged arguments</li>
+<li>QEMU runs in the instance directory instead of the current directory</li>
+<li>Changing the VM type of an existing instance prints a warning</li>
+<li>The docs now state that overlapping mounts are not supported</li>
+</ul>
 <p>Release notice: None</p>
 <h4 id="ollama-v04015-2-patches">ollama v0.40.15 (2 patches)<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#ollama-v04015-2-patches"><span class="icon icon-link"></span></a></h4>
 <p>A tool for running open models locally.</p>
-<p><strong>What changed</strong> — <code>ollama launch</code> gained Kimi Code CLI support, and gateway model names show up in Claude Desktop's model picker. The MLX runner supports YaRN scaling for Qwen3 models and rejects unsupported CUDA devices, and llama-server allows parallel requests for recurrent and vision models. Cloud web-search response decoding was fixed, along with the OpenAI-compatible API overriding model sampler defaults.</p>
-<p><strong>What to check when upgrading</strong> — If you did not set sampling parameters through the OpenAI-compatible API, the model defaults are now used.</p>
+<ul>
+<li><code>ollama launch</code> gained Kimi Code CLI support</li>
+<li>Gateway model names show up in Claude Desktop's model picker</li>
+<li>The MLX runner supports YaRN scaling for Qwen3 models</li>
+<li>The MLX runner rejects unsupported CUDA devices</li>
+<li>llama-server allows parallel requests for recurrent and vision models</li>
+<li>Fixed cloud web-search response decoding</li>
+<li>Fixed the OpenAI-compatible API overriding model sampler defaults — model defaults are used when sampling parameters are not set</li>
+</ul>
 <p>Release notice: None</p>
 <h4 id="react-native-skia-v391--v390">React Native Skia v3.9.1 · v3.9.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#react-native-skia-v391--v390"><span class="icon icon-link"></span></a></h4>
 <p>A 2D graphics library for React Native.</p>
-<p><strong>What changed</strong> — 3.9.1 keeps a view's native view from leaking out of its superview on iOS, holds GPU work while the app is in the background, and presents one recording per vsync. On Android it reduces Java calls when posting main-thread tasks and no longer requests TransientAttachments on Imagination GPUs. We did not read the 3.9.0 changes.</p>
-<p><strong>What to check when upgrading</strong> — Safe to upgrade as is.</p>
+<ul>
+<li><strong>v3.9.1</strong>
+<ul>
+<li>Keeps a view's native view from leaking out of its superview on iOS</li>
+<li>Holds GPU work while the app is in the background</li>
+<li>Presents one recording per vsync</li>
+<li>Android: reduces Java calls when posting main-thread tasks</li>
+<li>Android: no longer requests TransientAttachments on Imagination GPUs</li>
+</ul>
+</li>
+</ul>
 <p>Release notice: None</p>
 <h4 id="rolldown-v130">Rolldown v1.3.0<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#rolldown-v130"><span class="icon icon-link"></span></a></h4>
 <p>A Rust-based JS/TS bundler.</p>
-<p><strong>What changed</strong> — The CLI now rejects <code>--input</code> combined with positional entries, like Rollup. An experimental feature passes import attributes to plugin hooks (<code>resolveId</code>, <code>load</code>, <code>transform</code> and others), and the <code>notify</code> APIs are exposed. It also honors <code>NO_COLOR</code>, <code>output.cleanDir</code> no longer follows output directory symlinks, and tree-shaking fixes are included.</p>
-<p><strong>What to check when upgrading</strong> — Check that your scripts do not pass <code>--input</code> together with entry arguments.</p>
+<ul>
+<li>The CLI rejects <code>--input</code> combined with positional entries, like Rollup</li>
+<li>Experimental feature that passes import attributes to plugin hooks (<code>resolveId</code>, <code>load</code>, <code>transform</code> and others)</li>
+<li>The <code>notify</code> APIs are exposed</li>
+<li>Honors <code>NO_COLOR</code></li>
+<li><code>output.cleanDir</code> no longer follows output directory symlinks</li>
+<li>Tree-shaking fixes</li>
+</ul>
 <p>Release notice: <a href="https://github.com/rolldown/rolldown/blob/main/CHANGELOG.md">CHANGELOG</a></p>
 <h4 id="rstest-v0126">Rstest v0.12.6<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#rstest-v0126"><span class="icon icon-link"></span></a></h4>
 <p>A testing framework built on Rspack.</p>
-<p><strong>What changed</strong> — It supports the <code>sequence.setupFiles</code> option and parallel lifecycle hooks, simplifies output with <code>passWithNoTests</code>, includes module loading time in test file scheduling, and corrects CJS wrapper offsets in V8 coverage.</p>
-<p><strong>What to check when upgrading</strong> — Safe to upgrade as is.</p>
+<ul>
+<li>Supports the <code>sequence.setupFiles</code> option</li>
+<li>Supports parallel lifecycle hooks</li>
+<li>Simplifies output with <code>passWithNoTests</code></li>
+<li>Includes module loading time in test file scheduling</li>
+<li>Corrects CJS wrapper offsets in V8 coverage</li>
+</ul>
 <p>Release notice: None</p>
 <h4 id="storybook-v1066">Storybook v10.6.6<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#storybook-v1066"><span class="icon icon-link"></span></a></h4>
 <p>A UI component development tool.</p>
-<p><strong>What changed</strong> — StackBlitz can embed the dev server again, and VRT packages were added to telemetry.</p>
-<p><strong>What to check when upgrading</strong> — Safe to upgrade as is.</p>
+<ul>
+<li>StackBlitz can embed the dev server again</li>
+<li>VRT packages added to telemetry</li>
+</ul>
 <p>Release notice: <a href="https://github.com/storybookjs/storybook/blob/next/CHANGELOG.md">CHANGELOG</a></p>
 <h4 id="tailwind-css-v435--v434">Tailwind CSS v4.3.5 · v4.3.4<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#tailwind-css-v435--v434"><span class="icon icon-link"></span></a></h4>
 <p>A CSS framework.</p>
-<p><strong>What changed</strong> — 4.3.4 added <code>@tailwindcss/turbopack</code>, a Turbopack loader for Next.js, made <code>@scope</code> variants wrap utilities, and fixed a crash on every edit under Vite <code>bundledDev</code> and the fallback to WASM on platforms without native bindings. 4.3.5 improved canonicalization performance with many variant values and fixed a crash on <code>color-mix()</code> without an interpolation method.</p>
-<p><strong>What to check when upgrading</strong> — Safe to upgrade as is.</p>
-<p>Release notice: <a href="https://github.com/tailwindlabs/tailwindcss/blob/main/CHANGELOG.md">CHANGELOG</a></p>
-<h3 id="wrap-up">Wrap-up<a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#wrap-up"><span class="icon icon-link"></span></a></h3>
-<p>Three releases were left out of the body (skipped) because no readable change description was available: Zed v1.27.0, vLLM v0.33.0 and Obsidian v1.15.0. A new stable version was confirmed for each.</p>
-<p>Fourteen sources failed to check because their hosts were blocked from this session's network: TypeScript (devblogs.microsoft.com), Expo SDK, GraalVM, JDK, Android, Boundary, Cursor, GitButler, Manus, Swift, Ubuntu, Xcode, the PyTorch blog and the Go release page.</p>
-<p>How we checked: npm/PyPI/git tag based (GitHub release bodies not accessible)</p>14:["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"post-prose","dangerouslySetInnerHTML":{"__html":"$23"}}]}]
+<ul>
+<li><strong>v4.3.4</strong>
+<ul>
+<li>Adds <code>@tailwindcss/turbopack</code>, a Turbopack loader for Next.js</li>
+<li><code>@scope</code> variants now wrap utilities</li>
+<li>Fixed a crash on every edit under Vite <code>bundledDev</code></li>
+<li>Fixed the fallback to WASM on platforms without native bindings</li>
+</ul>
+</li>
+<li><strong>v4.3.5</strong>
+<ul>
+<li>Improved canonicalization performance with many variant values</li>
+<li>Fixed a crash on <code>color-mix()</code> without an interpolation method</li>
+</ul>
+</li>
+</ul>
+<p>Release notice: <a href="https://github.com/tailwindlabs/tailwindcss/blob/main/CHANGELOG.md">CHANGELOG</a></p>14:["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"post-prose","dangerouslySetInnerHTML":{"__html":"$23"}}]}]
 15:["$","nav",null,{"aria-label":"Previous / Next","className":"border-line mt-11 grid grid-cols-1 gap-3.5 border-t pt-7 sm:grid-cols-2","children":[["$","$L11",null,{"href":"/en/posts/2026-11-05-claude-code-team-code-review","className":"group border-line bg-surface hover:border-accent flex flex-col gap-1.5 rounded-xl border px-[18px] py-4 transition-colors","rel":"prev","children":[["$","span",null,{"className":"text-accent flex items-center gap-1.5 font-mono text-[12px]","children":[["$","$L24",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"h-3.5 w-3.5","aria-hidden":"true"}],"Previous"]}],["$","span",null,{"className":"text-ink group-hover:text-accent text-[15px] leading-snug font-bold","children":"Why Humans Don't Have to Read Every Line — How the Claude Code Team Does Code Review"}]]}],["$","$L11",null,{"href":"/en/posts/2026-11-14-package-release-weekly","className":"group border-line bg-surface hover:border-accent flex flex-col items-end gap-1.5 rounded-xl border px-[18px] py-4 text-right transition-colors","rel":"next","children":[["$","span",null,{"className":"text-accent flex items-center gap-1.5 font-mono text-[12px]","children":["Next",["$","$L24",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"h-3.5 w-3.5","aria-hidden":"true"}]]}],["$","span",null,{"className":"text-ink group-hover:text-accent text-[15px] leading-snug font-bold","children":"Weekly Package Releases — 2026-11-14"}]]}]]}]
-16:["$","div",null,{"className":"hidden lg:block","children":["$","$L25",null,{"headings":[{"id":"️-one-line-summary","text":"✍️ One-line summary","depth":2},{"id":"this-week-at-a-glance","text":"This week at a glance","depth":2},{"id":"changes-by-package","text":"Changes by package","depth":2},{"id":"astro-747","text":"astro 7.4.7","depth":3},{"id":"pnpm-v12180--v112811","text":"pnpm v12.18.0 · v11.28.11","depth":3},{"id":"electron-v4523--v44102--v4387","text":"Electron v45.2.3 · v44.10.2 · v43.8.7","depth":3},{"id":"oxfmt-v0760--v0770","text":"Oxfmt v0.76.0 · v0.77.0","depth":3},{"id":"oxlint-v1910--v1920","text":"Oxlint v1.91.0 · v1.92.0","depth":3},{"id":"nextjs-v1645--v1644--v15529","text":"Next.js v16.4.5 · v16.4.4 · v15.5.29","depth":3},{"id":"nx-2405-3-patches","text":"Nx 24.0.5 (3 patches)","depth":3},{"id":"homebrew-7012","text":"Homebrew 7.0.12","depth":3},{"id":"-major-omarchy-v450","text":"🔺 Major Omarchy v4.5.0","depth":3},{"id":"vite-v836","text":"Vite v8.3.6","depth":3},{"id":"angular-2225--21226--20335","text":"Angular 22.2.5 · 21.2.26 · 20.3.35","depth":3},{"id":"hono-v41316-2-patches","text":"Hono v4.13.16 (2 patches)","depth":3},{"id":"istio-1314--1308","text":"Istio 1.31.4 · 1.30.8","depth":3},{"id":"nuxt-v464","text":"Nuxt v4.6.4","depth":3},{"id":"rspack-v231","text":"Rspack v2.3.1","depth":3},{"id":"visual-studio-code-11450--11451--11452","text":"Visual Studio Code 1.145.0 · 1.145.1 · 1.145.2","depth":3},{"id":"vitest-v510","text":"Vitest v5.1.0","depth":3},{"id":"argo-cd-v360--v361--v357--v3413--v3319","text":"Argo CD v3.6.0 · v3.6.1 · v3.5.7 · v3.4.13 · v3.3.19","depth":3},{"id":"bazel-932","text":"Bazel 9.3.2","depth":3},{"id":"biome-v265--v266","text":"Biome v2.6.5 · v2.6.6","depth":3},{"id":"gradle-990","text":"Gradle 9.9.0","depth":3},{"id":"lima-v230","text":"Lima v2.3.0","depth":3},{"id":"ollama-v04015-2-patches","text":"ollama v0.40.15 (2 patches)","depth":3},{"id":"react-native-skia-v391--v390","text":"React Native Skia v3.9.1 · v3.9.0","depth":3},{"id":"rolldown-v130","text":"Rolldown v1.3.0","depth":3},{"id":"rstest-v0126","text":"Rstest v0.12.6","depth":3},{"id":"storybook-v1066","text":"Storybook v10.6.6","depth":3},{"id":"tailwind-css-v435--v434","text":"Tailwind CSS v4.3.5 · v4.3.4","depth":3},{"id":"wrap-up","text":"Wrap-up","depth":2}],"title":"Contents"}]}]
+16:["$","div",null,{"className":"hidden lg:block","children":["$","$L25",null,{"headings":[{"id":"️-one-line-summary","text":"✍️ One-line summary","depth":2},{"id":"this-week-at-a-glance","text":"This week at a glance","depth":2},{"id":"changes-by-package","text":"Changes by package","depth":2},{"id":"astro-747","text":"astro 7.4.7","depth":3},{"id":"pnpm-v12180--v112811","text":"pnpm v12.18.0 · v11.28.11","depth":3},{"id":"electron-v4523--v44102--v4387","text":"Electron v45.2.3 · v44.10.2 · v43.8.7","depth":3},{"id":"oxfmt-v0760--v0770","text":"Oxfmt v0.76.0 · v0.77.0","depth":3},{"id":"oxlint-v1910--v1920","text":"Oxlint v1.91.0 · v1.92.0","depth":3},{"id":"nextjs-v1645--v1644--v15529","text":"Next.js v16.4.5 · v16.4.4 · v15.5.29","depth":3},{"id":"nx-2405-3-patches","text":"Nx 24.0.5 (3 patches)","depth":3},{"id":"homebrew-7012","text":"Homebrew 7.0.12","depth":3},{"id":"-major-omarchy-v450","text":"🔺 Major Omarchy v4.5.0","depth":3},{"id":"vite-v836","text":"Vite v8.3.6","depth":3},{"id":"angular-2225--21226--20335","text":"Angular 22.2.5 · 21.2.26 · 20.3.35","depth":3},{"id":"hono-v41316-2-patches","text":"Hono v4.13.16 (2 patches)","depth":3},{"id":"istio-1314--1308","text":"Istio 1.31.4 · 1.30.8","depth":3},{"id":"nuxt-v464","text":"Nuxt v4.6.4","depth":3},{"id":"rspack-v231","text":"Rspack v2.3.1","depth":3},{"id":"visual-studio-code-11450--11451--11452","text":"Visual Studio Code 1.145.0 · 1.145.1 · 1.145.2","depth":3},{"id":"vitest-v510","text":"Vitest v5.1.0","depth":3},{"id":"argo-cd-v360--v361--v357--v3413--v3319","text":"Argo CD v3.6.0 · v3.6.1 · v3.5.7 · v3.4.13 · v3.3.19","depth":3},{"id":"bazel-932","text":"Bazel 9.3.2","depth":3},{"id":"biome-v265--v266","text":"Biome v2.6.5 · v2.6.6","depth":3},{"id":"gradle-990","text":"Gradle 9.9.0","depth":3},{"id":"lima-v230","text":"Lima v2.3.0","depth":3},{"id":"ollama-v04015-2-patches","text":"ollama v0.40.15 (2 patches)","depth":3},{"id":"react-native-skia-v391--v390","text":"React Native Skia v3.9.1 · v3.9.0","depth":3},{"id":"rolldown-v130","text":"Rolldown v1.3.0","depth":3},{"id":"rstest-v0126","text":"Rstest v0.12.6","depth":3},{"id":"storybook-v1066","text":"Storybook v10.6.6","depth":3},{"id":"tailwind-css-v435--v434","text":"Tailwind CSS v4.3.5 · v4.3.4","depth":3}],"title":"Contents"}]}]
 17:["$","script","script-0",{"src":"/_next/static/chunks/43zhedf-8k_d8.js","async":true}]
 18:["$","$L26",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
 22:true
