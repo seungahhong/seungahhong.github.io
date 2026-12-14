@@ -1,22 +1,26 @@
 {
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "rangeDays": 90,
   "items": [
     {
       "slug": "2026-06-02-LLM-WIKI",
-      "views": 110
+      "views": 111
     },
     {
       "slug": "2026-06-04-fe-harness",
-      "views": 83
+      "views": 82
     },
     {
       "slug": "2026-09-19-react-router-v8",
-      "views": 40
+      "views": 41
     },
     {
       "slug": "2026-10-17-package-release-weekly",
       "views": 32
+    },
+    {
+      "slug": "2026-11-14-package-release-weekly",
+      "views": 28
     },
     {
       "slug": "2026-11-05-claude-code-team-code-review",
@@ -27,8 +31,8 @@
       "views": 25
     },
     {
-      "slug": "2026-11-14-package-release-weekly",
-      "views": 25
+      "slug": "2026-07-14-typescript7.0",
+      "views": 24
     },
     {
       "slug": "2026-11-07-package-release-weekly",
@@ -43,11 +47,11 @@
       "views": 23
     },
     {
-      "slug": "2026-09-15-vitest5",
-      "views": 22
+      "slug": "2026-10-11-brownfield-agentic-engineering",
+      "views": 23
     },
     {
-      "slug": "2026-10-11-brownfield-agentic-engineering",
+      "slug": "2026-09-15-vitest5",
       "views": 22
     },
     {
@@ -56,10 +60,6 @@
     },
     {
       "slug": "2026-06-03-claude-marketplace",
-      "views": 20
-    },
-    {
-      "slug": "2026-07-14-typescript7.0",
       "views": 20
     },
     {
@@ -83,7 +83,19 @@
       "views": 15
     },
     {
+      "slug": "2024-04-28-esbuild",
+      "views": 15
+    },
+    {
       "slug": "2026-09-14-securing-ai-generated-code",
+      "views": 14
+    },
+    {
+      "slug": "2026-11-21-product-spec-harness",
+      "views": 14
+    },
+    {
+      "slug": "2026-12-06-meta-prompting-harness",
       "views": 14
     },
     {
@@ -107,7 +119,7 @@
       "views": 13
     },
     {
-      "slug": "2026-12-06-meta-prompting-harness",
+      "slug": "2026-11-22-test-layering-harness",
       "views": 13
     },
     {
@@ -115,19 +127,15 @@
       "views": 12
     },
     {
-      "slug": "2024-04-28-esbuild",
-      "views": 12
-    },
-    {
-      "slug": "2026-11-21-product-spec-harness",
-      "views": 12
-    },
-    {
       "slug": "2023-07-23-react-query-v5",
+      "views": 12
+    },
+    {
+      "slug": "2024-11-16-vite",
       "views": 11
     },
     {
-      "slug": "2026-09-13-writing-specs-for-agents",
+      "slug": "2026-08-25-agentic-code-quality",
       "views": 11
     },
     {
@@ -155,7 +163,15 @@
       "views": 10
     },
     {
-      "slug": "2026-11-22-test-layering-harness",
+      "slug": "2026-09-13-writing-specs-for-agents",
+      "views": 10
+    },
+    {
+      "slug": "2026-11-23-package-release-weekly",
+      "views": 10
+    },
+    {
+      "slug": "2026-12-06-package-release-weekly",
       "views": 10
     },
     {
@@ -187,10 +203,6 @@
       "views": 9
     },
     {
-      "slug": "2026-11-23-package-release-weekly",
-      "views": 9
-    },
-    {
       "slug": "2020-01-01-pdf",
       "views": 8
     },
@@ -207,6 +219,10 @@
       "views": 8
     },
     {
+      "slug": "2022-07-23-emotion",
+      "views": 8
+    },
+    {
       "slug": "2023-07-22-zustand",
       "views": 8
     },
@@ -215,7 +231,7 @@
       "views": 8
     },
     {
-      "slug": "2024-11-16-vite",
+      "slug": "2026-08-22-delete-and-verify",
       "views": 8
     },
     {
@@ -224,10 +240,6 @@
     },
     {
       "slug": "2026-09-17-ai-native-revenue-org",
-      "views": 8
-    },
-    {
-      "slug": "2026-12-06-package-release-weekly",
       "views": 8
     },
     {
@@ -240,10 +252,6 @@
     },
     {
       "slug": "2022-03-30-SWR",
-      "views": 7
-    },
-    {
-      "slug": "2022-06-14-jotai",
       "views": 7
     },
     {
@@ -263,11 +271,7 @@
       "views": 7
     },
     {
-      "slug": "2026-08-22-delete-and-verify",
-      "views": 7
-    },
-    {
-      "slug": "2026-08-25-agentic-code-quality",
+      "slug": "2026-12-13-package-release-weekly",
       "views": 7
     },
     {
@@ -283,7 +287,7 @@
       "views": 6
     },
     {
-      "slug": "2022-06-08-react18",
+      "slug": "2022-06-14-jotai",
       "views": 6
     },
     {
@@ -315,11 +319,7 @@
       "views": 5
     },
     {
-      "slug": "2022-03-29-canvas",
-      "views": 5
-    },
-    {
-      "slug": "2022-07-23-emotion",
+      "slug": "2022-06-08-react18",
       "views": 5
     },
     {
@@ -328,6 +328,10 @@
     },
     {
       "slug": "2026-07-12-product-spec-harness",
+      "views": 5
+    },
+    {
+      "slug": "2026-12-05-rag-cag-kag",
       "views": 5
     },
     {
@@ -351,6 +355,10 @@
       "views": 4
     },
     {
+      "slug": "2022-03-29-canvas",
+      "views": 4
+    },
+    {
       "slug": "2022-05-31-css-in-js",
       "views": 4
     },
@@ -367,10 +375,6 @@
       "views": 4
     },
     {
-      "slug": "2026-12-05-rag-cag-kag",
-      "views": 4
-    },
-    {
       "slug": "2020-02-14-mssql",
       "views": 3
     },
@@ -383,10 +387,6 @@
       "views": 3
     },
     {
-      "slug": "2024-01-20-nextjs-v14-migration",
-      "views": 3
-    },
-    {
       "slug": "2025-02-09-git-to-mp4-convert",
       "views": 3
     },
@@ -396,6 +396,14 @@
     },
     {
       "slug": "2022-05-30-form",
+      "views": 2
+    },
+    {
+      "slug": "2024-01-20-nextjs-v14-migration",
+      "views": 2
+    },
+    {
+      "slug": "2026-12-14-agent-ambition-verification",
       "views": 2
     }
   ]
