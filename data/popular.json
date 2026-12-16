@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "rangeDays": 90,
   "items": [
     {
@@ -15,20 +15,20 @@
       "views": 41
     },
     {
+      "slug": "2026-06-01-RAG",
+      "views": 32
+    },
+    {
       "slug": "2026-10-17-package-release-weekly",
       "views": 32
     },
     {
       "slug": "2026-11-14-package-release-weekly",
-      "views": 28
+      "views": 29
     },
     {
       "slug": "2026-11-05-claude-code-team-code-review",
       "views": 27
-    },
-    {
-      "slug": "2026-06-01-RAG",
-      "views": 26
     },
     {
       "slug": "2023-04-02-playwright",
@@ -56,7 +56,7 @@
     },
     {
       "slug": "2026-10-22-tanstack-start",
-      "views": 21
+      "views": 22
     },
     {
       "slug": "2025-09-07-vite7.0",
@@ -67,12 +67,12 @@
       "views": 20
     },
     {
-      "slug": "2024-11-23-nextjs-v15-migration",
-      "views": 18
+      "slug": "2026-08-25-agentic-code-quality",
+      "views": 20
     },
     {
-      "slug": "2026-08-25-agentic-code-quality",
-      "views": 17
+      "slug": "2024-11-23-nextjs-v15-migration",
+      "views": 18
     },
     {
       "slug": "2022-07-25-msw",
@@ -95,6 +95,10 @@
       "views": 15
     },
     {
+      "slug": "2026-11-21-product-spec-harness",
+      "views": 15
+    },
+    {
       "slug": "2026-11-29-package-release-weekly",
       "views": 15
     },
@@ -107,15 +111,19 @@
       "views": 14
     },
     {
+      "slug": "2026-09-07-karpathy-transformers",
+      "views": 14
+    },
+    {
       "slug": "2026-09-14-securing-ai-generated-code",
       "views": 14
     },
     {
-      "slug": "2026-11-21-product-spec-harness",
-      "views": 14
+      "slug": "2020-02-16-winapi",
+      "views": 13
     },
     {
-      "slug": "2020-02-16-winapi",
+      "slug": "2022-08-07-cypress",
       "views": 13
     },
     {
@@ -127,16 +135,8 @@
       "views": 13
     },
     {
-      "slug": "2026-09-07-karpathy-transformers",
-      "views": 13
-    },
-    {
       "slug": "2026-11-22-test-layering-harness",
       "views": 13
-    },
-    {
-      "slug": "2022-08-07-cypress",
-      "views": 12
     },
     {
       "slug": "2023-07-23-react-query-v5",
@@ -148,6 +148,10 @@
     },
     {
       "slug": "2026-12-06-package-release-weekly",
+      "views": 11
+    },
+    {
+      "slug": "2026-12-13-package-release-weekly",
       "views": 11
     },
     {
@@ -176,10 +180,6 @@
     },
     {
       "slug": "2026-11-23-package-release-weekly",
-      "views": 10
-    },
-    {
-      "slug": "2026-12-13-package-release-weekly",
       "views": 10
     },
     {
@@ -247,6 +247,10 @@
       "views": 8
     },
     {
+      "slug": "2026-12-14-agent-ambition-verification",
+      "views": 8
+    },
+    {
       "slug": "2021-12-30-redux",
       "views": 7
     },
@@ -268,6 +272,10 @@
     },
     {
       "slug": "2023-08-27-nextjs-v13",
+      "views": 7
+    },
+    {
+      "slug": "2023-09-17-gatsby-v5",
       "views": 7
     },
     {
@@ -300,10 +308,6 @@
     },
     {
       "slug": "2022-06-14-jotai",
-      "views": 6
-    },
-    {
-      "slug": "2023-09-17-gatsby-v5",
       "views": 6
     },
     {
@@ -343,6 +347,10 @@
       "views": 5
     },
     {
+      "slug": "2023-09-10-react-state",
+      "views": 5
+    },
+    {
       "slug": "2026-07-12-product-spec-harness",
       "views": 5
     },
@@ -367,15 +375,7 @@
       "views": 4
     },
     {
-      "slug": "2023-09-10-react-state",
-      "views": 4
-    },
-    {
       "slug": "2026-09-05-frontier-development-teams",
-      "views": 4
-    },
-    {
-      "slug": "2026-12-14-agent-ambition-verification",
       "views": 4
     },
     {
