@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "rangeDays": 90,
   "items": [
     {
@@ -24,7 +24,7 @@
     },
     {
       "slug": "2026-11-14-package-release-weekly",
-      "views": 29
+      "views": 30
     },
     {
       "slug": "2026-11-05-claude-code-team-code-review",
@@ -35,20 +35,20 @@
       "views": 25
     },
     {
-      "slug": "2026-07-13-vite8.0",
-      "views": 24
-    },
-    {
       "slug": "2026-07-14-typescript7.0",
-      "views": 24
-    },
-    {
-      "slug": "2026-09-15-vitest5",
       "views": 24
     },
     {
       "slug": "2026-11-07-package-release-weekly",
       "views": 24
+    },
+    {
+      "slug": "2026-07-13-vite8.0",
+      "views": 23
+    },
+    {
+      "slug": "2026-08-25-agentic-code-quality",
+      "views": 23
     },
     {
       "slug": "2026-10-11-brownfield-agentic-engineering",
@@ -59,6 +59,10 @@
       "views": 22
     },
     {
+      "slug": "2026-09-15-vitest5",
+      "views": 21
+    },
+    {
       "slug": "2025-09-07-vite7.0",
       "views": 20
     },
@@ -67,23 +71,27 @@
       "views": 20
     },
     {
-      "slug": "2026-08-25-agentic-code-quality",
-      "views": 20
+      "slug": "2024-11-23-nextjs-v15-migration",
+      "views": 19
     },
     {
-      "slug": "2024-11-23-nextjs-v15-migration",
-      "views": 18
+      "slug": "2026-08-23-ai-native-sdlc-playbook",
+      "views": 17
+    },
+    {
+      "slug": "2026-11-29-package-release-weekly",
+      "views": 17
     },
     {
       "slug": "2022-07-25-msw",
       "views": 16
     },
     {
-      "slug": "2026-08-23-ai-native-sdlc-playbook",
+      "slug": "2026-11-16-package-release-weekly",
       "views": 16
     },
     {
-      "slug": "2026-11-16-package-release-weekly",
+      "slug": "2026-12-06-meta-prompting-harness",
       "views": 16
     },
     {
@@ -99,11 +107,7 @@
       "views": 15
     },
     {
-      "slug": "2026-11-29-package-release-weekly",
-      "views": 15
-    },
-    {
-      "slug": "2026-12-06-meta-prompting-harness",
+      "slug": "2026-12-13-package-release-weekly",
       "views": 15
     },
     {
@@ -151,10 +155,6 @@
       "views": 11
     },
     {
-      "slug": "2026-12-13-package-release-weekly",
-      "views": 11
-    },
-    {
       "slug": "2021-12-31-mobx",
       "views": 10
     },
@@ -171,11 +171,15 @@
       "views": 10
     },
     {
-      "slug": "2026-08-22-delete-and-verify",
+      "slug": "2024-05-12-development-improvements",
       "views": 10
     },
     {
-      "slug": "2026-09-13-writing-specs-for-agents",
+      "slug": "2026-07-05-meta-harness",
+      "views": 10
+    },
+    {
+      "slug": "2026-08-22-delete-and-verify",
       "views": 10
     },
     {
@@ -183,7 +187,15 @@
       "views": 10
     },
     {
+      "slug": "2026-12-14-agent-ambition-verification",
+      "views": 10
+    },
+    {
       "slug": "2020-01-01-pdf",
+      "views": 9
+    },
+    {
+      "slug": "2022-07-23-emotion",
       "views": 9
     },
     {
@@ -199,15 +211,11 @@
       "views": 9
     },
     {
-      "slug": "2024-05-12-development-improvements",
-      "views": 9
-    },
-    {
       "slug": "2025-06-28-figma-mcp-link",
       "views": 9
     },
     {
-      "slug": "2026-07-05-meta-harness",
+      "slug": "2026-09-13-writing-specs-for-agents",
       "views": 9
     },
     {
@@ -227,10 +235,6 @@
       "views": 8
     },
     {
-      "slug": "2022-07-23-emotion",
-      "views": 8
-    },
-    {
       "slug": "2023-07-22-zustand",
       "views": 8
     },
@@ -244,10 +248,6 @@
     },
     {
       "slug": "2026-09-17-ai-native-revenue-org",
-      "views": 8
-    },
-    {
-      "slug": "2026-12-14-agent-ambition-verification",
       "views": 8
     },
     {
@@ -283,7 +283,11 @@
       "views": 7
     },
     {
-      "slug": "2026-09-06-skills-governance",
+      "slug": "2026-10-26-package-release-weekly",
+      "views": 7
+    },
+    {
+      "slug": "2026-12-05-rag-cag-kag",
       "views": 7
     },
     {
@@ -303,6 +307,10 @@
       "views": 6
     },
     {
+      "slug": "2022-03-12-react-router-v6",
+      "views": 6
+    },
+    {
       "slug": "2022-03-19-storybook",
       "views": 6
     },
@@ -315,14 +323,6 @@
       "views": 6
     },
     {
-      "slug": "2026-10-26-package-release-weekly",
-      "views": 6
-    },
-    {
-      "slug": "2026-12-05-rag-cag-kag",
-      "views": 6
-    },
-    {
       "slug": "2022-01-16-typescript",
       "views": 5
     },
@@ -331,11 +331,11 @@
       "views": 5
     },
     {
-      "slug": "2022-03-12-react-router-v6",
+      "slug": "2022-03-28-javascript",
       "views": 5
     },
     {
-      "slug": "2022-03-28-javascript",
+      "slug": "2022-03-29-canvas",
       "views": 5
     },
     {
@@ -355,6 +355,10 @@
       "views": 5
     },
     {
+      "slug": "2026-09-06-skills-governance",
+      "views": 5
+    },
+    {
       "slug": "2021-12-01-deno",
       "views": 4
     },
@@ -364,10 +368,6 @@
     },
     {
       "slug": "2022-01-10-RxJS",
-      "views": 4
-    },
-    {
-      "slug": "2022-03-29-canvas",
       "views": 4
     },
     {
@@ -399,15 +399,15 @@
       "views": 3
     },
     {
+      "slug": "2026-12-12-llm-guardrails-harness",
+      "views": 3
+    },
+    {
       "slug": "2022-05-30-form",
       "views": 2
     },
     {
       "slug": "2024-01-20-nextjs-v14-migration",
-      "views": 2
-    },
-    {
-      "slug": "2026-12-12-llm-guardrails-harness",
       "views": 2
     }
   ]
