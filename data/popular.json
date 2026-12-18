@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "rangeDays": 90,
   "items": [
     {
       "slug": "2026-06-02-LLM-WIKI",
-      "views": 118
+      "views": 119
     },
     {
       "slug": "2026-06-04-fe-harness",
@@ -12,19 +12,27 @@
     },
     {
       "slug": "2026-09-19-react-router-v8",
-      "views": 41
-    },
-    {
-      "slug": "2026-06-01-RAG",
-      "views": 32
+      "views": 42
     },
     {
       "slug": "2026-10-17-package-release-weekly",
       "views": 32
     },
     {
+      "slug": "2026-06-01-RAG",
+      "views": 30
+    },
+    {
       "slug": "2026-11-14-package-release-weekly",
       "views": 30
+    },
+    {
+      "slug": "2026-11-21-product-spec-harness",
+      "views": 29
+    },
+    {
+      "slug": "2026-08-25-agentic-code-quality",
+      "views": 27
     },
     {
       "slug": "2026-11-05-claude-code-team-code-review",
@@ -35,7 +43,15 @@
       "views": 25
     },
     {
+      "slug": "2026-07-13-vite8.0",
+      "views": 25
+    },
+    {
       "slug": "2026-07-14-typescript7.0",
+      "views": 24
+    },
+    {
+      "slug": "2026-10-22-tanstack-start",
       "views": 24
     },
     {
@@ -43,20 +59,8 @@
       "views": 24
     },
     {
-      "slug": "2026-07-13-vite8.0",
-      "views": 23
-    },
-    {
-      "slug": "2026-08-25-agentic-code-quality",
-      "views": 23
-    },
-    {
       "slug": "2026-10-11-brownfield-agentic-engineering",
       "views": 23
-    },
-    {
-      "slug": "2026-10-22-tanstack-start",
-      "views": 22
     },
     {
       "slug": "2026-09-15-vitest5",
@@ -83,15 +87,15 @@
       "views": 17
     },
     {
-      "slug": "2022-07-25-msw",
-      "views": 16
-    },
-    {
       "slug": "2026-11-16-package-release-weekly",
       "views": 16
     },
     {
       "slug": "2026-12-06-meta-prompting-harness",
+      "views": 16
+    },
+    {
+      "slug": "2026-12-13-package-release-weekly",
       "views": 16
     },
     {
@@ -103,12 +107,20 @@
       "views": 15
     },
     {
-      "slug": "2026-11-21-product-spec-harness",
+      "slug": "2026-11-22-test-layering-harness",
       "views": 15
     },
     {
-      "slug": "2026-12-13-package-release-weekly",
-      "views": 15
+      "slug": "2020-02-16-winapi",
+      "views": 14
+    },
+    {
+      "slug": "2022-07-25-msw",
+      "views": 14
+    },
+    {
+      "slug": "2024-03-18-pnpm",
+      "views": 14
     },
     {
       "slug": "2024-12-05-react-v19",
@@ -123,10 +135,6 @@
       "views": 14
     },
     {
-      "slug": "2020-02-16-winapi",
-      "views": 13
-    },
-    {
       "slug": "2022-08-07-cypress",
       "views": 13
     },
@@ -135,15 +143,15 @@
       "views": 13
     },
     {
-      "slug": "2024-03-18-pnpm",
-      "views": 13
-    },
-    {
-      "slug": "2026-11-22-test-layering-harness",
-      "views": 13
-    },
-    {
       "slug": "2023-07-23-react-query-v5",
+      "views": 12
+    },
+    {
+      "slug": "2026-12-06-package-release-weekly",
+      "views": 12
+    },
+    {
+      "slug": "2026-12-14-agent-ambition-verification",
       "views": 12
     },
     {
@@ -151,7 +159,7 @@
       "views": 11
     },
     {
-      "slug": "2026-12-06-package-release-weekly",
+      "slug": "2026-11-23-package-release-weekly",
       "views": 11
     },
     {
@@ -175,23 +183,15 @@
       "views": 10
     },
     {
-      "slug": "2026-07-05-meta-harness",
-      "views": 10
-    },
-    {
       "slug": "2026-08-22-delete-and-verify",
       "views": 10
     },
     {
-      "slug": "2026-11-23-package-release-weekly",
-      "views": 10
-    },
-    {
-      "slug": "2026-12-14-agent-ambition-verification",
-      "views": 10
-    },
-    {
       "slug": "2020-01-01-pdf",
+      "views": 9
+    },
+    {
+      "slug": "2022-01-08-webassembly",
       "views": 9
     },
     {
@@ -215,6 +215,14 @@
       "views": 9
     },
     {
+      "slug": "2025-06-29-vite6.0",
+      "views": 9
+    },
+    {
+      "slug": "2026-07-05-meta-harness",
+      "views": 9
+    },
+    {
       "slug": "2026-09-13-writing-specs-for-agents",
       "views": 9
     },
@@ -231,10 +239,6 @@
       "views": 8
     },
     {
-      "slug": "2022-01-08-webassembly",
-      "views": 8
-    },
-    {
       "slug": "2023-07-22-zustand",
       "views": 8
     },
@@ -243,11 +247,11 @@
       "views": 8
     },
     {
-      "slug": "2025-06-29-vite6.0",
+      "slug": "2026-09-17-ai-native-revenue-org",
       "views": 8
     },
     {
-      "slug": "2026-09-17-ai-native-revenue-org",
+      "slug": "2026-12-05-rag-cag-kag",
       "views": 8
     },
     {
@@ -260,10 +264,6 @@
     },
     {
       "slug": "2022-03-30-SWR",
-      "views": 7
-    },
-    {
-      "slug": "2022-07-24-jest",
       "views": 7
     },
     {
@@ -284,10 +284,6 @@
     },
     {
       "slug": "2026-10-26-package-release-weekly",
-      "views": 7
-    },
-    {
-      "slug": "2026-12-05-rag-cag-kag",
       "views": 7
     },
     {
@@ -316,6 +312,10 @@
     },
     {
       "slug": "2022-06-14-jotai",
+      "views": 6
+    },
+    {
+      "slug": "2022-07-24-jest",
       "views": 6
     },
     {
@@ -355,6 +355,10 @@
       "views": 5
     },
     {
+      "slug": "2026-09-05-frontier-development-teams",
+      "views": 5
+    },
+    {
       "slug": "2026-09-06-skills-governance",
       "views": 5
     },
@@ -372,10 +376,6 @@
     },
     {
       "slug": "2022-05-31-css-in-js",
-      "views": 4
-    },
-    {
-      "slug": "2026-09-05-frontier-development-teams",
       "views": 4
     },
     {
