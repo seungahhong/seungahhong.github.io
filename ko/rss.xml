@@ -6,7 +6,16 @@
     <description>홍승아 기술 블로그 — 개발하며 배우고 고민한 내용을 정리하고, 실무 경험과 기술 지식을 공유합니다.</description>
     <language>ko-KR</language>
     <atom:link href="https://seungahhong.github.io/ko/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 13 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>이번 주 패키지 릴리스 정리 — 2026-12-20</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-12-20-package-release-weekly/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-12-20-package-release-weekly/</guid>
+      <pubDate>Sat, 19 Dec 2026 15:00:00 GMT</pubDate>
+      <description>Kubernetes 1.38.0이 DRA 디바이스 테인트를 GA로 올리고 업그레이드 전 조치가 필요한 변경을 여럿 담았고, Istio·Argo CD·Next.js·Hono·ClickHouse는 인증 우회와 경로 탈출을 막는 보안 수정을 냈습니다. 기간은 2026-12-13…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>주간 릴리스</category>
+    </item>
     <item>
       <title>에이전트에게 얼마나 큰 일을 맡길 수 있을까: 검증할 수 있는 만큼</title>
       <link>https://seungahhong.github.io/ko/posts/2026-12-14-agent-ambition-verification/</link>
