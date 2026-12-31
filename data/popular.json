@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "rangeDays": 90,
   "items": [
     {
       "slug": "2026-06-02-LLM-WIKI",
-      "views": 143
+      "views": 147
     },
     {
       "slug": "2026-06-04-fe-harness",
-      "views": 83
+      "views": 82
     },
     {
       "slug": "2026-08-25-agentic-code-quality",
@@ -20,7 +20,7 @@
     },
     {
       "slug": "2026-11-05-claude-code-team-code-review",
-      "views": 36
+      "views": 37
     },
     {
       "slug": "2026-11-21-product-spec-harness",
@@ -28,6 +28,10 @@
     },
     {
       "slug": "2026-10-17-package-release-weekly",
+      "views": 33
+    },
+    {
+      "slug": "2026-12-13-package-release-weekly",
       "views": 33
     },
     {
@@ -40,10 +44,6 @@
     },
     {
       "slug": "2026-11-14-package-release-weekly",
-      "views": 32
-    },
-    {
-      "slug": "2026-12-13-package-release-weekly",
       "views": 32
     },
     {
@@ -60,7 +60,7 @@
     },
     {
       "slug": "2026-12-14-agent-ambition-verification",
-      "views": 24
+      "views": 25
     },
     {
       "slug": "2023-04-02-playwright",
@@ -127,16 +127,16 @@
       "views": 15
     },
     {
-      "slug": "2024-01-14-cors",
-      "views": 14
-    },
-    {
       "slug": "2026-12-05-rag-cag-kag",
-      "views": 14
+      "views": 15
     },
     {
       "slug": "2023-08-15-ecmascript",
-      "views": 13
+      "views": 14
+    },
+    {
+      "slug": "2024-01-14-cors",
+      "views": 14
     },
     {
       "slug": "2024-03-18-pnpm",
@@ -163,10 +163,6 @@
       "views": 12
     },
     {
-      "slug": "2023-01-01-fe-process",
-      "views": 11
-    },
-    {
       "slug": "2024-11-16-vite",
       "views": 11
     },
@@ -187,11 +183,11 @@
       "views": 10
     },
     {
-      "slug": "2025-06-28-figma-mcp-link",
+      "slug": "2023-01-01-fe-process",
       "views": 10
     },
     {
-      "slug": "2026-09-14-securing-ai-generated-code",
+      "slug": "2025-06-28-figma-mcp-link",
       "views": 10
     },
     {
@@ -239,6 +235,10 @@
       "views": 9
     },
     {
+      "slug": "2026-09-14-securing-ai-generated-code",
+      "views": 9
+    },
+    {
       "slug": "2022-01-08-webassembly",
       "views": 8
     },
@@ -256,10 +256,6 @@
     },
     {
       "slug": "2020-02-17-c-c++",
-      "views": 7
-    },
-    {
-      "slug": "2021-12-02-svelte",
       "views": 7
     },
     {
@@ -284,6 +280,10 @@
     },
     {
       "slug": "2020-06-28-concept",
+      "views": 6
+    },
+    {
+      "slug": "2021-12-02-svelte",
       "views": 6
     },
     {
@@ -347,10 +347,6 @@
       "views": 4
     },
     {
-      "slug": "2020-09-12-fe-performance",
-      "views": 4
-    },
-    {
       "slug": "2022-01-09-graphql",
       "views": 4
     },
@@ -381,6 +377,10 @@
     {
       "slug": "2026-09-17-ai-native-revenue-org",
       "views": 4
+    },
+    {
+      "slug": "2020-09-12-fe-performance",
+      "views": 3
     },
     {
       "slug": "2021-12-01-deno",
