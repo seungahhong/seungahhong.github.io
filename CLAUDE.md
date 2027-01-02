@@ -41,4 +41,6 @@ pnpm fetch:popular
   (`scripts/localize-html-lang.mjs`)가 `out/<locale>/` HTML의 lang을 고친다 — JS를 안 돌리는
   AI 크롤러가 보는 값이라 이 훅을 빼면 안 된다(E2E `seo.test.ts`가 확인)
 - Gatsby 시절 주소(`/blog/<연>/<월>/<슬러그>/`, `/about/`)는 `src/lib/legacy-urls.ts` 기준으로
-  canonical 스텁을 익스포트해 새 주소로 합친다. 정적 호스팅이라 301을 쓸 수 없어서다
+  canonical 스텁을 익스포트해 새 주소로 합친다. 정적 호스팅이라 301을 쓸 수 없어서다.
+  개편 전에 공개됐던 주소는 `sitemap-legacy.xml`에 따로 싣는다 — `sitemap.xml`에는 canonical과
+  일치하는 현재 주소만 둔다(E2E가 확인)

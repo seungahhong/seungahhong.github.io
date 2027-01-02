@@ -52,6 +52,22 @@ export function getLegacyBlogRoutes(): LegacyBlogRoute[] {
   return [...routes.values()];
 }
 
+/** Gatsby로 마지막 배포한 달(gh-pages `cb715e2b`, 2024-11-24). */
+const LAST_GATSBY_MONTH = '2024/11';
+
+/**
+ * 개편 전에 실제로 공개됐던 주소 전체(옛 사이트맵에 실려 있던 59개).
+ * 스텁은 모든 글에 만들지만, 개편 뒤에 쓴 글은 `/blog/...`로 공개된 적이 없다.
+ * 크롤러에 알릴 필요 없는 주소라 여기서는 뺀다.
+ */
+export function getIndexedLegacyPaths(): string[] {
+  const posts = getLegacyBlogRoutes()
+    .filter(({ year, month }) => `${year}/${month}` <= LAST_GATSBY_MONTH)
+    .map((route) => `/blog/${routeKey(route)}/`)
+    .sort();
+  return ['/', '/about/', ...posts];
+}
+
 /** 옛 주소가 가리키던 현재 슬러그(대응하는 글이 없으면 null). */
 export function resolveLegacySlug(
   year: string,
