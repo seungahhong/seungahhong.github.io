@@ -295,11 +295,11 @@ describe('real blog content', () => {
   const all = getAllPosts('ko', CONTENT_ROOT);
 
   it(
-    'discovers all 103 posts with unique slugs',
+    'discovers all 104 posts with unique slugs',
     { tags: ['regression', 'nightly'] },
     () => {
-      expect(all).toHaveLength(103);
-      expect(new Set(all.map((p) => p.slug)).size).toBe(103);
+      expect(all).toHaveLength(104);
+      expect(new Set(all.map((p) => p.slug)).size).toBe(104);
     },
   );
 
@@ -318,7 +318,7 @@ describe('real blog content', () => {
   );
 
   it('sorts newest-first', { tags: ['regression', 'nightly'] }, () => {
-    expect(all[0].date).toBe('2026-12-20');
+    expect(all[0].date).toBe('2026-12-27');
   });
 
   it(
