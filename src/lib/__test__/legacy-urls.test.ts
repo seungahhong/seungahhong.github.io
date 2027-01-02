@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import {
   LEGACY_SLUG_ALIASES,
+  getIndexedLegacyPaths,
   getLegacyBlogRoutes,
   resolveLegacySlug,
 } from '@/lib/legacy-urls';
@@ -114,6 +115,22 @@ describe('getLegacyBlogRoutes', () => {
         expect(route.year, toPath(route)).toMatch(/^\d{4}$/);
         expect(route.month, toPath(route)).toMatch(/^\d{2}$/);
       }
+    },
+  );
+});
+
+describe('getIndexedLegacyPaths', () => {
+  it(
+    '옛 사이트맵에 있던 주소만 빠짐없이 담는다(개편 뒤 글은 제외)',
+    { tags: ['regression', 'nightly'] },
+    () => {
+      expect(getIndexedLegacyPaths().sort()).toEqual(
+        [
+          '/',
+          '/about/',
+          ...INDEXED_LEGACY_PATHS.map((path) => `/blog${path}`),
+        ].sort(),
+      );
     },
   );
 });

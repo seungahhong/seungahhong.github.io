@@ -71,10 +71,13 @@ describe('robots', () => {
   );
 
   it(
-    '[AC-10.8] Sitemap이 /sitemap.xml 절대 URL을 가리킨다',
+    '[AC-10.8] Sitemap이 현재 주소용·옛 주소용 사이트맵의 절대 URL을 가리킨다',
     { tags: ['regression', 'nightly'] },
     () => {
-      expect(robots().sitemap).toBe(`${siteConfig.url}/sitemap.xml`);
+      expect(robots().sitemap).toEqual([
+        `${siteConfig.url}/sitemap.xml`,
+        `${siteConfig.url}/sitemap-legacy.xml`,
+      ]);
     },
   );
 });

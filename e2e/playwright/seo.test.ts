@@ -7,8 +7,11 @@ const SITE_ORIGIN = 'https://seungahhong.github.io';
 const OUT_DIR = path.join(process.cwd(), 'out');
 
 /** 사이트맵의 <loc> 목록(배포 절대 URL). */
-async function sitemapLocs(request: APIRequestContext): Promise<string[]> {
-  const response = await request.get('/sitemap.xml');
+async function sitemapLocs(
+  request: APIRequestContext,
+  file = '/sitemap.xml',
+): Promise<string[]> {
+  const response = await request.get(file);
   expect(response.status()).toBe(200);
   const xml = await response.text();
   return [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
@@ -154,6 +157,36 @@ test.describe('Gatsby 옛 주소 → 현재 주소 합치기', () => {
         }
       }
 
+      expect(broken).toEqual([]);
+    },
+  );
+
+  test(
+    '[AC-10.4] 옛 주소 사이트맵의 모든 URL이 /ko/ 아래 현재 주소로 이동한다',
+    { tag: ['@regression', '@nightly', '@e2e-mock'] },
+    async ({ request }) => {
+      const current = new Set(await sitemapLocs(request));
+      const legacy = await sitemapLocs(request, '/sitemap-legacy.xml');
+      expect(legacy).toHaveLength(59);
+
+      const broken: string[] = [];
+      for (const loc of legacy) {
+        const { status, html } = await fetchPageHtml(request, loc);
+        const refresh = html.match(
+          /<meta http-equiv="refresh" content="0; url=([^"]+)"/,
+        )?.[1];
+        const canonical = html.match(
+          /<link rel="canonical" href="([^"]+)"/,
+        )?.[1];
+        if (
+          status !== 200 ||
+          !refresh?.startsWith('/ko/') ||
+          canonical !== `${SITE_ORIGIN}${refresh}` ||
+          !current.has(canonical)
+        ) {
+          broken.push(`${loc} → ${status} ${refresh} ${canonical}`);
+        }
+      }
       expect(broken).toEqual([]);
     },
   );

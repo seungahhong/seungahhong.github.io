@@ -40,7 +40,11 @@ export default function robots(): MetadataRoute.Robots {
       { userAgent: '*', allow: '/' },
       { userAgent: AI_CRAWLERS, allow: '/' },
     ],
-    sitemap: `${siteConfig.url}/sitemap.xml`,
+    sitemap: [
+      `${siteConfig.url}/sitemap.xml`,
+      // 개편 전 주소. 크롤러가 다시 들러 `/ko/`로의 이동을 확인하게 한다.
+      `${siteConfig.url}/sitemap-legacy.xml`,
+    ],
     // `Host:`는 Yandex 전용 확장이고 그마저 폐기됐다. Google은 무시하므로 두지 않는다.
   };
 }
