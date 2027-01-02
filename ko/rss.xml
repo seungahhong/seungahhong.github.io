@@ -6,7 +6,16 @@
     <description>홍승아 기술 블로그 — 개발하며 배우고 고민한 내용을 정리하고, 실무 경험과 기술 지식을 공유합니다.</description>
     <language>ko-KR</language>
     <atom:link href="https://seungahhong.github.io/ko/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 19 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>이번 주 패키지 릴리스 정리 — 2026-12-27</title>
+      <link>https://seungahhong.github.io/ko/posts/2026-12-27-package-release-weekly/</link>
+      <guid isPermaLink="true">https://seungahhong.github.io/ko/posts/2026-12-27-package-release-weekly/</guid>
+      <pubDate>Sat, 26 Dec 2026 15:00:00 GMT</pubDate>
+      <description>Prisma 8과 Rstest 1.0이 첫 정식 버전으로 나왔고, Grafana는 여섯 라인 전체에 CVE 수정을, Hono·pnpm·ClickHouse도 보안 수정을 냈습니다. 기간은 2026-12-20 2026-12-27(KST)입니다. 추적 중인 87개 패키지 가운데 26개의 새…</description>
+      <dc:creator>홍승아</dc:creator>
+      <category>주간 릴리스</category>
+    </item>
     <item>
       <title>이번 주 패키지 릴리스 정리 — 2026-12-20</title>
       <link>https://seungahhong.github.io/ko/posts/2026-12-20-package-release-weekly/</link>
