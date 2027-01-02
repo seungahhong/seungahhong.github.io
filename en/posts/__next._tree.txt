@@ -1,5 +1,5 @@
 :HL["/_next/static/chunks/3p36-44gwqty4.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"posts","h":64,"c":"$Q3"}]]
-1:[["children",{"s":{"n":"lang","t":"d","k":"en","s":["about","blog"]},"h":32,"c":"$Q2"}]]
-0:{"b":"Xj2xfrifveF0yYu7Al0gG","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+1:[["children",{"s":{"n":"lang","t":"d","k":"en","s":["about","blog","sitemap-legacy.xml"]},"h":32,"c":"$Q2"}]]
+0:{"b":"xB6zt6A5PmcT7U1pdc4dY","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
